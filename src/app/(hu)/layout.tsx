@@ -25,7 +25,7 @@ const caveat = Caveat({
 
 const SITE_URL = "https://www.sociallybudapest.hu";
 const SITE_NAME = "Budapesti Közösségek";
-const SITE_TITLE = "Budapesti Közösségi Klubok";
+const SITE_TITLE = "Budapesti Közösségek: közösségi klubok listája Budapesten";
 const SITE_DESCRIPTION =
   "Ingyenes lista Budapest valódi közösségi klubjairól: futóklubok, nyelvcsere, könyvklub, jóga és sok más. Találd meg a hozzád illő közösséget.";
 
@@ -43,11 +43,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Budapesti Közösségek: közösségi klubok listája Budapesten" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
+    images: ["/og.png"],
   },
   // A Search Console tulajdonjog-igazolása. Ugyanez a token megy TXT rekordként
   // is a DNS-be a domain property-hez; ez itt az URL-prefix property tartalék útja.
@@ -61,6 +63,7 @@ const organizationJsonLd = {
   "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
+  alternateName: ["Budapest Communities", "sociallybudapest.hu"],
   url: SITE_URL,
   logo: `${SITE_URL}/icon.svg`,
   description: SITE_DESCRIPTION,

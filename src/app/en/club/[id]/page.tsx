@@ -138,15 +138,15 @@ export default async function ClubPageEn({ params }: Props) {
       ))}
 
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-ink/70">
-        <Link href="/en" className="hover:text-pin-blue">
+        <Link href="/en" className="-my-3 inline-block py-3 hover:text-pin-blue">
           Home
         </Link>
         <span className="px-2">/</span>
-        <Link href="/en/clubs" className="hover:text-pin-blue">
+        <Link href="/en/clubs" className="-my-3 inline-block py-3 hover:text-pin-blue">
           Clubs
         </Link>
         <span className="px-2">/</span>
-        <Link href={categoryHrefEn(club.category)} className="hover:text-pin-blue">
+        <Link href={categoryHrefEn(club.category)} className="-my-3 inline-block py-3 hover:text-pin-blue">
           {categoryEn.name}
         </Link>
       </nav>
@@ -174,7 +174,7 @@ export default async function ClubPageEn({ params }: Props) {
           <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink/70">
             <Link
               href={categoryHrefEn(club.category)}
-              className="rounded-full bg-accent-soft px-3 py-1 font-medium text-pin-blue"
+              className="inline-flex min-h-11 items-center rounded-full bg-accent-soft px-4 font-medium text-pin-blue"
             >
               {categoryEn.name}
             </Link>
@@ -182,6 +182,29 @@ export default async function ClubPageEn({ params }: Props) {
             {scheduleEn && <span>🕐 {scheduleEn}</span>}
             <span>{club.type === "Közösség" ? "Community" : "Venue"}</span>
           </div>
+
+          {(club.instagram_url || club.website_url) && (
+            <div className="mt-5">
+              <div className="flex flex-col gap-2 sm:flex-row">
+                {club.instagram_url && (
+                  <ClubLinkButtonEn
+                    href={club.instagram_url}
+                    clubName={club.name}
+                    linkType="instagram"
+                    size="lg"
+                  />
+                )}
+                {club.website_url && (
+                  <ClubLinkButtonEn
+                    href={club.website_url}
+                    clubName={club.name}
+                    linkType="website"
+                    size="lg"
+                  />
+                )}
+              </div>
+            </div>
+          )}
 
           <p className="mt-6 text-lg leading-relaxed text-ink/85">{club.description_en}</p>
 
@@ -193,32 +216,6 @@ export default async function ClubPageEn({ params }: Props) {
             themselves.
           </p>
 
-          {(club.instagram_url || club.website_url) && (
-            <div className="mt-8">
-              <h2
-                style={{ fontFamily: "var(--font-display)" }}
-                className="mb-3 text-lg tracking-tight text-ink"
-              >
-                How to join
-              </h2>
-              <div className="flex flex-wrap gap-2">
-                {club.instagram_url && (
-                  <ClubLinkButtonEn
-                    href={club.instagram_url}
-                    clubName={club.name}
-                    linkType="instagram"
-                  />
-                )}
-                {club.website_url && (
-                  <ClubLinkButtonEn
-                    href={club.website_url}
-                    clubName={club.name}
-                    linkType="website"
-                  />
-                )}
-              </div>
-            </div>
-          )}
         </div>
       </article>
 
@@ -259,7 +256,7 @@ export default async function ClubPageEn({ params }: Props) {
           </ol>
           <Link
             href={categoryHrefEn(club.category)}
-            className="mt-6 inline-block text-sm font-medium text-pin-blue hover:underline"
+            className="mt-6 inline-block py-3 text-sm font-medium text-pin-blue hover:underline"
           >
             See all {categoryEn.name} communities →
           </Link>

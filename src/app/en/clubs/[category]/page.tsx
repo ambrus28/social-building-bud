@@ -40,7 +40,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: url,
       languages: { hu: `/klubok/${category}`, en: url },
     },
-    openGraph: { title: seo.title, description: seo.description, url },
+    openGraph: {
+      images: ["/og.png"], title: seo.title, description: seo.description, url },
     twitter: { title: seo.title, description: seo.description },
   };
 }
@@ -138,11 +139,11 @@ export default async function CategoryPageEn({ params }: Props) {
       ))}
 
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-ink/70">
-        <Link href="/en" className="hover:text-pin-blue">
+        <Link href="/en" className="-my-3 inline-block py-3 hover:text-pin-blue">
           Home
         </Link>
         <span className="px-2">/</span>
-        <Link href="/en/clubs" className="hover:text-pin-blue">
+        <Link href="/en/clubs" className="-my-3 inline-block py-3 hover:text-pin-blue">
           Clubs
         </Link>
         <span className="px-2">/</span>

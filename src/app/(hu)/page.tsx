@@ -105,7 +105,7 @@ export default function Home() {
                 <li key={c}>
                   <Link
                     href={categoryHref(c)}
-                    className="inline-block rounded-full bg-paper px-3 py-1.5 text-sm text-ink/75 shadow-sm transition-colors hover:text-pin-blue"
+                    className="inline-flex min-h-11 items-center rounded-full bg-paper px-4 text-sm text-ink/75 shadow-sm transition-colors hover:text-pin-blue"
                   >
                     {c}
                   </Link>
@@ -113,7 +113,7 @@ export default function Home() {
               ))}
             </ul>
             <p className="mt-5 text-sm text-ink/70">
-              <Link href="/klubok" className="font-semibold text-pin-blue underline-offset-4 hover:underline">
+              <Link href="/klubok" className="-my-3 inline-block py-3 font-semibold text-pin-blue underline-offset-4 hover:underline">
                 Mind a {clubs.length} klub megnézése
               </Link>
               <span className="px-2" aria-hidden="true">/</span>

@@ -8,21 +8,21 @@ export default function SiteHeader() {
         <Link
           href="/"
           style={{ fontFamily: "var(--font-display)" }}
-          className="order-1 whitespace-nowrap text-base uppercase tracking-tight text-ink sm:text-xl"
+          className="order-1 -my-2 whitespace-nowrap py-2 text-base uppercase tracking-tight text-ink sm:text-xl"
         >
           Budapesti <span className="text-pin-blue">Közösségek</span>
         </Link>
-        <nav className="order-3 flex w-full items-center gap-5 text-sm font-medium text-ink/75 sm:order-2 sm:w-auto sm:gap-6">
-          <Link href="/klubok" className="transition-colors hover:text-pin-blue">
+        <nav className="order-3 flex w-full items-center gap-4 text-sm font-medium text-ink/75 sm:order-2 sm:w-auto sm:gap-6">
+          <Link href="/klubok" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Klubok
           </Link>
-          <Link href="/ezen-a-heten" className="transition-colors hover:text-pin-blue">
+          <Link href="/ezen-a-heten" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Ezen a héten
           </Link>
-          <Link href="/blog" className="transition-colors hover:text-pin-blue">
+          <Link href="/blog" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Blog
           </Link>
-          <Link href="/about" className="transition-colors hover:text-pin-blue">
+          <Link href="/about" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Miért csináltam?
           </Link>
         </nav>

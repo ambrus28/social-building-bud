@@ -55,7 +55,7 @@ export default function ClubCardEn({ club }: { club: Club }) {
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink/70">
             <Link
               href={categoryHrefEn(club.category)}
-              className="inline-flex items-center gap-1 hover:text-pin-blue"
+              className="-my-3 inline-flex items-center gap-1 py-3 hover:text-pin-blue"
             >
               <span className={`h-1.5 w-1.5 rounded-full ${getCategoryDotClass()}`} aria-hidden="true" />
               {categoryEn.name}

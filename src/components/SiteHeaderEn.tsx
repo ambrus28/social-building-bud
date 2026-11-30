@@ -8,21 +8,21 @@ export default function SiteHeaderEn() {
         <Link
           href="/en"
           style={{ fontFamily: "var(--font-display)" }}
-          className="order-1 whitespace-nowrap text-base uppercase tracking-tight text-ink sm:text-xl"
+          className="order-1 -my-2 whitespace-nowrap py-2 text-base uppercase tracking-tight text-ink sm:text-xl"
         >
-          Budapest <span className="text-pin-blue">Communities</span>
+          Budapesti <span className="text-pin-blue">Közösségek</span>
         </Link>
-        <nav className="order-3 flex w-full items-center gap-5 text-sm font-medium text-ink/75 sm:order-2 sm:w-auto sm:gap-6">
-          <Link href="/en/clubs" className="transition-colors hover:text-pin-blue">
+        <nav className="order-3 flex w-full items-center gap-4 text-sm font-medium text-ink/75 sm:order-2 sm:w-auto sm:gap-6">
+          <Link href="/en/clubs" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Clubs
           </Link>
-          <Link href="/en/this-week" className="transition-colors hover:text-pin-blue">
+          <Link href="/en/this-week" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             This week
           </Link>
-          <Link href="/en/blog" className="transition-colors hover:text-pin-blue">
+          <Link href="/en/blog" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Blog
           </Link>
-          <Link href="/en/about" className="transition-colors hover:text-pin-blue">
+          <Link href="/en/about" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Why I made this
           </Link>
         </nav>

@@ -25,7 +25,7 @@ const caveat = Caveat({
 
 const SITE_URL = "https://www.sociallybudapest.hu";
 const SITE_NAME = "Budapesti Közösségek";
-const SITE_TITLE = "Budapest Community Clubs";
+const SITE_TITLE = "Budapesti Közösségek (Budapest Communities): community clubs in Budapest";
 const SITE_DESCRIPTION =
   "A free list of real Budapest community clubs: running clubs, language exchange, book clubs, yoga and much more. Find the community that fits you.";
 
@@ -47,11 +47,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Budapesti Közösségek (Budapest Communities)" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
+    images: ["/og.png"],
   },
 };
 
@@ -60,6 +62,7 @@ const organizationJsonLd = {
   "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
+  alternateName: ["Budapest Communities", "sociallybudapest.hu"],
   url: SITE_URL,
   logo: `${SITE_URL}/icon.svg`,
   description: SITE_DESCRIPTION,

@@ -74,10 +74,13 @@ export default function HomeEn() {
               style={{ fontFamily: "var(--font-display)" }}
               className="text-5xl uppercase leading-[1.12] tracking-tight text-ink sm:text-7xl"
             >
-              Budapest Communities
+              Budapesti Közösségek
               <br />
               Find yours
             </h1>
+            <p className="mt-3 text-sm font-semibold uppercase tracking-widest text-pin-blue">
+              Budapest Communities
+            </p>
             <p className="mx-auto mt-6 max-w-xl text-lg text-ink/70 lg:mx-0">
               Hand-picked, real Budapest community clubs. I hope you find your
               new community among them too.
@@ -105,7 +108,7 @@ export default function HomeEn() {
                 <li key={c}>
                   <Link
                     href={categoryHrefEn(c)}
-                    className="inline-block rounded-full bg-paper px-3 py-1.5 text-sm text-ink/75 shadow-sm transition-colors hover:text-pin-blue"
+                    className="inline-flex min-h-11 items-center rounded-full bg-paper px-4 text-sm text-ink/75 shadow-sm transition-colors hover:text-pin-blue"
                   >
                     {getCategoryEn(c).name}
                   </Link>
@@ -113,7 +116,7 @@ export default function HomeEn() {
               ))}
             </ul>
             <p className="mt-5 text-sm text-ink/70">
-              <Link href="/en/clubs" className="font-semibold text-pin-blue underline-offset-4 hover:underline">
+              <Link href="/en/clubs" className="-my-3 inline-block py-3 font-semibold text-pin-blue underline-offset-4 hover:underline">
                 See all {clubs.length} clubs
               </Link>
               <span className="px-2" aria-hidden="true">/</span>

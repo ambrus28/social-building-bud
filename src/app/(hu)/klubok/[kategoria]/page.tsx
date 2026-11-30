@@ -40,7 +40,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: url,
       languages: { hu: url, en: `/en/clubs/${getCategoryEn(category).slug}` },
     },
-    openGraph: { title: seo.title, description: seo.description, url },
+    openGraph: {
+      images: ["/og.png"], title: seo.title, description: seo.description, url },
     twitter: { title: seo.title, description: seo.description },
   };
 }
@@ -138,11 +139,11 @@ export default async function CategoryPage({ params }: Props) {
       ))}
 
       <nav aria-label="Morzsamenü" className="mb-6 text-sm text-ink/70">
-        <Link href="/" className="hover:text-pin-blue">
+        <Link href="/" className="-my-3 inline-block py-3 hover:text-pin-blue">
           Főoldal
         </Link>
         <span className="px-2">/</span>
-        <Link href="/klubok" className="hover:text-pin-blue">
+        <Link href="/klubok" className="-my-3 inline-block py-3 hover:text-pin-blue">
           Klubok
         </Link>
         <span className="px-2">/</span>

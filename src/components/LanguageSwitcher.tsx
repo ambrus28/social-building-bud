@@ -71,7 +71,7 @@ export default function LanguageSwitcher() {
   return (
     <Link
       href={href}
-      className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border-2 border-ink/15 px-3 py-1.5 text-xs font-semibold text-ink/75 transition-colors hover:border-pin-blue hover:text-pin-blue sm:px-4 sm:py-2 sm:text-sm"
+      className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap min-h-11 rounded-full border-2 border-ink/15 px-3 py-1.5 text-xs font-semibold text-ink/75 transition-colors hover:border-pin-blue hover:text-pin-blue sm:px-4 sm:py-2 sm:text-sm"
     >
       {isEn ? (
         <>

@@ -9,7 +9,8 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/en/about", languages: { hu: "/about", en: "/en/about" } },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/en/about" },
+  openGraph: {
+    images: ["/og.png"], title: TITLE, description: DESCRIPTION, url: "/en/about" },
   twitter: { title: TITLE, description: DESCRIPTION },
 };
 

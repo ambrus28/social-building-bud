@@ -14,7 +14,8 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/en/this-week", languages: { hu: "/ezen-a-heten", en: "/en/this-week" } },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/en/this-week" },
+  openGraph: {
+    images: ["/og.png"], title: TITLE, description: DESCRIPTION, url: "/en/this-week" },
   twitter: { title: TITLE, description: DESCRIPTION },
 };
 
@@ -60,7 +61,7 @@ export default function ThisWeekPageEn() {
                     <span className="w-12 shrink-0 text-sm font-semibold text-pin-blue">{item.time ?? ""}</span>
                     <div>
                       {item.href ? (
-                        <Link href={item.href} className="font-semibold text-ink hover:text-pin-blue">
+                        <Link href={item.href} className="-my-3 inline-block py-3 font-semibold text-ink hover:text-pin-blue">
                           {item.club?.name ?? item.title}
                         </Link>
                       ) : (

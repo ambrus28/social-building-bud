@@ -35,7 +35,8 @@ export async function generateMetadata({
         ? { hu: `/blog/${huSlug}`, en: `/en/blog/${post.slug}` }
         : { en: `/en/blog/${post.slug}` },
     },
-    openGraph: { title: metaTitle, description: post.description, url: `/en/blog/${post.slug}` },
+    openGraph: {
+      images: ["/og.png"], title: metaTitle, description: post.description, url: `/en/blog/${post.slug}` },
     twitter: { title: metaTitle, description: post.description },
   };
 }
@@ -93,7 +94,7 @@ export default async function BlogPostPageEn({
         />
       )}
 
-      <Link href="/en/blog" className="text-sm font-medium text-pin-blue hover:underline">
+      <Link href="/en/blog" className="-my-3 inline-block py-3 text-sm font-medium text-pin-blue hover:underline">
         ← Blog
       </Link>
 
