@@ -15,6 +15,9 @@ const DESCRIPTIONS_EN: Record<string, string> = {
   "Szülők / Családok": "Communities for new parents and families.",
   "Nyilvános beszéd": "Presentation and leadership skill clubs.",
   "Katolikus Közösségek": "Prayer groups, choirs and faith-focused communities.",
+  "Stand-up / Improv": "Stand-up comedy and improv nights.",
+  "Írói kör / Irodalom": "Writing circles and literary communities.",
+  Fotózás: "Photo walks and creative photography meetups.",
 };
 
 export function getCategoryDescriptionEn(category: string): string {

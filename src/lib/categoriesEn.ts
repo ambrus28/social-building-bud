@@ -23,6 +23,9 @@ const CATEGORY_EN: Record<string, CategoryEn> = {
   "Szülők / Családok": { name: "Parents / Families", slug: "parents-families" },
   "Nyilvános beszéd": { name: "Public Speaking", slug: "public-speaking" },
   "Katolikus Közösségek": { name: "Catholic Communities", slug: "catholic-communities" },
+  "Stand-up / Improv": { name: "Stand-up / Improv", slug: "stand-up-improv" },
+  "Írói kör / Irodalom": { name: "Writing / Literature", slug: "writing-literature" },
+  Fotózás: { name: "Photography", slug: "photography" },
 };
 
 export function getCategoryEn(huCategory: string): CategoryEn {

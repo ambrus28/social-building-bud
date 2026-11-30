@@ -1151,5 +1151,48 @@
     "image_url": "/images/clubs/lmbtq-kozosseg-labrisz-pikk-dama-jatekest.jpg",
     "featured": false,
     "type": "Közösség"
+  },
+  {
+    "id": "hot-paprika-comedy",
+    "name": "Hot Paprika Comedy",
+    "category": "Stand-up / Improv",
+    "district": "VI. kerület",
+    "description": "Angol nyelvű stand-up comedy közösség, amely hetente három estét tart: kedden 20 órától nyílt mikrofont a JO&JOE-ban (Dohány utca), szerdán 20 órától comedy estet a Bunkertben (Mozsár utca), csütörtökön ugyanott kocsmakvízt. Az esték többsége ingyenes, adományt szívesen fogadnak, a nyílt mikrofonra kezdők is jelentkezhetnek.",
+    "description_en": "An English-language stand-up comedy community with three evenings a week: an open mic on Tuesdays from 20:00 at JO&JOE (Dohány utca), a comedy night on Wednesdays from 20:00 at Bunkert (Mozsár utca), and a pub quiz there on Thursdays. Most nights are free with donations welcome, and beginners can sign up for the open mic.",
+    "schedule": "Kedd, szerda és csütörtök 20:00",
+    "website_url": "https://hotpaprikacomedy.com/",
+    "instagram_url": "https://www.instagram.com/hotpaprikacomedy/",
+    "image_url": "/images/clubs/stand-up-improv-hot-paprika-comedy.jpg",
+    "featured": false,
+    "type": "Közösség",
+    "cost": "donation"
+  },
+  {
+    "id": "creative-writing-budapest",
+    "name": "Creative Writing Budapest",
+    "category": "Írói kör / Irodalom",
+    "district": "II. kerület",
+    "description": "Angol nyelvű kreatív írókör, amely kéthetente hétfőn 18 órától tart műhelyfoglalkozást a Bookta könyvesboltban (Margit utca), vasárnaponként pedig online kéziratolvasást. Prózát, novellát, drámát és forgatókönyvet író résztvevőket egyaránt várnak. A jelentkezés a Meetupon megy.",
+    "description_en": "An English-language creative writing group with a workshop every second Monday from 18:00 at the Bookta bookshop (Margit utca), plus an online manuscript reading on Sundays. Writers of prose, short stories, drama and screenplays are all welcome. RSVP on Meetup.",
+    "schedule": "Kéthetente hétfő 18:00",
+    "website_url": "https://www.meetup.com/budapest-creative-writing-meetup-in-english/",
+    "instagram_url": null,
+    "image_url": "/images/clubs/iroi-kor-irodalom-creative-writing-budapest.jpg",
+    "featured": false,
+    "type": "Közösség"
+  },
+  {
+    "id": "take-a-photo-walk-budapest",
+    "name": "Take a Photo Walk Budapest",
+    "category": "Fotózás",
+    "district": null,
+    "description": "Fotós séták és találkozók közössége, ahová filmes, digitális és telefonos fényképezővel is lehet csatlakozni. Az alkalmak néhány havonta, változó helyszíneken vannak, a szervezés Meetupon, Instagramon és WhatsApp-csoportban zajlik.",
+    "description_en": "A community of photo walks and meetups you can join with a film, digital or phone camera. Walks happen every few months at changing locations, organised through Meetup, Instagram and a WhatsApp group.",
+    "schedule": "Néhány havonta",
+    "website_url": "https://www.meetup.com/takeaphotowalkbudapest/",
+    "instagram_url": "https://www.instagram.com/takeaphotowalkcommunity",
+    "image_url": "/images/clubs/fotozas-take-a-photo-walk-budapest.jpg",
+    "featured": false,
+    "type": "Közösség"
   }
 ]
