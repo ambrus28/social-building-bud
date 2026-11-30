@@ -16,6 +16,9 @@ export default function SiteHeaderEn() {
           <Link href="/en/clubs" className="transition-colors hover:text-pin-blue">
             Clubs
           </Link>
+          <Link href="/en/this-week" className="transition-colors hover:text-pin-blue">
+            This week
+          </Link>
           <Link href="/en/blog" className="transition-colors hover:text-pin-blue">
             Blog
           </Link>

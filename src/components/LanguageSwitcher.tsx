@@ -16,6 +16,7 @@ import { categorySlug, getCategoryBySlug } from "@/lib/slug";
 function huToEn(pathname: string): string {
   if (pathname === "/") return "/en";
   if (pathname === "/about") return "/en/about";
+  if (pathname === "/ezen-a-heten") return "/en/this-week";
   if (pathname === "/blog") return "/en/blog";
   if (pathname === "/klubok") return "/en/clubs";
 
@@ -40,6 +41,7 @@ function huToEn(pathname: string): string {
 function enToHu(pathname: string): string {
   if (pathname === "/en") return "/";
   if (pathname === "/en/about") return "/about";
+  if (pathname === "/en/this-week") return "/ezen-a-heten";
   if (pathname === "/en/blog") return "/blog";
   if (pathname === "/en/clubs") return "/klubok";
 

@@ -16,6 +16,9 @@ export default function SiteHeader() {
           <Link href="/klubok" className="transition-colors hover:text-pin-blue">
             Klubok
           </Link>
+          <Link href="/ezen-a-heten" className="transition-colors hover:text-pin-blue">
+            Ezen a héten
+          </Link>
           <Link href="/blog" className="transition-colors hover:text-pin-blue">
             Blog
           </Link>
