@@ -8,7 +8,7 @@ export default function SiteHeader() {
         <Link
           href="/"
           style={{ fontFamily: "var(--font-display)" }}
-          className="order-1 -my-2 whitespace-nowrap py-2 text-base uppercase tracking-tight text-ink sm:text-xl"
+          className="order-1 -my-2 inline-flex min-h-11 items-center whitespace-nowrap text-base uppercase tracking-tight text-ink sm:text-xl"
         >
           Budapesti <span className="text-pin-blue">Közösségek</span>
         </Link>

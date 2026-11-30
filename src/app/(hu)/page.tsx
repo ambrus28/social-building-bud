@@ -12,11 +12,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/", languages: { hu: "/", en: "/en" } },
 };
 
-const WEEKLY = [
-  { day: "Kedd", club: "Garmin Running Club", where: "18:00, Városliget, edzővel", href: "/klub/garmin-running-club", tilt: -2 },
-  { day: "Csütörtök", club: "Andúril Társasjáték Klub", where: "18:00-tól, XIII. kerület, Visegrádi utca", href: "/klub/anduril-tarsasjatek-klub", tilt: 1.5 },
-  { day: "Vasárnap", club: "Heti Betevő", where: "Önkéntes ételosztás, VII. kerület", href: "/klub/heti-betevo", tilt: -1 },
-];
 
 const STEPS = [
   "Válassz egy kategóriát, vagy keress rá egy konkrét tevékenységre.",
@@ -91,7 +86,7 @@ export default function Home() {
                 type="submit"
                 className="shrink-0 rounded-full border-2 border-cta bg-cta px-5 py-3 text-sm font-bold text-paper shadow-md transition-colors hover:border-cta-hover hover:bg-cta-hover"
               >
-                Keresés
+                Klub keresése
               </button>
             </form>
             <ul className="mx-auto mt-4 flex max-w-xl flex-wrap justify-center gap-2 lg:mx-0 lg:justify-start">
@@ -133,39 +128,6 @@ export default function Home() {
         </svg>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 pt-14">
-        <h2 style={{ fontFamily: "var(--font-display)" }} className="text-2xl tracking-tight text-ink">
-          Minden héten, ingyen
-        </h2>
-        <p className="mt-1 text-ink/70">Három fix alkalom, ahova egyedül, előzetes tudás nélkül is mehetsz.</p>
-        <ul className="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-3">
-          {WEEKLY.map((note) => (
-            <li key={note.href}>
-              <Link
-                href={note.href}
-                style={{ "--pin-rotation": `${note.tilt}deg` } as React.CSSProperties}
-                className="pinned relative block rounded-sm bg-paper px-5 pb-5 pt-6 shadow-md transition-shadow hover:shadow-lg"
-              >
-                <span className="pin-dot" aria-hidden="true" />
-                <span style={{ fontFamily: "var(--font-handwritten)" }} className="block text-3xl font-bold text-cta">
-                  {note.day}
-                </span>
-                <span className="mt-1 block font-semibold text-ink">{note.club}</span>
-                <span className="mt-1 block text-sm text-ink/70">{note.where}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 text-sm">
-          <Link
-            href="/blog/ingyenes-heti-kozossegi-programok-budapesten"
-            className="font-semibold text-pin-blue underline-offset-4 hover:underline"
-          >
-            A teljes heti ingyenes programlista
-          </Link>
-        </p>
-      </section>
-
       <CategoryBrowse categories={popular} />
 
       <RelatedPosts
@@ -184,7 +146,7 @@ export default function Home() {
             <li key={step} className="rounded-2xl bg-paper p-5 shadow-sm">
               <span
                 style={{ fontFamily: "var(--font-display)" }}
-                className="text-3xl text-cta"
+                className="text-2xl text-cta"
               >
                 {i + 1}
               </span>
