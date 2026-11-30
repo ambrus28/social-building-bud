@@ -8,6 +8,7 @@ const GENERIC_HOSTS = new Set([
   "meetup.com",
   "www.meetup.com",
   "linktr.ee",
+  "groups.google.com",
 ]);
 
 // Real logos only exist for clubs with their own domain: generic platform

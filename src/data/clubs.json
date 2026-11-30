@@ -1194,5 +1194,19 @@
     "image_url": "/images/clubs/fotozas-take-a-photo-walk-budapest.jpg",
     "featured": false,
     "type": "Közösség"
+  },
+  {
+    "id": "budapest-hash-house-harriers",
+    "name": "Budapest Hash House Harriers",
+    "category": "Sport",
+    "district": "I. kerület",
+    "description": "Nemzetközi, angol nyelvű futó- és sétálóközösség, amely vasárnaponként tart közös terepfutást, úgynevezett hash-t Budapesten és környékén, a gyülekező általában a Batthyány téren van. A futók és a sétálók külön útvonalon mennek, a végén közös társasági program következik. Az aktuális időpontot és helyszínt a csoport Google Groups-oldalán teszik közzé.",
+    "description_en": "An international, English-speaking running and walking community that holds a trail run, known as a hash, on Sundays in and around Budapest, usually meeting at Batthyány tér. Runners and walkers take separate routes, followed by a social get-together. The current time and meeting point are posted on the group's Google Groups page.",
+    "schedule": "Vasárnap, Batthyány tér",
+    "website_url": "https://groups.google.com/g/budapesthhh",
+    "instagram_url": null,
+    "image_url": "/images/clubs/sport-budapest-hash-house-harriers.jpg",
+    "featured": false,
+    "type": "Közösség"
   }
 ]
