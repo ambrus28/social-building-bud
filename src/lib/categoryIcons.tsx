@@ -1,0 +1,58 @@
+import {
+  Baby,
+  BookOpen,
+  Brain,
+  Camera,
+  Church,
+  Dices,
+  Flame,
+  Flower2,
+  Footprints,
+  HandHeart,
+  Languages,
+  Laptop,
+  Laugh,
+  Leaf,
+  Mic,
+  Mountain,
+  Music,
+  PenLine,
+  Presentation,
+  Rainbow,
+  Rocket,
+  Sparkles,
+  Users,
+  Wine,
+  type LucideIcon,
+} from "lucide-react";
+
+const ICONS: Record<string, LucideIcon> = {
+  "Bor / Gasztro": Wine,
+  Fotózás: Camera,
+  "Jóga / Wellness": Flower2,
+  Karaoke: Mic,
+  "Katolikus Közösségek": Church,
+  "Kvíz / Trivia": Brain,
+  Könyvklub: BookOpen,
+  "LMBTQ+ Közösség": Rainbow,
+  "Meditáció / Spiritualitás": Flame,
+  "Networking / Digitális Nomád": Laptop,
+  "Nyelvcsere / Networking": Languages,
+  "Nyilvános beszéd": Presentation,
+  "Női közösség": Users,
+  Sport: Footprints,
+  "Szülők / Családok": Baby,
+  "Stand-up / Improv": Laugh,
+  "Startup / Tech": Rocket,
+  Tánc: Music,
+  Társasjáték: Dices,
+  "Túra / Természetjárás": Mountain,
+  "Vegán / Vegetáriánus": Leaf,
+  "Írói kör / Irodalom": PenLine,
+  "Önkéntesség / Közösségi akció": HandHeart,
+};
+
+export function CategoryIcon({ category, size = 20 }: { category: string; size?: number }) {
+  const Icon = ICONS[category] ?? Sparkles;
+  return <Icon size={size} strokeWidth={1.8} aria-hidden="true" />;
+}

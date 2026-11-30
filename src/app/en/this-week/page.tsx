@@ -50,7 +50,7 @@ export default function ThisWeekPageEn() {
               {formatDay(day.date, "en")}
             </h2>
             {day.items.length === 0 ? (
-              <p className="mt-3 text-sm text-ink/60">No regular events on our list for this day.</p>
+              <p className="mt-3 text-sm text-ink/70">No regular events on our list for this day.</p>
             ) : (
               <ul className="mt-3 space-y-2">
                 {day.items.map((item, i) => (

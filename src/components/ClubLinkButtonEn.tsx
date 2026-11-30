@@ -38,7 +38,7 @@ export default function ClubLinkButtonEn({ href, clubName, linkType, size = "sm"
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleClick}
-      className={`inline-flex items-center border border-cta/50 bg-cta/10 text-cta ${sizeClass} transition-colors hover:border-cta hover:bg-cta hover:text-white`}
+      className={`inline-flex items-center border border-cta/50 bg-cta/10 text-cta-hover ${sizeClass} transition-colors hover:border-cta hover:bg-cta hover:text-white`}
     >
       {linkType === "instagram" ? (
         <svg viewBox="0 0 24 24" width={iconSize} height={iconSize} fill="currentColor" aria-hidden="true">

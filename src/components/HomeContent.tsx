@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from "react";
 import type { Club } from "@/data/clubs";
-import { getCategoryIcon } from "@/lib/categoryIcons";
+import { X } from "lucide-react";
+import { CategoryIcon } from "@/lib/categoryIcons";
 import ClubCard from "./ClubCard";
 
 const PAGE_SIZE = 9;
@@ -59,12 +60,12 @@ export default function HomeContent({ clubs, categories, initialCategory, initia
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Keress klub neve vagy leírás alapján…"
-          className="w-full flex-1 rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink placeholder:text-ink/60 focus:border-pin-blue focus:outline-none"
+          className="w-full flex-1 rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink placeholder:text-ink/70 focus:border-pin-blue"
         />
         <select
           value={category}
           onChange={(e) => setCategory(e.target.value)}
-          className="rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink focus:border-pin-blue focus:outline-none"
+          className="rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink focus:border-pin-blue"
         >
           <option value="">Minden kategória</option>
           {categories.map((c) => (
@@ -82,7 +83,7 @@ export default function HomeContent({ clubs, categories, initialCategory, initia
             onClick={() => setCategory("")}
             className="inline-flex items-center gap-1.5 rounded-full border-2 border-pin-blue bg-accent-soft px-4 py-2.5 text-sm font-medium text-pin-blue"
           >
-            {getCategoryIcon(category)} {category} ✕
+            <CategoryIcon category={category} size={16} /> {category} <X size={14} aria-hidden="true" />
           </button>
         </div>
       )}

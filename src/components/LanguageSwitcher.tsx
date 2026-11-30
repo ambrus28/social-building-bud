@@ -75,12 +75,12 @@ export default function LanguageSwitcher() {
     >
       {isEn ? (
         <>
-          🇭🇺 <span className="sm:hidden">HU</span>
+          <span className="sm:hidden">HU</span>
           <span className="hidden sm:inline">Magyar</span>
         </>
       ) : (
         <>
-          🇬🇧 <span className="sm:hidden">EN</span>
+          <span className="sm:hidden">EN</span>
           <span className="hidden sm:inline">English</span>
         </>
       )}

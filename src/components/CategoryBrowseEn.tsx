@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getCategoryDescriptionEn } from "@/lib/categoryDescriptionsEn";
-import { getCategoryIcon } from "@/lib/categoryIcons";
+import { CategoryIcon } from "@/lib/categoryIcons";
 import { categoryHrefEn, getCategoryEn } from "@/lib/categoriesEn";
 import { getClubCount } from "@/data/clubs";
 
@@ -28,8 +28,8 @@ export default function CategoryBrowseEn({ categories }: Props) {
             className="pinned relative flex flex-col items-start rounded-2xl bg-paper p-5 text-left shadow-sm transition-shadow hover:shadow-md"
           >
             <span className="pin-dot" aria-hidden="true" />
-            <span className="text-xl" aria-hidden="true">
-              {getCategoryIcon(c)}
+            <span className="text-pin-blue" aria-hidden="true">
+              <CategoryIcon category={c} size={24} />
             </span>
             <h3 className="mt-3 font-semibold text-ink">{getCategoryEn(c).name}</h3>
             <p className="mt-1 text-sm text-ink/70">{getCategoryDescriptionEn(c)}</p>

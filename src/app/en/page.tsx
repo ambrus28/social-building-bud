@@ -63,12 +63,6 @@ export default function HomeEn() {
       <section className="corkboard relative overflow-hidden px-6 py-24">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-10 text-center lg:flex-row lg:items-center lg:justify-between lg:text-left">
           <div className="max-w-2xl">
-            <span
-              style={{ fontFamily: "var(--font-handwritten)", transform: "rotate(-4deg)" }}
-              className="mb-6 inline-block rounded-sm bg-pin-yellow px-4 py-1 text-xl font-bold text-ink shadow-md"
-            >
-              100% free!
-            </span>
 
             <h1
               style={{ fontFamily: "var(--font-display)" }}
@@ -94,7 +88,7 @@ export default function HomeEn() {
                 name="q"
                 type="search"
                 placeholder="e.g. running, book club"
-                className="min-w-0 flex-1 rounded-full border-2 border-ink/15 bg-paper px-5 py-3 text-base text-ink placeholder:text-ink/60 focus:border-pin-blue focus:outline-none"
+                className="min-w-0 flex-1 rounded-full border-2 border-ink/15 bg-paper px-5 py-3 text-base text-ink placeholder:text-ink/70 focus:border-pin-blue"
               />
               <button
                 type="submit"

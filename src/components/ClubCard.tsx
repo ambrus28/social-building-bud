@@ -1,3 +1,4 @@
+import { Clock, MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Club } from "@/data/clubs";
@@ -56,8 +57,8 @@ export default function ClubCard({ club }: { club: Club }) {
               <span className={`h-1.5 w-1.5 rounded-full ${getCategoryDotClass()}`} aria-hidden="true" />
               {club.category}
             </Link>
-            {club.district && <span>📍 {club.district}</span>}
-            {club.schedule && <span>🕐 {club.schedule}</span>}
+            {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{club.district}</span>}
+            {club.schedule && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{club.schedule}</span>}
           </div>
           <p className="line-clamp-2 flex-1 text-sm text-ink/70">{club.description}</p>
           <div className="flex flex-wrap items-center gap-1.5 pt-1">

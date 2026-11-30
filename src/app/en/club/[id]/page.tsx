@@ -1,3 +1,4 @@
+import { Clock, MapPin } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -178,8 +179,8 @@ export default async function ClubPageEn({ params }: Props) {
             >
               {categoryEn.name}
             </Link>
-            {club.district && <span>📍 {getDistrictEn(club.district)}</span>}
-            {scheduleEn && <span>🕐 {scheduleEn}</span>}
+            {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{getDistrictEn(club.district)}</span>}
+            {scheduleEn && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{scheduleEn}</span>}
             <span>{club.type === "Közösség" ? "Community" : "Venue"}</span>
           </div>
 

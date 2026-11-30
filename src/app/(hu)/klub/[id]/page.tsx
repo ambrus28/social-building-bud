@@ -1,3 +1,4 @@
+import { Clock, MapPin } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -174,8 +175,8 @@ export default async function ClubPage({ params }: Props) {
             >
               {club.category}
             </Link>
-            {club.district && <span>📍 {club.district}</span>}
-            {club.schedule && <span>🕐 {club.schedule}</span>}
+            {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{club.district}</span>}
+            {club.schedule && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{club.schedule}</span>}
             <span>{club.type}</span>
           </div>
 

@@ -51,7 +51,7 @@ export default function ClubSubmitForm({ categories }: { categories: string[] })
   }
 
   const inputClass =
-    "w-full rounded-lg border border-ink/15 bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink/35 focus:border-pin-blue focus:outline-none";
+    "w-full rounded-lg border border-ink/15 bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink/35 focus:border-pin-blue";
 
   return (
     <div className="rounded-2xl bg-paper p-5 shadow-sm sm:p-6">

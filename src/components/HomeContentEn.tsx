@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from "react";
 import type { Club } from "@/data/clubs";
-import { getCategoryIcon } from "@/lib/categoryIcons";
+import { X } from "lucide-react";
+import { CategoryIcon } from "@/lib/categoryIcons";
 import { getCategoryEn } from "@/lib/categoriesEn";
 import ClubCardEn from "./ClubCardEn";
 
@@ -65,12 +66,12 @@ export default function HomeContentEn({ clubs, categories, initialCategory, init
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Search by club name or description…"
-          className="w-full flex-1 rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink placeholder:text-ink/60 focus:border-pin-blue focus:outline-none"
+          className="w-full flex-1 rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink placeholder:text-ink/70 focus:border-pin-blue"
         />
         <select
           value={category}
           onChange={(e) => setCategory(e.target.value)}
-          className="rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink focus:border-pin-blue focus:outline-none"
+          className="rounded-full border-2 border-ink/15 bg-paper px-5 py-2.5 text-sm text-ink focus:border-pin-blue"
         >
           <option value="">All categories</option>
           {sortedCategories.map((c) => (
@@ -88,7 +89,7 @@ export default function HomeContentEn({ clubs, categories, initialCategory, init
             onClick={() => setCategory("")}
             className="inline-flex items-center gap-1.5 rounded-full border-2 border-pin-blue bg-accent-soft px-4 py-2.5 text-sm font-medium text-pin-blue"
           >
-            {getCategoryIcon(category)} {getCategoryEn(category).name} ✕
+            <CategoryIcon category={category} size={16} /> {getCategoryEn(category).name} <X size={14} aria-hidden="true" />
           </button>
         </div>
       )}
