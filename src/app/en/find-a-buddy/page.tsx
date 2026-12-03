@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BuddyPrivacy from "@/components/BuddyPrivacy";
 import BuddySignupForm from "@/components/BuddySignupForm";
 
 const TITLE = "Find a buddy in Budapest: want to do sport or meet people but have no one to go with?";
@@ -40,12 +41,14 @@ export default function BuddyPageEn() {
         ))}
       </ol>
       <p className="mt-4 text-sm text-ink/70">
-        This is a free pilot. We never share your details; group members only get your first name and the meetup time.
+        This is a free pilot. Group members only get your first name and the meetup time; see the privacy notice below for details.
       </p>
 
       <div className="mt-8">
         <BuddySignupForm locale="en" />
       </div>
+
+      <BuddyPrivacy locale="en" />
     </div>
   );
 }

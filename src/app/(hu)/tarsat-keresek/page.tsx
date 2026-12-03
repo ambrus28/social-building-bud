@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BuddyPrivacy from "@/components/BuddyPrivacy";
 import BuddySignupForm from "@/components/BuddySignupForm";
 
 const TITLE = "Társat keresek: sportolnál vagy ismerkednél, de nincs kivel?";
@@ -40,13 +41,15 @@ export default function BuddyPage() {
         ))}
       </ol>
       <p className="mt-4 text-sm text-ink/70">
-        Ez egy kísérleti program, ingyenes. Senkinek nem adjuk ki az adataidat, a csoport tagjai csak a keresztnevedet
-        és a közös időpontot kapják meg.
+        Ez egy kísérleti program, ingyenes. A csoport tagjai csak a keresztnevedet és a közös időpontot kapják meg, a részleteket lent, az
+        adatkezelési tájékoztatóban találod.
       </p>
 
       <div className="mt-8">
         <BuddySignupForm locale="hu" />
       </div>
+
+      <BuddyPrivacy locale="hu" />
     </div>
   );
 }
