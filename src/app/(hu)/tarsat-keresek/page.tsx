@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import BuddyPrivacy from "@/components/BuddyPrivacy";
 import BuddySignupForm from "@/components/BuddySignupForm";
 
-const TITLE = "Társat keresek: sportolnál vagy ismerkednél, de nincs kivel?";
+const TITLE = "Társat keresek: programtárs és barát Budapesten";
 const DESCRIPTION =
-  "Iratkozz fel, és 4-6 fős kis csoportba osztunk olyanokkal, akik ugyanazt szeretnék csinálni Budapesten: futás, túra, társasjáték, nyelvcsere és más közösségi programok.";
+  "Nem klubba mennél, hanem egy társat keresel futáshoz, túrához, társasjátékhoz vagy egyszerűen barátnak? Iratkozz fel, és összekötünk valakivel, aki ugyanezt keresi Budapesten.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -15,10 +15,10 @@ export const metadata: Metadata = {
 };
 
 const STEPS = [
-  "Kitöltöd az űrlapot: mit csinálnál szívesen, mikor érsz rá, milyen nyelven.",
-  "Hetente egyszer kis, 4-6 fős csoportokat állítunk össze a hasonló érdeklődésű jelentkezőkből.",
-  "Emailben küldünk egy közös időpontot egy meglévő klub nyilvános alkalmára, például egy keddi futóedzésre vagy egy társasjáték-estre.",
-  "Ott találkoztok, és már nem egyedül mész be. A többi rajtatok múlik.",
+  "Kitöltöd az űrlapot: programtársat vagy barátot keresel, mit csinálnál szívesen, mikor érsz rá, milyen nyelven.",
+  "Kézzel átnézzük a jelentkezéseket, és megkeressük, ki keres hasonlót, hasonló időpontban és környéken.",
+  "Ha találunk valakit, mindkettőtöknek írunk egy rövid bemutatkozó emailt, és csak akkor adjuk meg egymás elérhetőségét, ha mindketten igent mondtatok.",
+  "Onnan ti beszélitek meg, hova mentek. Az első találkozót javasoljuk nyilvános helyen tartani.",
 ];
 
 export default function BuddyPage() {
@@ -28,8 +28,8 @@ export default function BuddyPage() {
         Társat keresek
       </h1>
       <p className="mt-3 text-lg text-ink/70">
-        Sportolnál, túráznál vagy új embereket ismernél meg, de egyedül nem szívesen mész el? Iratkozz fel, és kis
-        csoportba osztunk olyanokkal, akik ugyanezt keresik.
+        Nem egy klubba mennél, hanem egy társat keresel? Valakit, akivel elmész futni, túrázni, kiállításra, vagy
+        egyszerűen barátot, akivel hasonló dolgokat szerettek? Iratkozz fel, és összekötünk valakivel, aki ugyanezt keresi.
       </p>
 
       <h2 style={{ fontFamily: "var(--font-display)" }} className="mt-10 text-xl tracking-tight text-ink">
@@ -41,8 +41,8 @@ export default function BuddyPage() {
         ))}
       </ol>
       <p className="mt-4 text-sm text-ink/70">
-        Ez egy kísérleti program, ingyenes. A csoport tagjai csak a keresztnevedet és a közös időpontot kapják meg, a részleteket lent, az
-        adatkezelési tájékoztatóban találod.
+        Ez egy ingyenes kísérleti program, nem társkereső. Az elérhetőségedet csak akkor adjuk tovább, ha egy javasolt
+        párosításra igent mondasz. A részleteket lent, az adatkezelési tájékoztatóban találod.
       </p>
 
       <div className="mt-8">

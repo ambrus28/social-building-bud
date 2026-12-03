@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import BuddyPrivacy from "@/components/BuddyPrivacy";
 import BuddySignupForm from "@/components/BuddySignupForm";
 
-const TITLE = "Find a buddy in Budapest: want to do sport or meet people but have no one to go with?";
+const TITLE = "Find a buddy in Budapest: an activity partner or a new friend";
 const DESCRIPTION =
-  "Sign up and we'll put you in a small group of 4-6 people who want to do the same thing in Budapest: running, hiking, board games, language exchange and other community events.";
+  "Not looking for a club, but for one person to run, hike or play board games with, or simply a new friend? Sign up and we'll connect you with someone in Budapest who wants the same.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -15,10 +15,10 @@ export const metadata: Metadata = {
 };
 
 const STEPS = [
-  "You fill in the form: what you'd like to do, when you're free and in which language.",
-  "Once a week we put together small groups of 4-6 people with similar interests.",
-  "We email you a shared time at an existing club's public event, such as a Tuesday group run or a board game night.",
-  "You meet there, so you don't walk in alone. The rest is up to you.",
+  "You fill in the form: whether you want an activity partner or a friend, what you'd like to do, when you're free and in which language.",
+  "We go through sign-ups by hand and look for someone with similar interests, times and area.",
+  "When we find a match, we send you both a short intro email and only share contact details once you've both said yes.",
+  "From there you decide where to go. We recommend meeting in a public place the first time.",
 ];
 
 export default function BuddyPageEn() {
@@ -28,8 +28,8 @@ export default function BuddyPageEn() {
         Find a buddy
       </h1>
       <p className="mt-3 text-lg text-ink/70">
-        Want to run, hike or meet new people, but don&apos;t like going alone? Sign up and we&apos;ll put you in a small
-        group with people looking for the same thing.
+        Not looking for a club, but for someone to go running, hiking or to an exhibition with, or simply a friend who
+        likes the same things? Sign up and we&apos;ll connect you with someone looking for the same.
       </p>
 
       <h2 style={{ fontFamily: "var(--font-display)" }} className="mt-10 text-xl tracking-tight text-ink">
@@ -41,7 +41,7 @@ export default function BuddyPageEn() {
         ))}
       </ol>
       <p className="mt-4 text-sm text-ink/70">
-        This is a free pilot. Group members only get your first name and the meetup time; see the privacy notice below for details.
+        This is a free pilot, not a dating service. We only share your contact details once you agree to a suggested match. See the privacy notice below for details.
       </p>
 
       <div className="mt-8">

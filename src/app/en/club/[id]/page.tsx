@@ -222,7 +222,7 @@ export default async function ClubPageEn({ params }: Props) {
             <Link href="/en/find-a-buddy" className="font-semibold text-cta underline-offset-4 hover:underline">
               We&apos;ll find you a buddy
             </Link>
-            : we put you in a small group with people who want to go to this or a similar club.
+            : we&apos;ll connect you with someone who wants to go to this or a similar club.
           </p>
 
         </div>

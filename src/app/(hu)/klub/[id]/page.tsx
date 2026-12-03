@@ -217,7 +217,7 @@ export default async function ClubPage({ params }: Props) {
             <Link href="/tarsat-keresek" className="font-semibold text-cta underline-offset-4 hover:underline">
               Keresünk neked társat
             </Link>
-            : kis csoportba osztunk olyanokkal, akik szintén ide vagy hasonló helyre mennének.
+            : összekötünk valakivel, aki szintén ide vagy hasonló helyre menne.
           </p>
 
         </div>

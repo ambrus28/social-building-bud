@@ -5470,10 +5470,10 @@ export const posts: BlogPost[] = [
         type: "p",
         text: "A Bumble For Friends és hasonló appok profilok alapján hoznak össze, és ott sokan írják be a sportot érdeklődési körnek. Az előnye, hogy előre látod, kivel találkozol, a hátránya, hogy sok üzenetváltásból lesz kevés találkozó. Részletesen a barátkozós appokról szóló posztunkban írtunk róluk.",
       },
-      { type: "h2", text: "5. Társat keresek: kis csoport egy meglévő klub alkalmán" },
+      { type: "h2", text: "5. Társat keresek: összekötünk valakivel, aki ugyanazt keresi" },
       {
         type: "p",
-        text: "Ha egyedül nem szívesen mennél el egy klubba, a Budapesti Közösségek Társat keresek programjában feliratkozhatsz arra, amit csinálnál, például futásra, túrára vagy társasjátékra. Hetente 4-6 fős kis csoportokat állítunk össze a hasonló érdeklődésű jelentkezőkből, és emailben küldünk egy közös időpontot egy meglévő klub nyilvános alkalmára. Így nem idegenként mész be, hanem már ismersz ott pár embert. A program ingyenes, a jelentkezés a Társat keresek oldalon van.",
+        text: "Ha nem egy klubba mennél, hanem egy konkrét futótársat, túratársat vagy barátot keresel, a Budapesti Közösségek Társat keresek programjában feliratkozhatsz arra, amit csinálnál. A jelentkezéseket kézzel nézzük át, és ha találunk valakit, aki hasonlót keres, hasonló időpontban és környéken, mindkettőtöknek írunk egy bemutatkozó emailt. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. A program ingyenes, a jelentkezés a Társat keresek oldalon van.",
       },
       { type: "h2", text: "Tippek az első közös edzéshez" },
       {
@@ -5490,15 +5490,15 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: "Hol találok futótársat Budapesten?",
-            a: "A legegyszerűbb egy rendszeres futóklub, például a Garmin Running Club, a Mozaik Med közösségi futás vagy a Running Latte Club, ahol több tempócsoport van. Ha egyedül nem mennél el, a Társat keresek programban kis csoportba osztunk más jelentkezőkkel.",
+            a: "A legegyszerűbb egy rendszeres futóklub, például a Garmin Running Club, a Mozaik Med közösségi futás vagy a Running Latte Club, ahol több tempócsoport van. Ha inkább egy konkrét futótársat keresel, a Társat keresek programban összekötünk valakivel, aki ugyanezt keresi.",
           },
           {
             q: "Van ingyenes edzőtárs-kereső Budapesten?",
-            a: "Igen, a Budapesti Közösségek Társat keresek programja ingyenes: feliratkozol, és hetente kis csoportokat állítunk össze, amelyek egy meglévő klub nyilvános alkalmán találkoznak.",
+            a: "Igen, a Budapesti Közösségek Társat keresek programja ingyenes: feliratkozol, és ha találunk valakit, aki hasonlót keres, bemutatunk egymásnak emailben.",
           },
           {
             q: "Biztonságos idegenekkel együtt sportolni?",
-            a: "Akkor a legbiztonságosabb, ha az első találkozó nyilvános helyen, egy klub szervezett alkalmán van, nem kettesben. Ezért szervezzük a Társat keresek csoportjait is meglévő klubok programjaira.",
+            a: "Akkor a legbiztonságosabb, ha az első találkozó nyilvános, forgalmas helyen van, például egy klubedzésen vagy egy népszerű futókörön, és szólsz valakinek, hova mész. A Társat keresek programban is ezt javasoljuk.",
           },
         ],
       },

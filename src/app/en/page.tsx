@@ -118,7 +118,7 @@ export default function HomeEn() {
               className="mx-auto mt-5 flex max-w-xl items-center justify-between gap-3 rounded-2xl bg-cta/10 px-4 py-3 text-left ring-1 ring-inset ring-cta/25 transition-colors hover:bg-cta/15 lg:mx-0"
             >
               <span className="text-sm text-ink/80">
-                <span className="font-semibold text-ink">No one to go with?</span> We&apos;ll put you in a small group with people who want to do the same thing.
+                <span className="font-semibold text-ink">Looking for a buddy or a friend?</span> We&apos;ll connect you with someone who wants to do the same.
               </span>
               <span className="shrink-0 text-sm font-bold text-cta">Find a buddy →</span>
             </Link>

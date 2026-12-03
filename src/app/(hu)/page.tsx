@@ -115,7 +115,7 @@ export default function Home() {
               className="mx-auto mt-5 flex max-w-xl items-center justify-between gap-3 rounded-2xl bg-cta/10 px-4 py-3 text-left ring-1 ring-inset ring-cta/25 transition-colors hover:bg-cta/15 lg:mx-0"
             >
               <span className="text-sm text-ink/80">
-                <span className="font-semibold text-ink">Nincs kivel elmenned?</span> Kis csoportba osztunk olyanokkal, akik ugyanazt szeretnék csinálni.
+                <span className="font-semibold text-ink">Társat vagy barátot keresel?</span> Összekötünk valakivel, aki ugyanazt szeretné csinálni.
               </span>
               <span className="shrink-0 text-sm font-bold text-cta">Társat keresek →</span>
             </Link>

@@ -5311,10 +5311,10 @@ export const postsEn: BlogPost[] = [
         type: "p",
         text: "Bumble For Friends and similar apps match people by profile, and many list sport as an interest. You see who you're meeting in advance, but lots of messaging often leads to few actual meetups. We cover them in our post on friendship apps in Budapest.",
       },
-      { type: "h2", text: "5. Find a buddy: a small group at an existing club's event" },
+      { type: "h2", text: "5. Find a buddy: we connect you with someone looking for the same" },
       {
         type: "p",
-        text: "If you'd rather not walk into a club alone, you can sign up for Budapesti Közösségek' Find a buddy programme and tell us what you'd like to do, such as running, hiking or board games. Each week we put together small groups of 4-6 people with similar interests and email you a shared time at an existing club's public event. That way you don't arrive as a stranger, you already know a few people there. It's free, and you sign up on the Find a buddy page.",
+        text: "If you'd rather not join a club but want one running partner, hiking buddy or friend, you can sign up for Budapesti Közösségek' Find a buddy programme and tell us what you'd like to do. We go through sign-ups by hand, and when we find someone looking for something similar, at similar times and in a similar area, we send you both an intro email. We only share contact details once you've both said yes. It's free, and you sign up on the Find a buddy page.",
       },
       { type: "h2", text: "Tips for your first session together" },
       {
@@ -5331,15 +5331,15 @@ export const postsEn: BlogPost[] = [
         items: [
           {
             q: "Where can I find a running buddy in Budapest?",
-            a: "The easiest way is a regular running club with several pace groups, such as Garmin Running Club, the Mozaik Med community run or Running Latte Club. If you'd rather not go alone, our Find a buddy programme puts you in a small group with other sign-ups.",
+            a: "The easiest way is a regular running club with several pace groups, such as Garmin Running Club, the Mozaik Med community run or Running Latte Club. If you'd rather have one specific running partner, our Find a buddy programme connects you with someone looking for the same.",
           },
           {
             q: "Is there a free workout buddy finder in Budapest?",
-            a: "Yes, Budapesti Közösségek' Find a buddy programme is free: you sign up, and each week we form small groups that meet at an existing club's public event.",
+            a: "Yes, Budapesti Közösségek' Find a buddy programme is free: you sign up, and when we find someone looking for something similar, we introduce you by email.",
           },
           {
             q: "Is it safe to exercise with strangers?",
-            a: "It's safest when the first meetup is in a public place at an organised club event, not one-on-one. That's why we arrange Find a buddy groups at existing clubs' events.",
+            a: "It's safest when the first meetup is in a busy public place, such as a club session or a popular running loop, and you tell someone where you're going. That's what we recommend for Find a buddy matches too.",
           },
         ],
       },

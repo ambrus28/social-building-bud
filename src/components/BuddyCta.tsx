@@ -6,12 +6,12 @@ export default function BuddyCta({ locale, className = "" }: { locale: "hu" | "e
   return (
     <aside className={`rounded-2xl bg-accent-soft/70 p-5 ring-1 ring-inset ring-pin-blue/15 sm:p-6 ${className}`}>
       <p style={{ fontFamily: "var(--font-display)" }} className="text-lg tracking-tight text-ink">
-        {hu ? "Nincs kivel elmenned?" : "No one to go with?"}
+        {hu ? "Társat keresel egy programhoz?" : "Looking for someone to go with?"}
       </p>
       <p className="mt-1 text-sm leading-relaxed text-ink/75">
         {hu
-          ? "Iratkozz fel, és 4-6 fős kis csoportba osztunk olyanokkal, akik ugyanazt szeretnék csinálni. Az első alkalom egy meglévő klub programján lesz, nyilvános helyen."
-          : "Sign up and we'll put you in a small group of 4-6 people who want to do the same thing. The first meetup is at an existing club's event, in a public place."}
+          ? "Ha nem klubba mennél, hanem egy futótársat, túratársat vagy barátot keresel, iratkozz fel, és összekötünk valakivel, aki ugyanezt keresi."
+          : "If you'd rather not join a club but want a running partner, hiking buddy or a new friend, sign up and we'll connect you with someone looking for the same."}
       </p>
       <Link
         href={hu ? "/tarsat-keresek" : "/en/find-a-buddy"}
