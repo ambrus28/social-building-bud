@@ -19,10 +19,13 @@ export default function SiteHeader() {
           <Link href="/ezen-a-heten" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Ezen a héten
           </Link>
+          <Link href="/tarsat-keresek" className="inline-flex min-h-11 items-center font-semibold text-cta transition-colors hover:text-cta-hover">
+            Társat keresek
+          </Link>
           <Link href="/blog" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Blog
           </Link>
-          <Link href="/about" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
+          <Link href="/about" className="hidden sm:inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Miért csináltam?
           </Link>
         </nav>

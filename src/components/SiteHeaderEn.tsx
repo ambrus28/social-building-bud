@@ -19,10 +19,13 @@ export default function SiteHeaderEn() {
           <Link href="/en/this-week" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             This week
           </Link>
+          <Link href="/en/find-a-buddy" className="inline-flex min-h-11 items-center font-semibold text-cta transition-colors hover:text-cta-hover">
+            Find a buddy
+          </Link>
           <Link href="/en/blog" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Blog
           </Link>
-          <Link href="/en/about" className="inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
+          <Link href="/en/about" className="hidden sm:inline-flex min-h-11 items-center transition-colors hover:text-pin-blue">
             Why I made this
           </Link>
         </nav>
