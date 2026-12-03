@@ -5404,6 +5404,106 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "sporttars-futotars-kereses-budapesten",
+    title: "Sporttárs és futótárs keresés Budapesten: 5 módszer, ami tényleg működik",
+    metaTitle: "Futótárs és edzőtárs keresés Budapesten: 5 módszer",
+    description:
+      "Hogyan találj futótársat, túratársat vagy edzőtársat Budapesten: klubok, Strava és Meetup, csapattag-kereső csoportok, barátkozós appok és a Társat keresek program.",
+    kind: "guide",
+    category: "Sport",
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    body: [
+      {
+        type: "p",
+        text: "Egyedül nehezebb rendszeresen mozogni: a rossz idő, a fáradtság vagy egy hosszú munkanap után könnyű kihagyni az edzést, ha senki nem vár. Egy 2024-es tanulmány szerint azok az idősebb felnőttek, akik társaikkal beszéltek az edzésükről, jobban növelték és tovább tartották a mozgásukat, mint akik csak magukat próbálták motiválni. Budapesten több módja is van, hogy társat találj, az alábbiakat a legkönnyebbtől a legtöbb szervezést igénylőig soroltuk.",
+      },
+      {
+        type: "citation",
+        text: "Harvard Health Publishing: miért segít jobban a motivációban, ha nem egyedül sportolsz",
+        href: "https://www.health.harvard.edu/heart-health/need-more-inspiration-to-exercise-dont-go-it-alone",
+      },
+      { type: "h2", text: "1. Járj egy rendszeres klubba, a társak ott vannak" },
+      {
+        type: "p",
+        text: "A legegyszerűbb, ha nem egy konkrét embert keresel, hanem egy alkalmat, ahol mindig ott vannak a többiek. Pár hét után ugyanazokkal futsz, és onnan már könnyű megbeszélni egy közös hétvégi kört is.",
+      },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Garmin Running Club",
+            href: "/klub/garmin-running-club",
+            note: "Kedden és csütörtökön 18 órától edzőkkel a Városligetben, lassabb és gyorsabb csoporttal.",
+          },
+          {
+            name: "Mozaik Med közösségi futás",
+            href: "/klub/mozaik-med-futas",
+            note: "Minden kedden 18 órától, általában a Margitszigeten, több tempócsoportban.",
+          },
+          {
+            name: "Running Latte Club",
+            href: "/klub/running-latte-club",
+            note: "Szerda este és hétvégén reggel, utána közös kávé, egy-egy alkalommal 80-120 emberrel.",
+          },
+          {
+            name: "Budapest Hikers",
+            href: "/klub/budapest-hikers",
+            note: "Havonta egy szervezett, angol nyelvű túra, ha túratársat keresel.",
+          },
+        ],
+      },
+      { type: "h2", text: "2. Strava-klubok és Meetup-csoportok" },
+      {
+        type: "p",
+        text: "Sok budapesti futóközösség a Stravára vagy a Meetupra teszi ki a közös futásokat, például a Pace & Pour a Stravát használja. Ha csatlakozol egy klubhoz, látod, ki fut hasonló tempóban és környéken, és az eseményeknél azt is, kik mennek el.",
+      },
+      { type: "h2", text: "3. Csapattag-kereső Facebook-csoportok" },
+      {
+        type: "p",
+        text: "Focihoz, kosárhoz, röplabdához vagy teniszhez sokan a hobbi csapattag-kereső Facebook-csoportokban keresnek embert, ha valakinek kiesett a csapatából. Ez gyors, de rendszertelen: jó egy-egy meccsre, kevésbé jó tartós edzőtársnak.",
+      },
+      { type: "h2", text: "4. Barátkozós appok" },
+      {
+        type: "p",
+        text: "A Bumble For Friends és hasonló appok profilok alapján hoznak össze, és ott sokan írják be a sportot érdeklődési körnek. Az előnye, hogy előre látod, kivel találkozol, a hátránya, hogy sok üzenetváltásból lesz kevés találkozó. Részletesen a barátkozós appokról szóló posztunkban írtunk róluk.",
+      },
+      { type: "h2", text: "5. Társat keresek: kis csoport egy meglévő klub alkalmán" },
+      {
+        type: "p",
+        text: "Ha egyedül nem szívesen mennél el egy klubba, a Budapesti Közösségek Társat keresek programjában feliratkozhatsz arra, amit csinálnál, például futásra, túrára vagy társasjátékra. Hetente 4-6 fős kis csoportokat állítunk össze a hasonló érdeklődésű jelentkezőkből, és emailben küldünk egy közös időpontot egy meglévő klub nyilvános alkalmára. Így nem idegenként mész be, hanem már ismersz ott pár embert. A program ingyenes, a jelentkezés a Társat keresek oldalon van.",
+      },
+      { type: "h2", text: "Tippek az első közös edzéshez" },
+      {
+        type: "list",
+        items: [
+          "Az első alkalom legyen nyilvános helyen, például egy klubedzésen vagy egy forgalmas futókörön",
+          "Beszéljétek meg előre a tempót és a távot, hogy senki ne érezze magát kényelmetlenül",
+          "Fix időpont jobban működik, mint az, hogy majd írunk egymásnak",
+          "Ha nem illetek össze, az nem kudarc: a klubokban mindig akad más is",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Hol találok futótársat Budapesten?",
+            a: "A legegyszerűbb egy rendszeres futóklub, például a Garmin Running Club, a Mozaik Med közösségi futás vagy a Running Latte Club, ahol több tempócsoport van. Ha egyedül nem mennél el, a Társat keresek programban kis csoportba osztunk más jelentkezőkkel.",
+          },
+          {
+            q: "Van ingyenes edzőtárs-kereső Budapesten?",
+            a: "Igen, a Budapesti Közösségek Társat keresek programja ingyenes: feliratkozol, és hetente kis csoportokat állítunk össze, amelyek egy meglévő klub nyilvános alkalmán találkoznak.",
+          },
+          {
+            q: "Biztonságos idegenekkel együtt sportolni?",
+            a: "Akkor a legbiztonságosabb, ha az első találkozó nyilvános helyen, egy klub szervezett alkalmán van, nem kettesben. Ezért szervezzük a Társat keresek csoportjait is meglévő klubok programjaira.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

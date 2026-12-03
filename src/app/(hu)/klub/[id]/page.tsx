@@ -212,6 +212,14 @@ export default async function ClubPage({ params }: Props) {
             Az aktuális időpontokat és helyszíneket mindig ők tartják naprakészen.
           </p>
 
+          <p className="mt-4 rounded-xl bg-cta/10 px-4 py-3 text-sm text-ink/80 ring-1 ring-inset ring-cta/20">
+            Nem mennél el egyedül?{" "}
+            <Link href="/tarsat-keresek" className="font-semibold text-cta underline-offset-4 hover:underline">
+              Keresünk neked társat
+            </Link>
+            : kis csoportba osztunk olyanokkal, akik szintén ide vagy hasonló helyre mennének.
+          </p>
+
         </div>
       </article>
 

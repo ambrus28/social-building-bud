@@ -57,6 +57,7 @@ const HU_TO_EN: Record<string, string> = {
   "egyedul-az-unnepekre-budapesten": "alone-for-the-holidays-in-budapest",
   "ciposdoboz-akcio-2026-budapest": "christmas-shoebox-appeal-budapest",
   "angol-nyelvu-kozossegek-budapesten": "english-speaking-communities-in-budapest",
+  "sporttars-futotars-kereses-budapesten": "find-a-running-or-workout-buddy-in-budapest",
 };
 
 const EN_TO_HU: Record<string, string> = Object.fromEntries(

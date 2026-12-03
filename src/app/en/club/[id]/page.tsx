@@ -217,6 +217,14 @@ export default async function ClubPageEn({ params }: Props) {
             themselves.
           </p>
 
+          <p className="mt-4 rounded-xl bg-cta/10 px-4 py-3 text-sm text-ink/80 ring-1 ring-inset ring-cta/20">
+            Don&apos;t want to go alone?{" "}
+            <Link href="/en/find-a-buddy" className="font-semibold text-cta underline-offset-4 hover:underline">
+              We&apos;ll find you a buddy
+            </Link>
+            : we put you in a small group with people who want to go to this or a similar club.
+          </p>
+
         </div>
       </article>
 

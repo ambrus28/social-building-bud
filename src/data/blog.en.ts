@@ -5245,4 +5245,104 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "find-a-running-or-workout-buddy-in-budapest",
+    title: "How to find a running or workout buddy in Budapest: 5 ways that work",
+    metaTitle: "Find a running or workout buddy in Budapest: 5 ways",
+    description:
+      "How to find a running, hiking or workout buddy in Budapest: clubs, Strava and Meetup, teammate-finder groups, friendship apps and our Find a buddy programme.",
+    kind: "guide",
+    category: "Sport",
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    body: [
+      {
+        type: "p",
+        text: "It's harder to exercise regularly on your own: after bad weather, a tiring day or a long shift it's easy to skip a session when nobody is waiting for you. A 2024 study found that older adults who talked with peers about their exercise increased and sustained their activity better than those relying on self-motivation. There are several ways to find a buddy in Budapest, listed here from the easiest to the one that takes the most organising.",
+      },
+      {
+        type: "citation",
+        text: "Harvard Health Publishing: why exercising with others helps your motivation more than going it alone",
+        href: "https://www.health.harvard.edu/heart-health/need-more-inspiration-to-exercise-dont-go-it-alone",
+      },
+      { type: "h2", text: "1. Join a regular club, the buddies are already there" },
+      {
+        type: "p",
+        text: "The simplest route is to look for an event rather than one specific person, somewhere the same people turn up every week. After a few weeks you're running with familiar faces, and arranging a weekend run together comes naturally.",
+      },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Garmin Running Club",
+            href: "/en/club/garmin-running-club",
+            note: "Coached runs in Városliget on Tuesdays and Thursdays from 18:00, with slower and faster groups.",
+          },
+          {
+            name: "Mozaik Med community run",
+            href: "/en/club/mozaik-med-futas",
+            note: "Every Tuesday from 18:00, usually on Margaret Island, in several pace groups.",
+          },
+          {
+            name: "Running Latte Club",
+            href: "/en/club/running-latte-club",
+            note: "Wednesday evenings and weekend mornings, followed by coffee, with 80-120 people per run.",
+          },
+          {
+            name: "Budapest Hikers",
+            href: "/en/club/budapest-hikers",
+            note: "One organised hike a month in English, if you're after a hiking buddy.",
+          },
+        ],
+      },
+      { type: "h2", text: "2. Strava clubs and Meetup groups" },
+      {
+        type: "p",
+        text: "Many Budapest running groups post their runs on Strava or Meetup; Pace & Pour, for example, uses Strava. Once you join a club you can see who runs at a similar pace and in your area, and who is going to each event.",
+      },
+      { type: "h2", text: "3. Teammate-finder Facebook groups" },
+      {
+        type: "p",
+        text: "For football, basketball, volleyball or tennis, lots of people look for players in hobby teammate-finder Facebook groups when someone drops out. It's quick but irregular: good for a one-off game, less so for a steady training partner.",
+      },
+      { type: "h2", text: "4. Friendship apps" },
+      {
+        type: "p",
+        text: "Bumble For Friends and similar apps match people by profile, and many list sport as an interest. You see who you're meeting in advance, but lots of messaging often leads to few actual meetups. We cover them in our post on friendship apps in Budapest.",
+      },
+      { type: "h2", text: "5. Find a buddy: a small group at an existing club's event" },
+      {
+        type: "p",
+        text: "If you'd rather not walk into a club alone, you can sign up for Budapesti Közösségek' Find a buddy programme and tell us what you'd like to do, such as running, hiking or board games. Each week we put together small groups of 4-6 people with similar interests and email you a shared time at an existing club's public event. That way you don't arrive as a stranger, you already know a few people there. It's free, and you sign up on the Find a buddy page.",
+      },
+      { type: "h2", text: "Tips for your first session together" },
+      {
+        type: "list",
+        items: [
+          "Make the first meetup in a public place, such as a club session or a busy running loop",
+          "Agree on pace and distance in advance so nobody feels uncomfortable",
+          "A fixed time works better than \"let's message each other\"",
+          "If you don't click, that's fine: there's always someone else at the club",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Where can I find a running buddy in Budapest?",
+            a: "The easiest way is a regular running club with several pace groups, such as Garmin Running Club, the Mozaik Med community run or Running Latte Club. If you'd rather not go alone, our Find a buddy programme puts you in a small group with other sign-ups.",
+          },
+          {
+            q: "Is there a free workout buddy finder in Budapest?",
+            a: "Yes, Budapesti Közösségek' Find a buddy programme is free: you sign up, and each week we form small groups that meet at an existing club's public event.",
+          },
+          {
+            q: "Is it safe to exercise with strangers?",
+            a: "It's safest when the first meetup is in a public place at an organised club event, not one-on-one. That's why we arrange Find a buddy groups at existing clubs' events.",
+          },
+        ],
+      },
+    ],
+  },
 ];
