@@ -15,6 +15,7 @@ import {
   Leaf,
   Mic,
   Mountain,
+  Palette,
   Music,
   PenLine,
   Presentation,
@@ -50,6 +51,7 @@ const ICONS: Record<string, LucideIcon> = {
   "Vegán / Vegetáriánus": Leaf,
   "Írói kör / Irodalom": PenLine,
   "Önkéntesség / Közösségi akció": HandHeart,
+  Alkotás: Palette,
 };
 
 export function CategoryIcon({ category, size = 20 }: { category: string; size?: number }) {

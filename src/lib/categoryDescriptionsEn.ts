@@ -18,6 +18,7 @@ const DESCRIPTIONS_EN: Record<string, string> = {
   "Stand-up / Improv": "Stand-up comedy and improv nights.",
   "Írói kör / Irodalom": "Writing circles and literary communities.",
   Fotózás: "Photo walks and creative photography meetups.",
+  Alkotás: "Drawing, sketching and making things together.",
 };
 
 export function getCategoryDescriptionEn(category: string): string {

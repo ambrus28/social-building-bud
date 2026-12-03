@@ -17,6 +17,7 @@ function huToEn(pathname: string): string {
   if (pathname === "/") return "/en";
   if (pathname === "/about") return "/en/about";
   if (pathname === "/ezen-a-heten") return "/en/this-week";
+  if (pathname === "/tarsat-keresek") return "/en/find-a-buddy";
   if (pathname === "/blog") return "/en/blog";
   if (pathname === "/klubok") return "/en/clubs";
 
@@ -42,6 +43,7 @@ function enToHu(pathname: string): string {
   if (pathname === "/en") return "/";
   if (pathname === "/en/about") return "/about";
   if (pathname === "/en/this-week") return "/ezen-a-heten";
+  if (pathname === "/en/find-a-buddy") return "/tarsat-keresek";
   if (pathname === "/en/blog") return "/blog";
   if (pathname === "/en/clubs") return "/klubok";
 

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogBody from "@/components/BlogBody";
+import BuddyCta from "@/components/BuddyCta";
+import { showBuddyOnPost } from "@/lib/buddy";
 import { getPostBySlug, posts } from "@/data/blog";
 import { getEnBlogSlug } from "@/lib/blogSlugMap";
 import { categoryHref } from "@/lib/slug";
@@ -128,6 +130,8 @@ export default async function BlogPostPage({
       <div className="rounded-2xl bg-paper p-6 shadow-sm sm:p-8">
         <BlogBody blocks={post.body} />
       </div>
+
+      {showBuddyOnPost(post.slug, "hu") && <BuddyCta locale="hu" className="mt-10" />}
 
       <div className="mt-10 border-t-2 border-ink/10 pt-6">
         <Link

@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: base, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/klubok`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/tarsat-keresek`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/ezen-a-heten`, lastModified: now, changeFrequency: "daily", priority: 0.8 },
     { url: `${base}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
     ...getCategories().map((category) => ({
@@ -38,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/en`, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/en/clubs`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/en/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${base}/en/find-a-buddy`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/en/this-week`, lastModified: now, changeFrequency: "daily", priority: 0.8 },
     { url: `${base}/en/about`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
     ...getAllCategoriesEn().map(({ en }) => ({

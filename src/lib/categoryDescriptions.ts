@@ -1,6 +1,7 @@
 const DESCRIPTIONS: Record<string, string> = {
   "Bor / Gasztro": "Borkóstolók és gasztroesemények Budapest-szerte.",
   Fotózás: "Fotós séták és közösségi alkotóprogramok.",
+  Alkotás: "Közös rajzolás és alkotós találkozók.",
   "Jóga / Wellness": "Szabadtéri jóga és wellness-közösségek.",
   Karaoke: "Karaoke-esték és zenés összejövetelek.",
   "Katolikus Közösségek": "Imacsoportok, kórusok és hitmélyítő közösségek Budapesten és országszerte.",

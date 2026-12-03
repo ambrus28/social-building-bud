@@ -26,6 +26,7 @@ const CATEGORY_EN: Record<string, CategoryEn> = {
   "Stand-up / Improv": { name: "Stand-up / Improv", slug: "stand-up-improv" },
   "Írói kör / Irodalom": { name: "Writing / Literature", slug: "writing-literature" },
   Fotózás: { name: "Photography", slug: "photography" },
+  Alkotás: { name: "Art / Making", slug: "art-making" },
 };
 
 export function getCategoryEn(huCategory: string): CategoryEn {

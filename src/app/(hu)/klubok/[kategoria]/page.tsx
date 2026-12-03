@@ -7,6 +7,8 @@ import { getCategorySeo } from "@/lib/categorySeo";
 import { categoryHref, categorySlug, getCategoryBySlug } from "@/lib/slug";
 import { getCategoryEn } from "@/lib/categoriesEn";
 import RelatedPosts from "@/components/RelatedPosts";
+import BuddyCta from "@/components/BuddyCta";
+import { BUDDY_CATEGORIES } from "@/lib/buddy";
 import { posts } from "@/data/blog";
 import { newestInCategory } from "@/lib/relatedPosts";
 
@@ -173,6 +175,8 @@ export default async function CategoryPage({ params }: Props) {
           </li>
         ))}
       </ol>
+
+      {BUDDY_CATEGORIES.has(category) && <BuddyCta locale="hu" className="mt-12" />}
 
       <RelatedPosts
         posts={newestInCategory(posts, category)}
