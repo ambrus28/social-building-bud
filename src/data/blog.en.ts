@@ -5456,4 +5456,107 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "no-one-to-go-to-concerts-or-events-with-budapest",
+    title: "No one to go to concerts, shows or exhibitions with? How to find a culture buddy in Budapest",
+    metaTitle: "No one to go to concerts with? Find a culture buddy in Budapest",
+    description:
+      "What to do when you have no one to go to a concert, exhibition or show with in Budapest: going alone, culture communities where you meet the same people, and Find a buddy.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    body: [
+      {
+        type: "p",
+        text: "A concert, an exhibition or a comedy night comes up that you'd like to see, but your friends are busy or not interested. Most people end up staying home. There are three better options: go alone, join a culture community where there's always company, or find someone who wants to go to the same things.",
+      },
+      { type: "h2", text: "1. Go alone, it's more common than you think" },
+      {
+        type: "list",
+        items: [
+          "Going to exhibitions and the cinema alone is completely normal, and often better because you go at your own pace",
+          "At a concert, stand near the bar or the front, where it's easiest to start talking to people next to you",
+          "At comedy nights and open mics everyone chats in the break, and a simple question about the show is enough",
+          "Pick smaller venues: it's easier to meet people in a small club than in an arena",
+        ],
+      },
+      { type: "h2", text: "2. Join a culture community where there's always company" },
+      {
+        type: "p",
+        text: "If you want to go to this kind of event regularly, a community is the easiest route: you see the same people, and shared interests make conversation easy. A few from our list:",
+      },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Hot Paprika Comedy",
+            href: "/en/club/hot-paprika-comedy",
+            note: "An English-language stand-up community with three nights a week of open mics and comedy shows in the city centre.",
+          },
+          {
+            name: "Budapest Philosophy Group",
+            href: "/en/club/budapest-philosophy-group",
+            note: "An English-language philosophy discussion group on Thursday evenings in a café, no prior knowledge needed.",
+          },
+          {
+            name: "Sketch Circle Budapest",
+            href: "/en/club/sketch-circle-budapest",
+            note: "Drawing together one Saturday a month, for example at Millenáris or on Margaret Island, beginners welcome.",
+          },
+          {
+            name: "Take a Photo Walk Budapest",
+            href: "/en/club/take-a-photo-walk-budapest",
+            note: "Photo walks every few months in different locations, phones welcome.",
+          },
+          {
+            name: "Budapest Writers Circle",
+            href: "/en/club/budapest-writers-circle",
+            note: "A monthly writing evening in a city-centre café, with short writing sprints and optional reading aloud.",
+          },
+          {
+            name: "Fonó Wednesday folk dance house",
+            href: "/en/club/fono-szerda-tanchaz",
+            note: "A folk dance house with live music every Wednesday, a beginner class and rotating partners, so you can come alone.",
+          },
+        ],
+      },
+      { type: "h2", text: "3. Find someone who'd go to the same things" },
+      {
+        type: "p",
+        text: "If you want a specific event partner, such as someone to go to a concert or exhibition with once a month, you can sign up on Budapesti Közösségek' Find a buddy page. Tell us what you're into and when you're free, and we'll connect you with someone looking for something similar. We only share contact details once you've both said yes. It's free, and it's not a dating service.",
+      },
+      {
+        type: "p",
+        text: "If you'd rather meet people in a small group, dinners with strangers are a good way in too; we cover them in our post on friendship apps in Budapest.",
+      },
+      { type: "h2", text: "Tips for going to an event with someone new" },
+      {
+        type: "list",
+        items: [
+          "Make the first meetup in a busy public place, and tell someone where you're going",
+          "Agree in advance who buys the tickets, so it isn't awkward at the box office",
+          "If it went well, plan the next one right there",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Is it awkward to go to a concert or the theatre alone?",
+            a: "No, plenty of people go alone, especially to exhibitions, the cinema and smaller gigs. At a small venue or a comedy night it's also easier to start talking to people in the break.",
+          },
+          {
+            q: "Where can I find someone to go to events with in Budapest?",
+            a: "In a culture community, such as a comedy, philosophy, drawing or writing group, where you see the same people regularly. If you want a specific partner, our Find a buddy page connects you with someone who'd go to similar events.",
+          },
+          {
+            q: "Is Find a buddy a dating service?",
+            a: "No. The aim is to find an event partner or a friend who enjoys the same things. We only share contact details after a mutual yes.",
+          },
+        ],
+      },
+    ],
+  },
 ];

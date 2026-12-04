@@ -23,7 +23,9 @@ const STEPS = [
 
 export default function BuddyPageEn() {
   return (
-    <div className="mx-auto max-w-2xl px-6 py-12">
+    <div className="mx-auto max-w-6xl px-6 py-12">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
+        <div>
       <h1 style={{ fontFamily: "var(--font-display)" }} className="text-3xl leading-tight tracking-tight text-ink sm:text-4xl">
         Find a buddy
       </h1>
@@ -44,11 +46,16 @@ export default function BuddyPageEn() {
         This is a free pilot, not a dating service. We only share your contact details once you agree to a suggested match. See the privacy notice below for details.
       </p>
 
-      <div className="mt-8">
-        <BuddySignupForm locale="en" />
+        </div>
+
+        <div className="lg:sticky lg:top-6">
+          <BuddySignupForm locale="en" />
+        </div>
       </div>
 
-      <BuddyPrivacy locale="en" />
+      <div className="max-w-3xl">
+        <BuddyPrivacy locale="en" />
+      </div>
     </div>
   );
 }

@@ -5615,6 +5615,109 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "nincs-kivel-elmenni-koncertre-szinhazba-budapesten",
+    title: "Nincs kivel elmenned koncertre, színházba vagy kiállításra? Így találsz programtársat Budapesten",
+    metaTitle: "Nincs kivel elmenni koncertre vagy színházba? Programtárs Budapesten",
+    description:
+      "Mit tehetsz, ha nincs kivel elmenned koncertre, kiállításra vagy előadásra Budapesten: egyedül menni, kulturális közösségek, ahol rendszeresen találkozol emberekkel, és a Társat keresek.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    body: [
+      {
+        type: "p",
+        text: "Megjelenik egy koncert, egy kiállítás vagy egy stand-up est, ami érdekelne, de a barátaid épp nem érnek rá, vagy nem érdekli őket. Ilyenkor a legtöbben inkább otthon maradnak. Pedig három megoldás is van: elmenni egyedül, járni egy kulturális közösségbe, ahol mindig van társaság, vagy keresni valakit, aki pont ugyanezt szeretné.",
+      },
+      { type: "h2", text: "1. Menj el egyedül, ez gyakoribb, mint gondolnád" },
+      {
+        type: "list",
+        items: [
+          "Kiállításra és moziba egyedül menni teljesen átlagos, sokszor jobb is, mert a saját tempódban nézel mindent",
+          "Koncerten állj a pult vagy a színpad közelébe, ott a legkönnyebb szóba elegyedni a mellette állókkal",
+          "Stand-up esten és nyílt mikrofonon a szünetben mindenki kint beszélget, ilyenkor egy egyszerű kérdés az előadásról elég",
+          "Válassz kisebb helyszínt: egy kis klubban könnyebb ismerkedni, mint egy aréna nézőterén",
+        ],
+      },
+      { type: "h2", text: "2. Járj kulturális közösségbe, ahol mindig van társaság" },
+      {
+        type: "p",
+        text: "Ha rendszeresen szeretnél ilyen programokra járni, egy közösség a legegyszerűbb: ugyanazokkal találkozol, és a közös érdeklődés miatt könnyű a beszélgetés. Néhány a listánkról:",
+      },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Hot Paprika Comedy",
+            href: "/klub/hot-paprika-comedy",
+            note: "Angol nyelvű stand-up közösség heti három estével, nyílt mikrofonnal és comedy estekkel a belvárosban.",
+          },
+          {
+            name: "Budapest Philosophy Group",
+            href: "/klub/budapest-philosophy-group",
+            note: "Angol nyelvű filozófiai beszélgetőkör csütörtök esténként egy kávézóban, előzetes tudás nélkül.",
+          },
+          {
+            name: "Sketch Circle Budapest",
+            href: "/klub/sketch-circle-budapest",
+            note: "Közös rajzolás havonta egy szombaton, például a Millenárison vagy a Margitszigeten, kezdőknek is.",
+          },
+          {
+            name: "Take a Photo Walk Budapest",
+            href: "/klub/take-a-photo-walk-budapest",
+            note: "Fotós séták néhány havonta változó helyszíneken, telefonnal is lehet jönni.",
+          },
+          {
+            name: "Budapest Writers Circle",
+            href: "/klub/budapest-writers-circle",
+            note: "Havi írós est egy belvárosi kávéházban, rövid írási blokkokkal és felolvasással.",
+          },
+          {
+            name: "Fonó Szerda táncház",
+            href: "/klub/fono-szerda-tanchaz",
+            note: "Élőzenés táncház minden szerdán, kezdő tánctanítással és párcserével, így egyedül is lehet jönni.",
+          },
+        ],
+      },
+      { type: "h2", text: "3. Keress valakit, aki ugyanoda menne" },
+      {
+        type: "p",
+        text: "Ha konkrét programtársat keresel, például valakit, akivel havonta elmentek egy koncertre vagy kiállításra, a Budapesti Közösségek Társat keresek oldalán feliratkozhatsz. Megadod, mi érdekel és mikor érsz rá, mi pedig összekötünk valakivel, aki hasonlót keres. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. A program ingyenes, és nem társkereső.",
+      },
+      {
+        type: "p",
+        text: "Ha inkább kisebb társaságban ismerkednél, a vacsorák idegenekkel is jó belépők: erről a barátkozós appokról szóló posztunkban írtunk részletesen.",
+      },
+      { type: "h2", text: "Tippek, ha egy idegennel mész programra" },
+      {
+        type: "list",
+        items: [
+          "Az első alkalom legyen nyilvános, forgalmas helyen, és szólj valakinek, hova mész",
+          "Előre beszéljétek meg, ki veszi a jegyet, hogy ne legyen kínos a pénztárnál",
+          "Ha jól sikerült, rögtön ott beszéljétek meg a következőt",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Kínos egyedül elmenni koncertre vagy színházba?",
+            a: "Nem, sokan járnak egyedül, főleg kiállításra, moziba és kisebb koncertekre. Egy kisebb helyszínen vagy egy stand-up esten ráadásul könnyebb a szünetben szóba elegyedni másokkal.",
+          },
+          {
+            q: "Hol találok programtársat Budapesten?",
+            a: "Egy kulturális közösségben, például stand-up, filozófiai kör, rajzolós vagy írós csoport, ahol rendszeresen ugyanazokkal találkozol. Ha konkrét társat keresel, a Társat keresek oldalon összekötünk valakivel, aki hasonló programokra járna.",
+          },
+          {
+            q: "A Társat keresek társkereső?",
+            a: "Nem. A cél, hogy programtársat vagy barátot találj, akivel közös dolgokat szerettek. Az elérhetőségeket csak kölcsönös igen után adjuk át.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

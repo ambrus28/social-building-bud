@@ -23,7 +23,9 @@ const STEPS = [
 
 export default function BuddyPage() {
   return (
-    <div className="mx-auto max-w-2xl px-6 py-12">
+    <div className="mx-auto max-w-6xl px-6 py-12">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
+        <div>
       <h1 style={{ fontFamily: "var(--font-display)" }} className="text-3xl leading-tight tracking-tight text-ink sm:text-4xl">
         Társat keresek
       </h1>
@@ -45,11 +47,16 @@ export default function BuddyPage() {
         párosításra igent mondasz. A részleteket lent, az adatkezelési tájékoztatóban találod.
       </p>
 
-      <div className="mt-8">
-        <BuddySignupForm locale="hu" />
+        </div>
+
+        <div className="lg:sticky lg:top-6">
+          <BuddySignupForm locale="hu" />
+        </div>
       </div>
 
-      <BuddyPrivacy locale="hu" />
+      <div className="max-w-3xl">
+        <BuddyPrivacy locale="hu" />
+      </div>
     </div>
   );
 }
