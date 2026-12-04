@@ -5504,6 +5504,117 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "uj-ev-uj-kozosseg-budapesten",
+    title: "Új év, új közösség: hova csatlakozz januárban Budapesten?",
+    metaTitle: "Új év, új közösség: januári kezdés Budapesten",
+    description:
+      "Újévi fogadalom, ami meg is marad: rendszeres budapesti közösségek futáshoz, túrához, táncházhoz, társasjátékhoz, könyvklubhoz és meditációhoz, ahova januárban is beállhatsz.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    body: [
+      {
+        type: "p",
+        text: "Január az az időszak, amikor a legtöbben elhatározzák, hogy többet mozognak, kevesebbet ülnek otthon, vagy végre új emberekkel ismerkednek. Egy közösséghez csatlakozni azért jó fogadalom, mert nem csak akaraterő kell hozzá: egy fix időpont és pár ismerős arc a hét közepén is elvisz, amikor kedved nincs.",
+      },
+      { type: "h2", text: "Mit mond a kutatás az újévi fogadalmakról?" },
+      {
+        type: "p",
+        text: "Egy 2020-as, több mint ezer résztvevős svéd kísérletben egy év után a fogadalomtevők 55 százaléka mondta, hogy sikerült megtartania a fogadalmát. Akik valami felé haladó célt fogalmaztak meg, például hogy rendszeresen futni fognak, sikeresebbek voltak (58,9 százalék), mint akik valamit el akartak kerülni (47,1 százalék). Azok is jobban teljesítettek, akik némi támogatást kaptak.",
+      },
+      {
+        type: "citation",
+        text: "PLOS ONE: nagyszabású kísérlet az újévi fogadalmakról (angolul)",
+        href: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097",
+      },
+      {
+        type: "p",
+        text: "A gyakorlatban ez azt jelenti, hogy a 'nem leszek annyit egyedül' helyett jobban működik egy konkrét cél, például: 'minden csütörtökön elmegyek társasjátékozni'. Egy rendszeresen találkozó közösség pedig pont azt a támogatást adja, ami a kutatás szerint segít.",
+      },
+      { type: "h2", text: "Közösségek, ahova januárban is beállhatsz" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Garmin Running Club",
+            href: "/klub/garmin-running-club",
+            note: "Futás: kedden és csütörtökön 18 órától a Városligetben, edzőkkel, lassabb és gyorsabb csoporttal.",
+          },
+          {
+            name: "Mozaik Med közösségi futás",
+            href: "/klub/mozaik-med-futas",
+            note: "Futás: minden kedden 18 órától, általában a Margitszigeten, több tempócsoportban.",
+          },
+          {
+            name: "Túrázók Baráti Köre",
+            href: "/klub/turazok-baratikore",
+            note: "Túra: havonta több vezetett hétvégi túra a Budai-hegységben és távolabb.",
+          },
+          {
+            name: "Hagyományok Háza beavató táncház",
+            href: "/klub/hagyomanyok-haza-tanchaz",
+            note: "Tánc: szombat esténként kezdő tánctanítás élőzenével. Decemberi szünet után 2027. január 23-án indul újra, ez jó alkalom a kezdésre.",
+          },
+          {
+            name: "Fonó Szerda táncház",
+            href: "/klub/fono-szerda-tanchaz",
+            note: "Tánc: minden szerdán 19 órától, kezdő tánctanítással, párcserével, így egyedül is lehet jönni.",
+          },
+          {
+            name: "Andúril Társasjáték Klub",
+            href: "/klub/anduril-tarsasjatek-klub",
+            note: "Társasjáték: minden csütörtökön 18 órától, játékmesterekkel, akik elmagyarázzák a szabályokat.",
+          },
+          {
+            name: "Kortárs és Kedvelt Könyvklub (FSZEK)",
+            href: "/klub/fszek-kortars-es-kedvelt-konyvklub",
+            note: "Könyvklub: havonta kedd este, a januári alkalom január 12-én lesz. Ingyenes, de e-mailben előre regisztrálni kell.",
+          },
+          {
+            name: "Okūma vasárnapi csendes meditáció",
+            href: "/klub/okuma-csendes-meditacio",
+            note: "Meditáció: vasárnap esténként teaszertartás és 30 perc csendes ülés, tapasztalat nélkül is.",
+          },
+          {
+            name: "Heti Betevő",
+            href: "/klub/heti-betevo",
+            note: "Önkéntesség: minden vasárnap főzés és ételosztás, egy-egy alkalomra is be lehet állni.",
+          },
+        ],
+      },
+      { type: "h2", text: "Hogyan maradj benne februárban is?" },
+      {
+        type: "list",
+        items: [
+          "Válassz egyetlen közösséget, ne ötöt: egy heti alkalom többet ér, mint öt félbehagyott",
+          "Írd be a naptáradba az első három alkalmat, mert az első néhány után már ismerős arcok várnak",
+          "Fogalmazd meg konkrétan: nem 'többet mozgok', hanem 'kedden 18 órakor futok a Margitszigeten'",
+          "Ha egyedül nem mennél el, a Társat keresek oldalon összekötünk valakivel, aki ugyanezt keresi",
+          "A heti programokat napokra bontva az Ezen a héten oldalon találod",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Milyen újévi fogadalmat érdemes tenni, ha új embereket szeretnék megismerni?",
+            a: "Egy konkrét, rendszeres programot, például hogy minden héten ugyanarra a futásra, társasjáték-estre vagy táncházba jársz. A kutatások szerint a valami felé haladó, konkrét célokat tartják meg nagyobb arányban, és egy közösség a támogatást is megadja hozzá.",
+          },
+          {
+            q: "Lehet januárban kezdőként csatlakozni?",
+            a: "Igen. Az itt felsorolt közösségek nagy része egész évben fogad kezdőket, a Hagyományok Háza beavató táncháza pedig január 23-án indul újra kifejezetten kezdőknek.",
+          },
+          {
+            q: "Mi van, ha egyedül nem merek elmenni?",
+            a: "A legtöbb klubban sokan egyedül érkeznek. Ha mégis társsal mennél, a Társat keresek oldalon feliratkozhatsz, és összekötünk valakivel, aki ugyanazt szeretné csinálni.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

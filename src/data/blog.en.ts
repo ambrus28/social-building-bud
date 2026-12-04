@@ -5345,4 +5345,115 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "new-year-new-community-budapest",
+    title: "New year, new community: what to join in Budapest in January",
+    metaTitle: "New year, new community: start in Budapest in January",
+    description:
+      "A New Year's resolution that sticks: regular Budapest communities for running, hiking, folk dance, board games, book clubs and meditation that you can join in January.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    body: [
+      {
+        type: "p",
+        text: "January is when most people decide to move more, stay home less, or finally meet new people. Joining a community makes a good resolution because it doesn't rely on willpower alone: a fixed time and a few familiar faces get you out mid-week, even when you don't feel like it.",
+      },
+      { type: "h2", text: "What does research say about New Year's resolutions?" },
+      {
+        type: "p",
+        text: "In a 2020 Swedish experiment with more than a thousand participants, 55 percent said a year later that they had kept their resolution. People who set approach-oriented goals, such as running regularly, did better (58.9 percent) than those trying to avoid something (47.1 percent). Those who received some support also did better.",
+      },
+      {
+        type: "citation",
+        text: "PLOS ONE: a large-scale experiment on New Year's resolutions",
+        href: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0234097",
+      },
+      {
+        type: "p",
+        text: "In practice, \"I won't be alone so much\" works less well than a concrete goal such as \"I'll go to board game night every Thursday\". A regular community provides exactly the kind of support the research points to.",
+      },
+      { type: "h2", text: "Communities you can join in January" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Garmin Running Club",
+            href: "/en/club/garmin-running-club",
+            note: "Running: Tuesdays and Thursdays from 18:00 in Városliget, coached, with slower and faster groups.",
+          },
+          {
+            name: "Mozaik Med community run",
+            href: "/en/club/mozaik-med-futas",
+            note: "Running: every Tuesday from 18:00, usually on Margaret Island, in several pace groups.",
+          },
+          {
+            name: "Budapest Hikers",
+            href: "/en/club/budapest-hikers",
+            note: "Hiking: one organised hike a month in English.",
+          },
+          {
+            name: "Hungarian Heritage House folk dance house",
+            href: "/en/club/hagyomanyok-haza-tanchaz",
+            note: "Dance: Saturday evening beginner classes with live music. After a December break it restarts on 23 January 2027, a good moment to start.",
+          },
+          {
+            name: "Fonó Wednesday folk dance house",
+            href: "/en/club/fono-szerda-tanchaz",
+            note: "Dance: every Wednesday from 19:00 with a beginner class and rotating partners, so you can come alone.",
+          },
+          {
+            name: "Casual Board Games and Beers",
+            href: "/en/club/casual-board-games-and-beers",
+            note: "Board games: every Tuesday from 17:00 in English, drop in whenever you can.",
+          },
+          {
+            name: "Közkincs English Book Club",
+            href: "/en/club/kozkincs-english-book-club",
+            note: "Book club: monthly in English, usually on the last Wednesday of the month.",
+          },
+          {
+            name: "Okūma Sunday silent meditation",
+            href: "/en/club/okuma-csendes-meditacio",
+            note: "Meditation: Sunday evenings, a tea ceremony and 30 minutes of silent sitting, no experience needed.",
+          },
+          {
+            name: "International Socializing in Budapest",
+            href: "/en/club/international-socializing-budapest",
+            note: "Meeting people: every Saturday from 20:00 at Kovász Kultúrbár, in English.",
+          },
+        ],
+      },
+      { type: "h2", text: "How to still be going in February" },
+      {
+        type: "list",
+        items: [
+          "Pick one community, not five: one weekly habit beats five abandoned ones",
+          "Put the first three sessions in your calendar, since after a few visits you'll see familiar faces",
+          "Make it concrete: not \"exercise more\" but \"run on Margaret Island on Tuesdays at 18:00\"",
+          "If you'd rather not go alone, our Find a buddy page connects you with someone looking for the same",
+          "See the weekly events day by day on our This week page",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What New Year's resolution helps if I want to meet new people?",
+            a: "A concrete, regular plan, such as going to the same run, board game night or folk dance house every week. Research suggests concrete, approach-oriented goals are kept more often, and a community adds the support.",
+          },
+          {
+            q: "Can I join as a beginner in January?",
+            a: "Yes. Most communities listed here welcome beginners all year, and the Hungarian Heritage House folk dance house restarts on 23 January specifically for beginners.",
+          },
+          {
+            q: "What if I don't want to go alone?",
+            a: "Lots of people arrive alone at most clubs. If you'd still like company, sign up on our Find a buddy page and we'll connect you with someone who wants to do the same.",
+          },
+        ],
+      },
+    ],
+  },
 ];
