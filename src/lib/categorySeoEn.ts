@@ -19,13 +19,14 @@ const SEO_EN: Record<string, CategorySeoEn> = {
     ],
   },
   "Nyelvcsere / Networking": {
-    h1: "Language exchange and networking communities in Budapest",
+    h1: "Language exchange in Budapest: weekly events and meetups",
     title: "Language exchange in Budapest: weekly events and meetups",
     description:
       "Where to practise languages in Budapest: weekly language exchange nights, a Hungarian conversation club and social meetups for expats. Times, venues and links.",
     intro: [
       "Language exchange events work well as a first community because everyone shows up with the same intention: talking to strangers. You don't need to break into an existing group, the format itself does that work for you.",
       "There are two reliable weekly evenings: Wednesdays from 19:00 at Beer People in District VI, and Saturdays from 20:00 at Kovász Kultúrbár in District VIII, both English-language social nights. If you're learning Hungarian, Kerek Perec Hungarian Club runs practice sessions led by language teachers. This list is hand-curated and kept up to date by Budapesti Közösségek.",
+      "A typical Budapest language exchange night is informal: you get a drink, join a table or a group standing at the bar, and switch between languages as the conversation goes. Locals come to practise English, expats and students come to meet people and pick up some Hungarian. For focused one-to-one practice, look for a tandem partner, which we explain in our guide on how language exchange works in Budapest.",
     ],
     faq: [
       {
@@ -35,6 +36,14 @@ const SEO_EN: Record<string, CategorySeoEn> = {
       {
         q: "How does a language exchange night work?",
         a: "You arrive, get a drink and join a group. Most Budapest evenings are informal English-language socials without separate language tables. For focused practice, find a tandem partner; we explain how in our post on how language exchange works in Budapest.",
+      },
+      {
+        q: "What is a language exchange?",
+        a: "A meetup or a pair of people where each person helps the other practise a language they speak well. In Budapest it usually means a social evening in a bar or café where locals, expats and students mix and talk in English, Hungarian and other languages.",
+      },
+      {
+        q: "Do I need to sign up for a language exchange in Budapest?",
+        a: "For the weekly Meetup evenings it's worth RSVPing so organisers know how many are coming, but you can usually just turn up. Check the group's page on the day in case the venue or time changes.",
       },
       {
         q: "Can I practise Hungarian at a language exchange in Budapest?",

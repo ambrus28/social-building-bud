@@ -8,6 +8,7 @@ import { categoryHref, categorySlug, getCategoryBySlug } from "@/lib/slug";
 import { getCategoryEn } from "@/lib/categoriesEn";
 import RelatedPosts from "@/components/RelatedPosts";
 import BuddyCta from "@/components/BuddyCta";
+import CategorySchedule from "@/components/CategorySchedule";
 import { BUDDY_CATEGORIES } from "@/lib/buddy";
 import { posts } from "@/data/blog";
 import { newestInCategory } from "@/lib/relatedPosts";
@@ -17,6 +18,10 @@ const SITE_URL = "https://www.sociallybudapest.hu";
 type Props = {
   params: Promise<{ kategoria: string }>;
 };
+
+
+// A heti időpontok és a dátumos események miatt naponta újragenerálódik.
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return getCategories().map((c) => ({ kategoria: categorySlug(c) }));
@@ -167,6 +172,8 @@ export default async function CategoryPage({ params }: Props) {
           <p key={paragraph}>{paragraph}</p>
         ))}
       </div>
+
+      <CategorySchedule category={category} locale="hu" />
 
       <ol className="mt-10 grid list-none grid-cols-1 gap-5 lg:grid-cols-2">
         {list.map((club) => (
