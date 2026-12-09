@@ -470,14 +470,14 @@ export const posts: BlogPost[] = [
   {
     slug: "tarsasjatek-kozossegek-budapesten",
     title: "5 társasjáték-közösség Budapesten, ahova ingyen csatlakozhatsz",
-    metaTitle: "Társasjáték-estek Budapesten: 5 ingyenes közösség, napokra bontva",
+    metaTitle: "Társasjáték Budapesten: klubok, heti estek és társasjáték-bárok",
     description:
       "Angol nyelvű és magyar társasjáték-esték, ahol modern klasszikusoktól a stratégiai játékokig mindent kipróbálhatsz új emberek társaságában.",
     kind: "listicle",
     category: "Társasjáték",
     author: DEFAULT_AUTHOR,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-06",
+    updatedAt: "2026-12-09",
     body: [
       {
         type: "p",
@@ -529,6 +529,24 @@ export const posts: BlogPost[] = [
         type: "p",
         text: "Az időpontok a klubok saját hirdetései alapján szerepelnek, indulás előtt érdemes a közösség oldalán megnézni, nincs-e változás vagy elmaradás. A TIA Game Cave-re előzetesen online kell jelentkezni, a többi estére jellemzően elég megjelenni.",
       },
+      { type: "h2", text: "Társasjáték-bárok Budapesten: játék klub nélkül" },
+      {
+        type: "p",
+        text: "Ha nem egy klubestre mennél, hanem a barátaiddal vagy egyedül játszanál egy nagy játékgyűjteményből, a társasjáték-bárok és -kávézók a jó választás. Itt nem kell tagnak lenned, és a legtöbb helyen segítenek kiválasztani és elmagyarázni a játékot.",
+      },
+      {
+        type: "clublist",
+        items: [
+          { name: "Board Game Café", href: "https://boardgamecafe.hu", note: "VIII. kerület, Üllői út 46. Minden nap 11-től éjfélig, vasárnap 22-ig van nyitva. A játékdíj felnőtteknek 1450 Ft minden megkezdett 3 órára, ezért a teljes gyűjteményből játszhatsz. Hétfőnként 18 órától Közjáték néven közösségi játékestet tartanak, ide egyedül is lehet menni." },
+          { name: "Game Up Pub", href: "https://gameup.hu", note: "Két helyszín: a VI. kerületi Zichy Jenő utcában és a XIII. kerületi Katona József utcában. Társasjátékos pub nagy játékválasztékkal, az aktuális árakat a honlapjukon találod." },
+          { name: "Enter Bar", href: "https://www.enterbar.hu", note: "XI. kerület, Lágymányosi utca 9. Pub több mint 80 társasjátékkal és konzolokkal, hétköznap 11-től, szombaton 17 órától 23 óráig." },
+          { name: "Cinkelt Kocka", href: "https://cinkeltkocka.hu", note: "XIV. kerület, Thököly út 150. Társasjáték-bolt és kávézó, hétköznap 9 és 20, szombaton 10 és 20 óra között. Indulás előtt érdemes rákérdezni, mikor lehet helyben játszani." },
+        ],
+      },
+      {
+        type: "p",
+        text: "Az árak és a nyitvatartás a helyek saját oldalain szerepelnek (állapot: 2026. december), ezek változhatnak. Ha új embereket is megismernél, a fenti ingyenes klubesteket vagy a Board Game Café hétfői Közjátékát ajánljuk, mert ott nem a saját társaságoddal ülsz le.",
+      },
       { type: "h2", text: "Melyiket válaszd, ha még sosem jártál társasjáték-közösségben?" },
       {
         type: "p",
@@ -546,6 +564,10 @@ export const posts: BlogPost[] = [
       {
         type: "faq",
         items: [
+          {
+            q: "Hol lehet társasjátékozni Budapesten klub nélkül?",
+            a: "Társasjáték-bárokban és -kávézókban, például a VIII. kerületi Board Game Caféban, ahol 1450 forintért 3 órán át a teljes gyűjteményből játszhatsz, vagy a Game Up Pub két helyszínén. Ha új emberekkel játszanál, a hétfői Közjáték vagy a heti klubestek a jobbak.",
+          },
           {
             q: "Hol lehet ingyen társasjátékozni Budapesten?",
             a: "Az itt felsorolt öt közösségnél nincs belépődíj: kedden a Casual Board Games and Beers, hetente többször, változó helyszínen a Board Games in English, csütörtökön az Andúril Társasjáték Klub, a hónap utolsó péntekjén a TIA Game Cave vár. A bárokban a saját fogyasztásodat fizeted.",
@@ -2092,15 +2114,15 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "tancos-kozossegek-budapesten",
-    title: "Táncos közösségek Budapesten: hol kezdd partner nélkül?",
-    metaTitle: "Táncos közösségek Budapesten",
+    title: "Social dance Budapesten: salsa, swing, tangó és táncház, partner nélkül is",
+    metaTitle: "Social dance Budapesten: hol táncolj partner nélkül?",
     description:
-      "Salsa, bachata és más social dance alkalmak Budapesten. Hogyan menj el egyedül, mit vegyél fel, és mit csinálj az első estén.",
+      "Social dance Budapesten: heti táncestek salsától a swingen és a tangón át a táncházig, időpontokkal. Hogyan menj el egyedül, mit vegyél fel, és mit csinálj az első estén.",
     kind: "guide",
     category: "Tánc",
     author: DEFAULT_AUTHOR,
     publishedAt: "2026-09-17",
-    updatedAt: "2026-09-17",
+    updatedAt: "2026-12-09",
     body: [
       {
         type: "p",
@@ -2114,16 +2136,29 @@ export const posts: BlogPost[] = [
       {
         type: "clublist",
         items: [
-          {
-            name: "Latinfo",
-            note: "Latin táncos események gyűjtőoldala Budapesten: salsa, bachata és egyéb social dance alkalmak egy helyen. Ez egy eseménynaptár, és kezdőként pont ezért hasznos: látod, melyik estén hol van program, és nem kell húsz külön Facebook-oldalt követned. Az eseménynaptár szabadon böngészhető, regisztráció nélkül.",
-            href: "https://latinfo.hu/events/",
-          },
+          { name: "Latinfo", href: "/klub/latinfo", note: "A budapesti latin táncélet naptára: salsa, bachata, kizomba és zouk bulik, gyakorlások és táncórák, minden héten több alkalommal. Stílus, DJ és oktató szerint szűrhetsz." },
+          { name: "PepitaKlub hétfői swing est", href: "/klub/pepitaklub-swing-party", note: "Minden hétfőn 19:30-tól lindy hop, balboa, solo jazz és charleston, kezdőbarát estekkel és havonta élőzenével." },
+          { name: "Milonga del Angel", href: "/klub/milonga-del-angel", note: "Argentin tangó milonga élőzenével kedd esténként 21 órától a VIII. kerületben, elsősorban azoknak, akik már tanultak alapokat." },
+          { name: "Fonó Szerda táncház", href: "/klub/fono-szerda-tanchaz", note: "Népi táncház minden szerdán 19 órától, kezdő tánctanítással és párcserével, élőzenével." },
+          { name: "Hagyományok Háza beavató táncház", href: "/klub/hagyomanyok-haza-tanchaz", note: "Szombat esti kezdő táncház a Corvin téren, decemberi szünet után 2027. január 23-án indul újra." },
+          { name: "Saturday Dance Class (women)", href: "/klub/saturday-dance-class-women-leticia", note: "Brazil tánc és fitdance csak nőknek szombatonként a IX. kerületben." },
+        ],
+      },
+      { type: "h2", text: "Heti táncnaptár" },
+      {
+        type: "table",
+        headers: ["Nap", "Stílus", "Hol", "Kezdőknek?"],
+        rows: [
+          ["Hétfő 19:30", "Swing (PepitaKlub)", "Helyszín a honlapjukon", "Igen, kezdőbarát estek is vannak"],
+          ["Kedd 21:00", "Argentin tangó (Milonga del Angel)", "Art's Harmony Studio, VIII. kerület", "Inkább alapok után"],
+          ["Szerda 19:00", "Népi tánc (Fonó)", "Fonó, XI. kerület", "Igen, kezdő tánctanítással"],
+          ["Szombat 19:00", "Népi tánc (Hagyományok Háza)", "Corvin tér, I. kerület", "Igen, januártól"],
+          ["Hetente többször", "Salsa, bachata, kizomba (Latinfo naptár)", "Változó", "Sok bulin van kezdő óra"],
         ],
       },
       {
         type: "p",
-        text: "Ez a kategória jelenleg egyetlen tételből áll a listánkban, és ennek oka van. A budapesti táncos színtér nagyrészt eseményalapú: az emberek estékre járnak, fix klubtagság ritka. A gyűjtőoldal ezért többet ér, mint egy konkrét klub.",
+        text: "A budapesti táncos színtér nagyrészt eseményalapú: az emberek estékre járnak, fix klubtagság ritka. A latin táncoknál ezért a Latinfo naptára a legjobb kiindulópont, a swingnél, a tangónál és a táncháznál viszont minden héten ugyanaz a fix este van.",
       },
       { type: "h2", text: "Mi történik egy social dance estén?" },
       {

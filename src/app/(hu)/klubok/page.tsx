@@ -4,11 +4,12 @@ import HomeContent from "@/components/HomeContent";
 import { clubs, getCategories } from "@/data/clubs";
 import { categoryHref } from "@/lib/slug";
 
-const TITLE = "Klubok";
-const DESCRIPTION = "Böngéssz az összes valódi budapesti közösségi klub között, kategória szerint szűrve.";
+const TITLE = `Klubok Budapesten: ${clubs.length} budapesti klub és közösség listája`;
+const DESCRIPTION =
+  "Budapesti klubok egy listán: futóklub, társasjáték klub, könyvklub, táncház, nyelvcsere, túra, meditáció és ismerkedős estek. Kategóriák szerint, időpontokkal, regisztráció nélkül.";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/klubok", languages: { hu: "/klubok", en: "/en/clubs" } },
   openGraph: {
@@ -73,8 +74,13 @@ export default async function KlubokPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <h1 style={{ fontFamily: "var(--font-display)" }} className="mb-6 text-3xl tracking-tight text-ink">
-        Budapesti Közösségek klubjai
+        Klubok Budapesten
       </h1>
+      <p className="-mt-3 mb-6 max-w-2xl text-ink/75">
+        {clubs.length} budapesti klub és közösség egy helyen, kategóriák szerint: sportklubok és futóklubok, társasjáték
+        klubok, könyvklubok, táncházak, nyelvcsere-estek, túracsoportok és social club jellegű ismerkedős estek. Mindegyik
+        nyitott új tagoknak, a csatlakozáshoz a klub saját oldalán találod a részleteket.
+      </p>
       <HomeContent clubs={clubs} categories={categories} initialCategory={kategoria} initialSearch={q} />
 
       <div className="mt-16 border-t-2 border-ink/10 pt-8">

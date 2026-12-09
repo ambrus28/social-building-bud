@@ -453,14 +453,14 @@ export const postsEn: BlogPost[] = [
   {
     slug: "board-game-communities-budapest",
     title: "5 board game communities in Budapest you can join for free",
-    metaTitle: "Board game nights in Budapest: 5 free groups, day by day",
+    metaTitle: "Board games in Budapest: clubs, weekly nights and board game bars",
     description:
       "English- and Hungarian-language board game nights where you can try everything from modern classics to strategy games among new people.",
     kind: "listicle",
     category: "Társasjáték",
     author: DEFAULT_AUTHOR_EN,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-06",
+    updatedAt: "2026-12-09",
     body: [
       {
         type: "p",
@@ -512,6 +512,24 @@ export const postsEn: BlogPost[] = [
         type: "p",
         text: "Times are taken from each club's own listings, so check their page before you go in case something changes or is cancelled. TIA Game Cave asks you to sign up online in advance; for the others you can usually just turn up.",
       },
+      { type: "h2", text: "Board game bars in Budapest: play without a club" },
+      {
+        type: "p",
+        text: "If you'd rather play with friends or on your own from a big game library instead of joining a club night, board game bars and cafés are the answer. You don't need a membership, and most places help you pick and learn a game.",
+      },
+      {
+        type: "clublist",
+        items: [
+          { name: "Board Game Café", href: "https://boardgamecafe.hu", note: "District VIII, Üllői út 46. Open daily from 11:00 to midnight, until 22:00 on Sundays. Adults pay 1,450 HUF per started 3 hours to play anything from the library. On Mondays from 18:00 their Közjáték community game night welcomes people coming alone." },
+          { name: "Game Up Pub", href: "https://gameup.hu", note: "Two venues: Zichy Jenő utca in District VI and Katona József utca in District XIII. A board game pub with a large selection; current prices are on their website." },
+          { name: "Enter Bar", href: "https://www.enterbar.hu", note: "District XI, Lágymányosi utca 9. A pub with 80+ board games and consoles, open weekdays from 11:00 and Saturdays from 17:00 until 23:00." },
+          { name: "Cinkelt Kocka", href: "https://cinkeltkocka.hu", note: "District XIV, Thököly út 150. Board game shop and café, open weekdays 9-20 and Saturdays 10-20. Ask before you go about playing on site." },
+        ],
+      },
+      {
+        type: "p",
+        text: "Prices and opening hours are from each venue's own site as of December 2026 and may change. If you want to meet new people, the free club nights above or Board Game Café's Monday Közjáték are better, since you won't just sit with your own group.",
+      },
       { type: "h2", text: "Which one should you pick if you've never been to a board game community?" },
       {
         type: "p",
@@ -520,6 +538,10 @@ export const postsEn: BlogPost[] = [
       {
         type: "faq",
         items: [
+          {
+            q: "Where can I play board games in Budapest without joining a club?",
+            a: "At board game bars and cafés, such as Board Game Café in District VIII, where 1,450 HUF gets you 3 hours with the whole library, or at Game Up Pub's two venues. To play with new people, try the Monday Közjáték night or the weekly club nights.",
+          },
           {
             q: "Where can I play board games for free in Budapest?",
             a: "None of the five communities here charge an entry fee: Casual Board Games and Beers on Tuesdays, Board Games in English several times a week at changing venues, Andúril Board Game Club on Thursdays and TIA Game Cave on the last Friday of the month. In bars you just pay for your own drinks.",
@@ -2092,15 +2114,15 @@ export const postsEn: BlogPost[] = [
   },
   {
     slug: "dance-communities-in-budapest",
-    title: "Dance communities in Budapest: where to start without a partner?",
-    metaTitle: "Dance communities in Budapest",
+    title: "Social dance in Budapest: salsa, swing, tango and folk dance, no partner needed",
+    metaTitle: "Social dance in Budapest: where to dance without a partner",
     description:
-      "Salsa, bachata and other social dance nights in Budapest. How to go alone, what to wear, and what to do on your first night.",
+      "Social dance in Budapest: weekly dance nights from salsa to swing, tango and folk dance houses, with times. How to go alone, what to wear and what to do on your first night.",
     kind: "guide",
     category: "Tánc",
     author: DEFAULT_AUTHOR_EN,
     publishedAt: "2026-09-17",
-    updatedAt: "2026-09-17",
+    updatedAt: "2026-12-09",
     body: [
       {
         type: "p",
@@ -2114,16 +2136,29 @@ export const postsEn: BlogPost[] = [
       {
         type: "clublist",
         items: [
-          {
-            name: "Latinfo",
-            note: "A directory of Latin dance events in Budapest: salsa, bachata and other social dance nights in one place. It's a calendar, which makes it useful as a beginner: you can see which night has a program where, without following twenty separate Facebook pages. The event calendar is freely browsable, no registration needed.",
-            href: "https://latinfo.hu/events/",
-          },
+          { name: "Latinfo", href: "/en/club/latinfo", note: "The calendar of Budapest's Latin dance scene: salsa, bachata, kizomba and zouk parties, practice nights and classes, several times a week. Filter by style, DJ and teacher." },
+          { name: "PepitaKlub Monday swing night", href: "/en/club/pepitaklub-swing-party", note: "Lindy Hop, Balboa, Solo Jazz and Charleston every Monday from 19:30, with beginner-friendly nights and a monthly live band." },
+          { name: "Milonga del Angel", href: "/en/club/milonga-del-angel", note: "Argentine tango milonga with live music on Tuesday evenings from 21:00 in District VIII, best once you know the basics." },
+          { name: "Fonó Wednesday folk dance house", href: "/en/club/fono-szerda-tanchaz", note: "Hungarian folk dance house every Wednesday from 19:00 with a beginner class, rotating partners and live music." },
+          { name: "Hungarian Heritage House folk dance house", href: "/en/club/hagyomanyok-haza-tanchaz", note: "Saturday evening beginner folk dance house on Corvin tér, restarting on 23 January 2027 after a December break." },
+          { name: "Saturday Dance Class (women)", href: "/en/club/saturday-dance-class-women-leticia", note: "Brazilian dance and fitdance for women on Saturdays in District IX." },
+        ],
+      },
+      { type: "h2", text: "Weekly dance calendar" },
+      {
+        type: "table",
+        headers: ["Day", "Style", "Where", "For beginners?"],
+        rows: [
+          ["Monday 19:30", "Swing (PepitaKlub)", "Venue on their website", "Yes, with beginner-friendly nights"],
+          ["Tuesday 21:00", "Argentine tango (Milonga del Angel)", "Art's Harmony Studio, District VIII", "Better after a few lessons"],
+          ["Wednesday 19:00", "Folk dance (Fonó)", "Fonó, District XI", "Yes, with a beginner class"],
+          ["Saturday 19:00", "Folk dance (Heritage House)", "Corvin tér, District I", "Yes, from January"],
+          ["Several times a week", "Salsa, bachata, kizomba (Latinfo calendar)", "Varies", "Many parties start with a beginner class"],
         ],
       },
       {
         type: "p",
-        text: "This category currently has a single entry on our list, because Budapest's dance scene is mostly organized around events: people go to dance nights instead of joining a crew. A directory is more useful here than a single club would be.",
+        text: "Budapest's dance scene is mostly event-based: people go to dance nights rather than join a fixed club. For Latin dances the Latinfo calendar is the best starting point, while swing, tango and folk dance each have the same fixed night every week.",
       },
       { type: "h2", text: "What happens at a social dance night?" },
       {

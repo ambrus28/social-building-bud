@@ -4,11 +4,12 @@ import HomeContentEn from "@/components/HomeContentEn";
 import { clubs, getCategories } from "@/data/clubs";
 import { categoryHrefEn, getCategoryEn, getHuCategoryByEnSlug } from "@/lib/categoriesEn";
 
-const TITLE = "Clubs";
-const DESCRIPTION = "Browse every real Budapest community club, filterable by category.";
+const TITLE = `Social clubs in Budapest: ${clubs.length} clubs and communities to join`;
+const DESCRIPTION =
+  "Social clubs in Budapest on one list: running clubs, board game nights, book clubs, folk dance, language exchange, hiking groups and meetups for expats. By category, with times, no sign-up.";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/en/clubs", languages: { hu: "/klubok", en: "/en/clubs" } },
   openGraph: {
@@ -77,8 +78,13 @@ export default async function ClubsPageEn({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <h1 style={{ fontFamily: "var(--font-display)" }} className="mb-6 text-3xl tracking-tight text-ink">
-        Budapesti Közösségek clubs
+        Social clubs in Budapest
       </h1>
+      <p className="-mt-3 mb-6 max-w-2xl text-ink/75">
+        {clubs.length} Budapest social clubs and communities in one place, by category: running and sports clubs, board
+        game nights, book clubs, folk dance houses, language exchange evenings, hiking groups and meetups for expats.
+        All are open to newcomers; each club&apos;s own page has the details on how to join.
+      </p>
       <HomeContentEn clubs={clubs} categories={categories} initialCategory={initialCategory} initialSearch={q} />
 
       <div className="mt-16 border-t-2 border-ink/10 pt-8">

@@ -94,14 +94,29 @@ const SEO: Record<string, CategorySeo> = {
     ],
   },
   "Meditáció / Spiritualitás": {
-    h1: "Meditációs és önismereti közösségek Budapesten",
-    title: "Meditáció Budapesten: csoportok kezdőknek",
+    h1: "Meditáció Budapesten: közös meditáció és csoportok kezdőknek",
+    title: "Meditáció Budapesten: közös meditáció kezdőknek, heti időpontokkal",
     description:
-      "Hol meditálhatsz Budapesten? Vezetett meditáció a VII. kerületben minden este, emellett nyílt önismereti csoportok, vallási elköteleződés nélkül.",
+      "Hol meditálhatsz Budapesten kezdőként? Vezetett meditáció minden este a VII. kerületben, zen gyakorlás Zuglóban, vasárnapi csendes ülés teaházban és havi közös meditáció, időpontokkal.",
     intro: [
       "Hol tudok meditálni Budapesten, ha még sosem csináltam? A Gyémánt Út Buddhista Központ vezetett meditációja a VII. kerületi Rózsák terén van: angolul csütörtökön 19 órakor, magyarul minden este 19 órakor. Az angol alkalmon rövid bevezető után 30-40 percig meditáltok együtt, az újonnan érkezőknek 18:30-tól rövid ismertetőt tartanak.",
       "Ezen az oldalon a jelenleg aktív, nyitott budapesti meditációs és önismereti közösségeket gyűjtöttük össze, azoknak, akik egy konkrét csoportot keresnek, nem elméleti háttéranyagot.",
       "A formátumok eltérőek, a rövid csoportos üléstől a természetben tartott egész napos programokig. Előzetes gyakorlat sehol nem feltétel. A listát a Budapesti Közösségek állítja össze és frissíti kézzel.",
+      "Heti áttekintés: a Kvan Um Zen Iskola hétfőn és csütörtökön 18 órától tart közös zen gyakorlást a XIV. kerületben, havonta nyílt nappal kezdőknek. Vasárnap este az Okūma teaházban teaszertartás után 30 percet ültök csendben, vezetés nélkül. A Brahma Kumaris minden hónap harmadik vasárnapján tart nyitott közös meditációt a XI. kerületben.",
+    ],
+    faq: [
+      {
+        q: "Hol meditálhatok Budapesten kezdőként?",
+        a: "A Gyémánt Út Buddhista Központ vezetett meditációján a Rózsák terén (magyarul minden este, angolul csütörtökön 19 órakor), a Kvan Um Zen Iskola havi nyílt napján, vagy vasárnap este az Okūma teaházban. Egyikhez sem kell előzetes gyakorlat.",
+      },
+      {
+        q: "Kell vallásosnak lennem, hogy elmenjek egy meditációs csoportba?",
+        a: "Nem. Több csoport buddhista hagyományhoz kötődik, de a nyitott alkalmakon senkitől nem várják, hogy bárhová belépjen. Az Okūma vasárnapi csendes ülése kifejezetten nem tanítás, csak közös csend és beszélgetés.",
+      },
+      {
+        q: "Van ingyenes közös meditáció Budapesten?",
+        a: "A legtöbb nyitott alkalom ingyenes vagy adományalapú, az Okūmánál például 1500 forintos adományt javasolnak. A pontos feltételeket a csoport saját oldalán érdemes megnézni.",
+      },
     ],
   },
   "Startup / Tech": {

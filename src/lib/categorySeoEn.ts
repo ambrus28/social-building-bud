@@ -102,13 +102,28 @@ const SEO_EN: Record<string, CategorySeoEn> = {
     ],
   },
   "Meditáció / Spiritualitás": {
-    h1: "Meditation and self-development communities in Budapest",
-    title: "Meditation communities in Budapest",
+    h1: "Meditation in Budapest: group meditation for beginners",
+    title: "Meditation in Budapest: beginner-friendly groups with weekly times",
     description:
-      "Meditation groups and self-development communities in Budapest, independent of any religion or organization. A free list.",
+      "Where to meditate in Budapest as a beginner: guided meditation in English on Thursdays, zen practice in Zugló, a Sunday silent sit in a teahouse and monthly group meditation, with times.",
     intro: [
-      "Many people avoid trying a meditation group because they assume it means joining some kind of organization. Most of the communities listed here go out of their way to say the opposite: they're independent.",
+      "Many people avoid trying a meditation group because they assume it means joining some kind of organization. The open sessions listed here don't expect that: you can come once and see if it suits you.",
       "Formats vary widely, from short group sits to full-day programs held outdoors. No prior practice is required anywhere. This list is hand-curated and kept up to date by Budapesti Közösségek.",
+      "Weekly overview: Diamond Way runs a guided meditation in English every Thursday at 19:00 on Rózsák tere. Kwan Um Zen practises on Monday and Thursday evenings in District XIV, with a monthly open day for newcomers. On Sunday evenings Okūma teahouse holds a tea ceremony followed by 30 minutes of silent sitting, mostly in English.",
+    ],
+    faq: [
+      {
+        q: "Where can I meditate in English in Budapest?",
+        a: "At the Diamond Way Buddhist Centre's guided meditation every Thursday at 19:00 on Rózsák tere, or at Okūma teahouse's Sunday evening silent sit. Neither needs prior experience.",
+      },
+      {
+        q: "Do I need to be religious to join a meditation group?",
+        a: "No. Some groups follow a Buddhist tradition, but at open sessions nobody expects you to join anything. Okūma's Sunday sit is explicitly not a teaching, just shared silence and conversation.",
+      },
+      {
+        q: "Is group meditation free in Budapest?",
+        a: "Most open sessions are free or donation-based; Okūma, for example, suggests a 1,500 HUF donation. Check each group's own page for details.",
+      },
     ],
   },
   "Startup / Tech": {
