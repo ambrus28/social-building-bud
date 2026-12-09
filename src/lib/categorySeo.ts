@@ -43,10 +43,10 @@ const SEO: Record<string, CategorySeo> = {
     ],
   },
   "Túra / Természetjárás": {
-    h1: "Túraklubok és természetjáró közösségek Budapesten",
-    title: "Túraklubok és természetjáró közösségek Budapesten",
+    h1: "Túracsoportok és túraklubok Budapesten",
+    title: "Túracsoportok és túraklubok Budapesten: közös túrák kezdőknek",
     description:
-      "Közös túrák a budai hegyekben és Budapest környékén, vezetett programokkal, minden szinten. Ingyenes lista valódi túraközösségekről.",
+      "Budapesti túracsoportok és túraklubok: ingyenes és vezetett közös túrák a Budai-hegységben, a Pilisben és a Börzsönyben, esti séták és nordic walking, minden szinten.",
     intro: [
       "A túrázás az egyik legkönnyebb módja annak, hogy egyedül csatlakozz egy csoporthoz. Órákig tart, közben végig van min menni és miről beszélni, és senkinek nem tűnik fel, ha az első félórát csendben töltöd.",
       "Az itt szereplő közösségek Budapestről indulnak, jellemzően tömegközlekedéssel elérhető helyszínekre, és a többségük külön jelzi, ha egy túra kezdőknek is ajánlott. A listát a Budapesti Közösségek állítja össze és frissíti kézzel.",

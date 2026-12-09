@@ -1664,9 +1664,9 @@ export const posts: BlogPost[] = [
   {
     slug: "turaklubok-budapesten-kezdoknek",
     title: "Túraklubok Budapesten: hova csatlakozz, ha kezdő vagy?",
-    metaTitle: "Túraklubok Budapesten kezdőknek",
+    metaTitle: "Túraklubok és túracsoportok Budapesten kezdőknek",
     description:
-      "Négy budapesti túraközösség, ahol vezetett túrákra mehetsz minden szinten, plusz mit vigyél az első alkalomra és hogyan válassz nehézséget.",
+      "Budapesti túracsoportok és túraklubok, ahol vezetett túrákra mehetsz minden szinten, plusz mit vigyél az első alkalomra és hogyan válassz nehézséget.",
     kind: "listicle",
     category: "Túra / Természetjárás",
     author: DEFAULT_AUTHOR,
@@ -6300,6 +6300,98 @@ export const posts: BlogPost[] = [
           {
             q: "Van ingyenes program nyugdíjasoknak Budapesten?",
             a: "Igen, például az Óbudai Nordic Walking Klub, a reggeli csikung a Váci úton és az FSZEK könyvklubja ingyenes. Ha programtársat keresel, a Társat keresek oldalon összekötünk valakivel.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "angol-speaking-club-budapesten",
+    title: "Angol speaking club Budapesten: hol gyakorolhatod élőben az angolt?",
+    metaTitle: "Angol speaking club Budapesten: ingyenes beszélgetős estek",
+    description:
+      "Hol gyakorolhatod az angol beszédet Budapesten tanfolyam nélkül? Angol nyelvű ismerkedős estek, beszélgetőkörök, könyvklub és nyilvános beszéd klub, időpontokkal.",
+    kind: "listicle",
+    category: "Nyelvcsere / Networking",
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Sokan évekig tanulnak angolul, mégis megakadnak, amikor élőben kell megszólalni. Ehhez nem újabb tanfolyam kell, hanem beszédhelyzet: olyan alkalmak, ahol angolul beszélgetsz, és senki nem javít ki minden mondat után. Budapesten több ingyenes vagy olcsó speaking club jellegű közösség is van, ahol külföldiekkel és angolt gyakorló magyarokkal beszélgethetsz.",
+      },
+      { type: "h2", text: "Heti angol beszélgetős estek" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Budapest Ex-Pat & English Language Meetup",
+            href: "/klub/budapest-expat-english-language-meetup",
+            note: "Minden szerdán 19 órától a VI. kerületi Beer Peopleben (Lázár utca 7.). Expatok és angolt gyakorló helyiek, alkalmanként 10-20 fő. A legegyszerűbb belépő, ha hétköznap este gyakorolnál.",
+          },
+          {
+            name: "International Socializing in Budapest",
+            href: "/klub/international-socializing-budapest",
+            note: "Minden szombaton 20 órától a VIII. kerületi Kovász Kultúrbárban. Nagy, nemzetközi társaság, több ezer tagú Meetup-csoport.",
+          },
+          {
+            name: "International Meeting Point Budapest",
+            href: "/klub/international-meeting-point-budapest",
+            note: "Jellemzően szombat este a Hunyadi János úton, angol, francia és más nyelvek gyakorlására. Ingyenes.",
+          },
+        ],
+      },
+      { type: "h2", text: "Ha témáról beszélgetnél, nem small talkot" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Budapest Philosophy Group",
+            href: "/klub/budapest-philosophy-group",
+            note: "Angol nyelvű filozófiai beszélgetőkör csütörtökönként 18 órától a Bartók Béla úton. Minden alkalomnak van egy témája, filozófiai előtudás nem kell. Alkalmanként 1000 forint.",
+          },
+          {
+            name: "Közkincs English Book Club",
+            href: "/klub/kozkincs-english-book-club",
+            note: "Havi angol nyelvű könyvklub a Közkincs Könyvtárban, jellemzően a hónap utolsó szerdáján. Előre tudod, miről lesz szó, így könnyebb megszólalni.",
+          },
+          {
+            name: "Curiosity Connection Club",
+            href: "/klub/curiosity-connection-club",
+            note: "Hétvégi, small talk nélküli beszélgetős délutánok angolul, helyiekkel és expatokkal. Jegyes.",
+          },
+        ],
+      },
+      { type: "h2", text: "Ha a nyilvános beszédet is gyakorolnád" },
+      {
+        type: "p",
+        text: "A [Toastmasters](/klub/toastmasters-magyarorszag) klubokban strukturáltan gyakorolhatod a beszédet: rövid felszólalások, értékelés, és több budapesti klub angolul működik. Ez akkor jó, ha munkához, prezentációhoz kell a magabiztosság. Részletesen a [Nyilvános beszéd klubok Budapesten](/blog/nyilvanos-beszed-klubok-budapesten) posztunkban írtunk róluk.",
+      },
+      { type: "h2", text: "Tippek, ha még bizonytalan az angolod" },
+      {
+        type: "list",
+        items: [
+          "Kezdd egy kisebb, témás alkalommal, például a könyvklubbal, mert ott előre tudsz készülni",
+          "Készíts két-három bemutatkozó mondatot, és kérdezz sokat: a kérdés a legkönnyebb módja, hogy beszélgetésben maradj",
+          "A legtöbb résztvevő maga sem anyanyelvi, senki nem a hibáidat figyeli",
+          "Ha célzottan gyakorolnál egy emberrel, keress tandempartnert: erről a [Hogyan működik a nyelvcsere Budapesten?](/blog/hogyan-mukodik-a-nyelvcsere-budapesten) posztunkban írtunk",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Van ingyenes angol speaking club Budapesten?",
+            a: "Igen. A szerdai Budapest Ex-Pat & English Language Meetup, a szombati International Socializing in Budapest és az International Meeting Point Budapest ingyenes, csak a fogyasztásodat fizeted.",
+          },
+          {
+            q: "Milyen szinten érdemes elmenni?",
+            a: "Alapfok fölött már érdemes. Kezdőként a kisebb, témás alkalmak (könyvklub, filozófiai kör) könnyebbek, mint egy nagy, zajos ismerkedős est.",
+          },
+          {
+            q: "Mi a különbség a speaking club és a Toastmasters között?",
+            a: "A speaking club kötetlen beszélgetés, a Toastmasters strukturált beszédgyakorlás értékeléssel. Az előbbi a folyékonysághoz, az utóbbi a nyilvános beszédhez jobb.",
           },
         ],
       },
