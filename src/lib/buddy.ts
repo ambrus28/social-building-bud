@@ -2,6 +2,10 @@ import { getHuBlogSlug } from "@/lib/blogSlugMap";
 
 /** Blogposztok, amelyek alján megjelenik a "Társat keresek" ajánló. */
 const BUDDY_POSTS = new Set([
+  "hobbi-otletek-felnotteknek-kozosseggel-budapesten",
+  "turatars-kereses-budapesten",
+  "egyedul-elsz-budapesten-tarsasag-minden-heten",
+  "kozossegek-50-felett-es-nyugdijasoknak-budapesten",
   "nincs-kivel-elmenni-koncertre-szinhazba-budapesten",
   "uj-ev-uj-kozosseg-budapesten",
   "sporttars-futotars-kereses-budapesten",

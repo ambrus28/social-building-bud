@@ -5559,4 +5559,341 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "communities-by-district-in-budapest",
+    title: "Budapest communities by district: what's near you?",
+    metaTitle: "Budapest communities and clubs by district",
+    description:
+      "Budapest communities by district: running, board games, folk dance, book clubs, meditation and social nights in Districts I, III, VI, VII, VIII, IX, XI, XIII and XIV.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "It's easier to keep going to a community if it's close by. This post groups the communities on the Budapesti Közösségek list that meet at a fixed venue by district. Groups that move around or meet outdoors, such as many running clubs and hiking groups, are covered at the end.",
+      },
+      { type: "h2", text: "District I (Castle District)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Hungarian Heritage House folk dance house", href: "/en/club/hagyomanyok-haza-tanchaz", note: "Saturday evening beginner classes with live music on Corvin tér, restarting in January." },
+          { name: "Budapest Hash House Harriers", href: "/en/club/budapest-hash-house-harriers", note: "Sunday social runs, meeting at Batthyány tér." },
+          { name: "International Meeting Point Budapest", href: "/en/club/international-meeting-point-budapest", note: "Social evening for internationals and locals, usually on Saturdays." },
+        ],
+      },
+      { type: "h2", text: "District III (Óbuda)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Óbuda Nordic Walking Club", href: "/en/club/obudai-nordic-walking-klub", note: "Coached nordic walking several times a week, free, poles provided." },
+          { name: "Óbuda community running session", href: "/en/club/obudai-futoedzes", note: "Free coached running on Tuesday evenings." },
+          { name: "Applied AI Budapest", href: "/en/club/applied-ai-budapest", note: "Free AI meetups with talks every few months." },
+        ],
+      },
+      { type: "h2", text: "District VI (Terézváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Budapest Ex-Pat & English Language Meetup", href: "/en/club/budapest-expat-english-language-meetup", note: "English-language social night every Wednesday from 19:00 at Beer People." },
+          { name: "Casual Board Games and Beers", href: "/en/club/casual-board-games-and-beers", note: "Relaxed board games in English every Tuesday from 17:00." },
+          { name: "Okūma Sunday silent meditation", href: "/en/club/okuma-csendes-meditacio", note: "Tea ceremony and silent sitting on Sunday evenings." },
+          { name: "Hot Paprika Comedy", href: "/en/club/hot-paprika-comedy", note: "English stand-up nights and open mics three times a week." },
+        ],
+      },
+      { type: "h2", text: "District VII (Erzsébetváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Közkincs English Book Club", href: "/en/club/kozkincs-english-book-club", note: "Monthly English-language book club at Közkincs Library." },
+          { name: "Diamond Way English meditation", href: "/en/club/gyemant-ut-angol-meditacio", note: "Guided meditation every Thursday from 19:00 on Rózsák tere." },
+          { name: "Heti Betevő", href: "/en/club/heti-betevo", note: "Volunteer cooking and food handouts every Sunday." },
+        ],
+      },
+      { type: "h2", text: "District VIII (Józsefváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "International Socializing in Budapest", href: "/en/club/international-socializing-budapest", note: "English-language social night every Saturday from 20:00 at Kovász Kultúrbár." },
+          { name: "Milonga del Angel", href: "/en/club/milonga-del-angel", note: "Tango milonga with live music on Tuesday evenings." },
+          { name: "weMove Budapest (BAIS)", href: "/en/club/wemove-budapest-bais", note: "Sport and social events in English, with a community space on Víg utca." },
+        ],
+      },
+      { type: "h2", text: "District XI (Újbuda)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Fonó Wednesday folk dance house", href: "/en/club/fono-szerda-tanchaz", note: "Folk dance house with live music and a beginner class every Wednesday." },
+          { name: "Budapest Philosophy Group", href: "/en/club/budapest-philosophy-group", note: "English philosophy discussion group on Thursdays on Bartók Béla út." },
+          { name: "Budapest Badminton Group", href: "/en/club/budapest-badminton-group", note: "Badminton during the week and at weekends at Tüskecsarnok." },
+        ],
+      },
+      { type: "h2", text: "District XIII (Angyalföld, Újlipótváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Andúril Board Game Club", href: "/en/club/anduril-tarsasjatek-klub", note: "Board game club night every Thursday from 18:00 on Visegrádi utca." },
+          { name: "Free morning qigong", href: "/en/club/ingyenes-reggeli-csikung", note: "Qigong on Monday and Wednesday mornings at Váci út 99." },
+          { name: "Angyalföld Running Club", href: "/en/club/angyalfoldi-futoklub", note: "Neighbourhood running club on Monday and Tuesday evenings and Saturday mornings." },
+        ],
+      },
+      { type: "h2", text: "District XIV (Zugló)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Garmin Running Club", href: "/en/club/garmin-running-club", note: "Free coached runs on Tuesdays and Thursdays in Városliget." },
+          { name: "Budapest Bike Polo", href: "/en/club/budapest-bike-polo", note: "Bike polo on Wednesday evenings and Sunday mornings by Puskás Aréna." },
+          { name: "Kwan Um Zen Budapest", href: "/en/club/kvan-um-zen-budapest", note: "Zen practice several times a week, with a monthly open day for newcomers." },
+        ],
+      },
+      { type: "h2", text: "Not tied to one district" },
+      {
+        type: "p",
+        text: "Many communities move around: several running clubs meet on Margaret Island or in changing spots (Mozaik Med, Running Latte Club, Runners High), hiking groups head to the hills (Gradient Hiking, Budapest Hikers), and many board game and social nights change venue. See the full list by category on the clubs page, and the next 7 days on our This week page.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Which Budapest district has the most communities?",
+            a: "On our list, the inner districts, especially VI, VIII, XI and XIII, have the most communities meeting at a fixed venue, from board games to folk dance.",
+          },
+          {
+            q: "What if there's nothing in my district?",
+            a: "Look at the communities not tied to a district, such as running and hiking groups, or check your local community centre and library. If you know a local group, send it to us and we'll add it.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hobby-ideas-for-adults-in-budapest",
+    title: "Hobby ideas for adults that come with company: 15 ideas with Budapest communities",
+    metaTitle: "Hobby ideas for adults in Budapest, with a community",
+    description:
+      "Looking for a new hobby and new people at the same time? 15 hobby ideas for adults, from running to folk dance, each with a Budapest community where beginners are welcome.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Starting a new hobby as an adult is hard: there's no time, you don't know where to begin, and it's less motivating on your own. Starting with a community turns the hobby into company too, and makes it far more likely you'll still be doing it a few months later. Every idea below comes with a Budapest community that welcomes beginners.",
+      },
+      { type: "h2", text: "Movement" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Running: Garmin Running Club", href: "/en/club/garmin-running-club", note: "Free coached sessions on Tuesdays and Thursdays, with a slower group." },
+          { name: "Nordic walking: Óbuda Nordic Walking Club", href: "/en/club/obudai-nordic-walking-klub", note: "Free and coached, with poles provided, so you can try it without gear." },
+          { name: "Hiking: Gradient Hiking", href: "/en/club/gradient-hiking", note: "Volunteer-run hikes every week or two in the Pilis, Börzsöny or Buda Hills." },
+          { name: "Bike polo: Budapest Bike Polo", href: "/en/club/budapest-bike-polo", note: "Sunday mornings are beginner-friendly, and you can borrow gear." },
+          { name: "Badminton: Budapest Badminton Group", href: "/en/club/budapest-badminton-group", note: "Games during the week and at weekends at Tüskecsarnok." },
+        ],
+      },
+      { type: "h2", text: "Dance" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Folk dance: Fonó Wednesday folk dance house", href: "/en/club/fono-szerda-tanchaz", note: "Beginner class with live music and rotating partners, so you can come alone." },
+          { name: "Swing: PepitaKlub Monday swing night", href: "/en/club/pepitaklub-swing-party", note: "Lindy Hop, Balboa and Charleston, with beginner-friendly nights." },
+          { name: "Tango: Milonga del Angel", href: "/en/club/milonga-del-angel", note: "Live-music milonga on Tuesday evenings once you know the basics." },
+        ],
+      },
+      { type: "h2", text: "Creative hobbies" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Drawing: Sketch Circle", href: "/en/club/sketch-circle-budapest", note: "Monthly drawing meetups, complete beginners welcome." },
+          { name: "Photography: Take a Photo Walk Budapest", href: "/en/club/take-a-photo-walk-budapest", note: "Photo walks, phones welcome." },
+          { name: "Creative writing: Creative Writing Budapest", href: "/en/club/creative-writing-budapest", note: "English-language writing workshop every other Monday." },
+        ],
+      },
+      { type: "h2", text: "Thoughtful and calm hobbies" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Reading: Közkincs English Book Club", href: "/en/club/kozkincs-english-book-club", note: "Monthly English-language book club; you don't need to finish the book." },
+          { name: "Board games: Andúril Board Game Club", href: "/en/club/anduril-tarsasjatek-klub", note: "Thursday evenings, with nearly a thousand games and game masters." },
+          { name: "Philosophy: Budapest Philosophy Group", href: "/en/club/budapest-philosophy-group", note: "English discussion group on Thursdays, no prior knowledge needed." },
+          { name: "Meditation: Okūma Sunday silent meditation", href: "/en/club/okuma-csendes-meditacio", note: "Tea ceremony and 30 minutes of silent sitting, no experience needed." },
+        ],
+      },
+      { type: "h2", text: "How to choose" },
+      {
+        type: "list",
+        items: [
+          "Think about what's missing, movement, creativity or calm, and pick from that group",
+          "Check when and where it is: a nearby weekday session beats a far-off one",
+          "Go at least three times before deciding whether it's for you",
+          "If you'd rather not go alone, our Find a buddy page connects you with someone starting the same hobby",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What hobby should I start as an adult to meet new people?",
+            a: "One done in a group that meets regularly: a running club, folk dance house, board game club or book club. You see the same people every week, which makes it easier to get to know them.",
+          },
+          {
+            q: "Are there free hobbies in Budapest?",
+            a: "Yes, several on our list are free, such as Garmin Running Club sessions, the Óbuda Nordic Walking Club and Gradient Hiking.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "find-a-hiking-buddy-in-budapest",
+    title: "How to find a hiking buddy in Budapest",
+    metaTitle: "Find a hiking buddy in Budapest: groups, clubs and tips",
+    description:
+      "Where to find a hiking buddy in Budapest: free and guided hiking groups, evening walks, nordic walking, National Blue Trail Day and Find a buddy, plus safety tips for your first hike together.",
+    kind: "guide",
+    category: "Túra / Természetjárás",
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "You can hike alone, but many people stay home because they have no one to go with or don't want to try an unfamiliar trail on their own. Several hiking groups in Budapest welcome people who arrive alone, and if you want one specific hiking partner, we can help with that too.",
+      },
+      { type: "h2", text: "Hiking groups you can join alone" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Gradient Hiking", href: "/en/club/gradient-hiking", note: "Volunteer-run, every week or two at weekends, from easy walks to 20 km+ hikes. Free, you only pay for transport." },
+          { name: "Budapest Hikers", href: "/en/club/budapest-hikers", note: "One guided English-language hike a month with 30-70 people. Paid, including transport and a guide." },
+          { name: "Budapest Outdoor Lovers", href: "/en/club/budapest-outdoor-lovers", note: "Evening city walks during the week and hikes at weekends, free, in several languages." },
+          { name: "Óbuda Nordic Walking Club", href: "/en/club/obudai-nordic-walking-klub", note: "If you want to build fitness first: free coached nordic walking several times a week." },
+        ],
+      },
+      { type: "h2", text: "A big shared hiking day: National Blue Trail Day" },
+      {
+        type: "p",
+        text: "The Hungarian Hiking Association organises Kéktúrázás Napja (National Blue Trail Day) every year, with free guided hikes on sections of the National Blue Trail across the country. In 2026 about 3,800 people registered for 143 guided sections. It's a good way to try group hiking and meet regular hiking partners.",
+      },
+      {
+        type: "citation",
+        text: "MTSZ (Hungarian): National Blue Trail Day participants walked 50,000 km in one day",
+        href: "https://www.mtsz.org/hir/egy-nap-alatt-50-ezer-km-t-gyalogoltak-a-kekturazas-napjanak-resztvevoi",
+      },
+      { type: "h2", text: "If you want one specific hiking partner" },
+      {
+        type: "p",
+        text: "If you'd rather hike regularly with one or two people than with a group, sign up on Budapesti Közösségek' Find a buddy page. Tell us what kind of hikes you like and when you're free, and we'll connect you with someone looking for something similar. We only share contact details once you've both said yes. It's free and not a dating service.",
+      },
+      { type: "h2", text: "Safety tips for your first hike together" },
+      {
+        type: "list",
+        items: [
+          "Make the first hike on a well-known, busy route, such as in the Buda Hills, not a remote long section",
+          "Tell someone where you're going and when you'll be back",
+          "Agree on distance and pace in advance",
+          "Download the route offline; you can check it beforehand in the Hungarian Hiking Association's map database",
+        ],
+      },
+      {
+        type: "citation",
+        text: "Természetjáró (Hungarian, Hungarian Hiking Association's trail database)",
+        href: "https://www.termeszetjaro.hu/",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Where can I find a hiking buddy in Budapest?",
+            a: "In a regular hiking group, such as Gradient Hiking's free hikes or Budapest Hikers' guided monthly hikes. If you want one specific partner, our Find a buddy page connects you with someone who'd go on similar hikes.",
+          },
+          {
+            q: "Are there free hiking groups in Budapest?",
+            a: "Yes. Gradient Hiking's hikes are free apart from public transport, and Budapest Outdoor Lovers' walks and hikes are free too.",
+          },
+          {
+            q: "Is it safe to hike with strangers?",
+            a: "It's safest with an organised group or on a busy route, telling someone your plan. Don't make your first hike with someone new long and remote.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "living-alone-in-budapest-weekly-social-routine",
+    title: "Living alone in Budapest? How to have company every day of the week",
+    metaTitle: "Living alone in Budapest? A weekly social routine",
+    description:
+      "If you live alone in Budapest, a weekly routine is the best fix for loneliness: a community event for each day, from running to board games, plus Find a buddy if you want an activity partner.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Living alone has plenty of upsides, but a week can easily pass without a real conversation outside work. A weekly routine helps most: if you have somewhere fixed to go on one or two evenings, you don't have to decide every time whether to leave the house.",
+      },
+      { type: "h2", text: "Why regularity is the key" },
+      {
+        type: "p",
+        text: "A University of Kansas researcher found it takes roughly 50 hours together for someone to become a casual friend and about 90 hours to become friends. One-off events can't provide that, but a weekly meetup adds it up within a few months.",
+      },
+      {
+        type: "citation",
+        text: "University of Kansas: study reveals the number of hours it takes to make a friend",
+        href: "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+      },
+      { type: "h2", text: "A sample week: one community a day" },
+      {
+        type: "table",
+        headers: ["Day", "Community", "What happens"],
+        rows: [
+          ["Monday", "PepitaKlub swing night", "Swing dancing from 19:30, with beginner-friendly nights"],
+          ["Tuesday", "Casual Board Games and Beers", "Relaxed board games in English from 17:00"],
+          ["Wednesday", "Budapest Ex-Pat & English Language Meetup", "English-language social night from 19:00"],
+          ["Thursday", "Andúril Board Game Club or Budapest Philosophy Group", "Board games from 18:00, or a philosophy discussion"],
+          ["Saturday", "International Socializing in Budapest", "Social night from 20:00"],
+          ["Sunday", "Okūma silent meditation", "Tea ceremony and silent sitting in the evening"],
+        ],
+      },
+      {
+        type: "p",
+        text: "You don't need to go to all of them. Pick one or two that are close and interest you, and stick with them for at least a month. The exact events for the next 7 days are on our This week page.",
+      },
+      { type: "h2", text: "If you want an activity partner" },
+      {
+        type: "p",
+        text: "If you'd rather go to the cinema, an exhibition, a run or a hike with one person, sign up on Budapesti Közösségek' Find a buddy page. Tell us what you're into and when you're free, and we'll connect you with someone looking for the same. We only share contact details after a mutual yes, and it's not a dating service.",
+      },
+      { type: "h2", text: "Small habits that make a big difference" },
+      {
+        type: "list",
+        items: [
+          "Put community events in your calendar like an important meeting",
+          "Arrive a few minutes early, when it's quieter and easier to start talking",
+          "If you got on well with someone, suggest a coffee or the next event together",
+          "Plan at least one thing for the weekend too, as long empty weekends are the hardest",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How can I avoid loneliness living alone in Budapest?",
+            a: "A weekly routine helps most: one or two regular community events where you see the same people, such as a running club, folk dance house or board game night. If you want an activity partner, our Find a buddy page can connect you with someone.",
+          },
+          {
+            q: "Where can I meet people if I moved to Budapest alone?",
+            a: "At English-language social nights, such as Wednesdays at Beer People or Saturdays at Kovász Kultúrbár, and at any regular hobby club. See the full list by category on the clubs page.",
+          },
+        ],
+      },
+    ],
+  },
 ];

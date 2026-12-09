@@ -5718,6 +5718,434 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "kozossegek-keruletenkent-budapesten",
+    title: "Közösségek kerületenként Budapesten: mi van a közeledben?",
+    metaTitle: "Közösségek és klubok kerületenként Budapesten",
+    description:
+      "Budapesti közösségek kerületek szerint: futás, társasjáték, táncház, könyvklub, meditáció és ismerkedős estek az I., III., VI., VII., VIII., IX., XI., XIII. és XIV. kerületben.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Egy közösséghez könnyebb rendszeresen eljárni, ha nincs messze. Ebben a posztban kerületek szerint gyűjtöttük össze a Budapesti Közösségek listáján szereplő, állandó helyszínen találkozó csoportokat. A sok helyszínen vagy a szabadban mozgó közösségeket, például a futóklubok egy részét és a túracsoportokat, a poszt végén külön említjük.",
+      },
+      { type: "h2", text: "I. kerület (Budavár, Krisztinaváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Hagyományok Háza beavató táncház", href: "/klub/hagyomanyok-haza-tanchaz", note: "Szombat este kezdő tánctanítás élőzenével a Corvin téren, januártól újra." },
+          { name: "Budapest Hash House Harriers", href: "/klub/budapest-hash-house-harriers", note: "Vasárnapi közösségi futás, gyülekező a Batthyány téren." },
+          { name: "International Meeting Point Budapest", href: "/klub/international-meeting-point-budapest", note: "Ismerkedős est külföldieknek és helyieknek, jellemzően szombat este." },
+          { name: "Budavári Baba-Mama Klub", href: "/klub/budavari-baba-mama-klub", note: "Szerda délelőtti találkozó kisgyerekes szülőknek." },
+        ],
+      },
+      { type: "h2", text: "III. kerület (Óbuda)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Óbudai Nordic Walking Klub", href: "/klub/obudai-nordic-walking-klub", note: "Edzővezetett nordic walking hetente többször, ingyenes, a botokat is adják." },
+          { name: "Óbudai közösségi futóedzés", href: "/klub/obudai-futoedzes", note: "Ingyenes futóedzés edzővel kedd esténként." },
+          { name: "Applied AI Budapest", href: "/klub/applied-ai-budapest", note: "Ingyenes AI-meetup előadásokkal néhány havonta, a Lajos utcában." },
+          { name: "Cseppecskék Baba-Mama Klub", href: "/klub/cseppecskek-baba-mama-klub", note: "Kéthetente hétfő délelőtt kisgyerekes szülőknek." },
+        ],
+      },
+      { type: "h2", text: "VI. kerület (Terézváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Budapest Ex-Pat & English Language Meetup", href: "/klub/budapest-expat-english-language-meetup", note: "Angol nyelvű ismerkedős est minden szerdán 19 órától a Beer Peopleben." },
+          { name: "Casual Board Games and Beers", href: "/klub/casual-board-games-and-beers", note: "Laza társasjátékozás angolul minden kedden 17 órától." },
+          { name: "Board Games in English", href: "/klub/board-games-in-english", note: "Angol nyelvű társasjáték-estek hetente többször, változó bárokban." },
+          { name: "Okūma vasárnapi csendes meditáció", href: "/klub/okuma-csendes-meditacio", note: "Teaszertartás és csendes ülés vasárnap este a Vörösmarty utcában." },
+          { name: "Hot Paprika Comedy", href: "/klub/hot-paprika-comedy", note: "Angol nyelvű stand-up estek és nyílt mikrofon hetente háromszor." },
+        ],
+      },
+      { type: "h2", text: "VII. kerület (Erzsébetváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Közkincs English Book Club", href: "/klub/kozkincs-english-book-club", note: "Havi angol nyelvű könyvklub a Közkincs Könyvtárban." },
+          { name: "Gyémánt Út angol nyelvű meditáció", href: "/klub/gyemant-ut-angol-meditacio", note: "Vezetett meditáció minden csütörtökön 19 órától a Rózsák terén." },
+          { name: "Heti Betevő", href: "/klub/heti-betevo", note: "Önkéntes főzés és ételosztás minden vasárnap." },
+          { name: "Szimpozion Klub", href: "/klub/szimpozion-klub", note: "LMBTQ+ társasági klubest kéthetente szombaton." },
+        ],
+      },
+      { type: "h2", text: "VIII. kerület (Józsefváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "International Socializing in Budapest", href: "/klub/international-socializing-budapest", note: "Angol nyelvű ismerkedős est minden szombaton 20 órától a Kovász Kultúrbárban." },
+          { name: "Kortárs és Kedvelt Könyvklub (FSZEK)", href: "/klub/fszek-kortars-es-kedvelt-konyvklub", note: "Ingyenes havi könyvklub kedd este az Ötpacsirta Szalonban." },
+          { name: "Milonga del Angel", href: "/klub/milonga-del-angel", note: "Tangó milonga élőzenével kedd esténként." },
+          { name: "H13 Kultpont jóga és tai chi", href: "/klub/h13-kultpont-joga-es-tai-chi", note: "Jóga és tai chi hétfő, kedd és csütörtök este." },
+          { name: "weMove Budapest (BAIS)", href: "/klub/wemove-budapest-bais", note: "Sport és közösségi programok angolul, a Víg utcai közösségi térrel." },
+        ],
+      },
+      { type: "h2", text: "IX. kerület (Ferencváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "TIA Game Cave", href: "/klub/tia-game-cave", note: "Ingyenes társasjáték-est a hónap utolsó péntekjén." },
+          { name: "Sant'Egidio Közösség", href: "/klub/sant-egidio-kozosseg-budapest", note: "Imaest és közös vacsora rászorulókkal szerdán és pénteken." },
+          { name: "Saturday Dance Class (women)", href: "/klub/saturday-dance-class-women-leticia", note: "Brazil tánc és fitdance nőknek szombatonként." },
+        ],
+      },
+      { type: "h2", text: "XI. kerület (Újbuda)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Fonó Szerda táncház", href: "/klub/fono-szerda-tanchaz", note: "Élőzenés táncház kezdő tánctanítással minden szerdán." },
+          { name: "Budapest Philosophy Group", href: "/klub/budapest-philosophy-group", note: "Angol nyelvű filozófiai beszélgetőkör csütörtökönként a Bartók Béla úton." },
+          { name: "Budapest Badminton Group", href: "/klub/budapest-badminton-group", note: "Badminton hét közben és hétvégén a Tüskecsarnokban." },
+          { name: "Bikás Park Streetball", href: "/klub/bikas-park-streetball", note: "Kötetlen kosárlabda a Bikás parkban." },
+          { name: "GDG Budapest", href: "/klub/gdg-budapest", note: "Ingyenes fejlesztői meetupok, többnyire a BME-n." },
+        ],
+      },
+      { type: "h2", text: "XIII. kerület (Angyalföld, Újlipótváros)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Andúril Társasjáték Klub", href: "/klub/anduril-tarsasjatek-klub", note: "Társasjáték-klubest minden csütörtökön 18 órától a Visegrádi utcában." },
+          { name: "Angyalföldi Futóklub", href: "/klub/angyalfoldi-futoklub", note: "Kerületi futóklub hétfő és kedd este, szombat reggel." },
+          { name: "Ingyenes reggeli csikung", href: "/klub/ingyenes-reggeli-csikung", note: "Csikung hétfőn és szerdán reggel a Váci út 99. tornatermében." },
+          { name: "PyLadies Budapest", href: "/klub/pyladies-budapest", note: "Python-alkalmak nőknek egy-két havonta." },
+        ],
+      },
+      { type: "h2", text: "XIV. kerület (Zugló)" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Garmin Running Club", href: "/klub/garmin-running-club", note: "Ingyenes futóedzés edzőkkel kedden és csütörtökön a Városligetben." },
+          { name: "Budapest Bike Polo", href: "/klub/budapest-bike-polo", note: "Kerékpáros póló szerda este és vasárnap délelőtt a Puskás Aréna parkjában." },
+          { name: "Kvan Um Zen Iskola", href: "/klub/kvan-um-zen-budapest", note: "Zen gyakorlás hétfőn és csütörtökön este, havi nyílt nappal kezdőknek." },
+        ],
+      },
+      { type: "h2", text: "Kerülettől függetlenül" },
+      {
+        type: "p",
+        text: "Sok közösség nem egy kerülethez kötődik: a futóklubok egy része a Margitszigeten vagy változó helyszíneken fut (Mozaik Med, Running Latte Club, Runners High), a túracsoportok a hegyekbe indulnak (Gradient Hiking, Budapest Hikers, Túrázók Baráti Köre), és sok társasjáték- és ismerkedős est is helyszínt vált. A II. kerületben a Creative Writing Budapest írókör, a XVII. kerületben a Magyar Élelmiszerbank raktára fogad önkénteseket. A teljes listát kategóriák szerint a klubok oldalon találod, a következő 7 nap programjait pedig az Ezen a héten oldalon.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Melyik kerületben van a legtöbb közösség Budapesten?",
+            a: "A listánkon a belső kerületekben, főleg a VI., VIII., XI. és XIII. kerületben van a legtöbb állandó helyszínen találkozó közösség, társasjátéktól a táncházig.",
+          },
+          {
+            q: "Mit csináljak, ha a kerületemben nincs közösség a listán?",
+            a: "Nézd meg a kerülettől független közösségeket, például a futó- és túracsoportokat, vagy a kerületi közösségi házak és könyvtárak programjait. Ha ismersz egy helyi közösséget, küldd be nekünk, és felvesszük a listára.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hobbi-otletek-felnotteknek-kozosseggel-budapesten",
+    title: "Hobbi ötletek felnőtteknek, amihez társaság is jár: 15 ötlet budapesti közösségekkel",
+    metaTitle: "Hobbi ötletek felnőtteknek Budapesten, közösséggel",
+    description:
+      "Új hobbit keresel, és jó lenne, ha új embereket is megismernél? 15 hobbi ötlet felnőtteknek a futástól a táncházig, mindegyikhez egy budapesti közösséggel, ahol kezdőként is elkezdheted.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Felnőttként nehéz új hobbit kezdeni: nincs rá idő, nem tudod, hol kezdd, és egyedül kevésbé motivál. Ha viszont egy közösséggel kezded, a hobbi egyben társaság is lesz, és sokkal valószínűbb, hogy pár hónap múlva is csinálod. Az alábbi ötletekhez mind tartozik egy budapesti közösség, ahol kezdőként is szívesen látnak.",
+      },
+      { type: "h2", text: "Mozgás" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Futás: Garmin Running Club", href: "/klub/garmin-running-club", note: "Ingyenes edzés edzőkkel kedden és csütörtökön, lassabb csoporttal is." },
+          { name: "Nordic walking: Óbudai Nordic Walking Klub", href: "/klub/obudai-nordic-walking-klub", note: "Ingyenes, edzővezetett, a botokat is adják, így felszerelés nélkül is kipróbálhatod." },
+          { name: "Túrázás: Gradient Hiking", href: "/klub/gradient-hiking", note: "Önkéntesek szervezte túrák 1-2 hetente a Pilisbe, a Börzsönybe vagy a Budai-hegységbe." },
+          { name: "Kerékpáros póló: Budapest Bike Polo", href: "/klub/budapest-bike-polo", note: "Vasárnap délelőtt kezdőknek is ideális közösségi játék, felszerelést kölcsön is kérhetsz." },
+          { name: "Badminton: Budapest Badminton Group", href: "/klub/budapest-badminton-group", note: "Játékalkalmak hét közben és hétvégén a Tüskecsarnokban." },
+        ],
+      },
+      { type: "h2", text: "Tánc" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Néptánc: Fonó Szerda táncház", href: "/klub/fono-szerda-tanchaz", note: "Kezdő tánctanítás élőzenével, párcserével, így egyedül is mehetsz." },
+          { name: "Swing: PepitaKlub hétfői swing est", href: "/klub/pepitaklub-swing-party", note: "Lindy hop, balboa és charleston, kezdőbarát estekkel." },
+          { name: "Tangó: Milonga del Angel", href: "/klub/milonga-del-angel", note: "Élőzenés milonga kedd esténként, ha már tanultál alapokat." },
+        ],
+      },
+      { type: "h2", text: "Kreatív hobbik" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Rajzolás: Sketch Circle", href: "/klub/sketch-circle-budapest", note: "Havi közös rajzolás teljesen kezdőknek is." },
+          { name: "Fotózás: Take a Photo Walk Budapest", href: "/klub/take-a-photo-walk-budapest", note: "Fotós séták, telefonnal is lehet jönni." },
+          { name: "Kreatív írás: Creative Writing Budapest", href: "/klub/creative-writing-budapest", note: "Angol nyelvű írókör kéthetente hétfőn." },
+        ],
+      },
+      { type: "h2", text: "Gondolkodós és nyugodt hobbik" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Olvasás: Kortárs és Kedvelt Könyvklub (FSZEK)", href: "/klub/fszek-kortars-es-kedvelt-konyvklub", note: "Ingyenes havi könyvklub egy könyvtáros vezetésével." },
+          { name: "Társasjáték: Andúril Társasjáték Klub", href: "/klub/anduril-tarsasjatek-klub", note: "Csütörtök esténként, közel ezer játékkal és játékmesterekkel." },
+          { name: "Filozófia: Budapest Philosophy Group", href: "/klub/budapest-philosophy-group", note: "Angol nyelvű beszélgetőkör csütörtökönként, előzetes tudás nélkül." },
+          { name: "Meditáció: Okūma vasárnapi csendes meditáció", href: "/klub/okuma-csendes-meditacio", note: "Teaszertartás és 30 perc csendes ülés, tapasztalat nem kell." },
+        ],
+      },
+      { type: "h2", text: "Hogyan válassz?" },
+      {
+        type: "list",
+        items: [
+          "Gondold végig, mi hiányzik: mozgás, kreativitás vagy nyugalom, és abból a csoportból válassz",
+          "Nézd meg, mikor és hol van, mert a közeli, hét közbeni alkalom többet ér egy távolinál",
+          "Menj el legalább háromszor, mielőtt eldöntöd, hogy neked való-e",
+          "Ha nem akarsz egyedül menni, a Társat keresek oldalon összekötünk valakivel, aki ugyanazt a hobbit kezdené",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Milyen hobbit kezdjek felnőttként, ha új embereket is szeretnék megismerni?",
+            a: "Olyat, amit csoportban csinálnak, és rendszeresen találkoznak: futóklub, táncház, társasjáték-klub vagy könyvklub. Ezeken ugyanazokkal találkozol hétről hétre, ezért könnyebb ismerkedni.",
+          },
+          {
+            q: "Van ingyenes hobbi Budapesten?",
+            a: "Igen, a listán több ingyenes alkalom is van, például a Garmin Running Club futóedzései, az Óbudai Nordic Walking Klub, a Gradient Hiking túrái és az FSZEK könyvklubja.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "turatars-kereses-budapesten",
+    title: "Túratárs keresés Budapesten: hol találsz társat a kiránduláshoz?",
+    metaTitle: "Túratárs keresés Budapesten: klubok, csoportok, tippek",
+    description:
+      "Hol találsz túratársat Budapesten: ingyenes és vezetett túracsoportok, esti séták, nordic walking, a Kéktúrázás Napja és a Társat keresek, plusz biztonsági tippek az első közös túrához.",
+    kind: "guide",
+    category: "Túra / Természetjárás",
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Egyedül is lehet túrázni, de sokan azért maradnak otthon, mert nincs kivel menni, vagy nem merik egyedül az ismeretlen útvonalat. Budapesten több túracsoport is működik, ahova egyedül érkezve is csatlakozhatsz, és ha konkrét túratársat keresel, abban is tudunk segíteni.",
+      },
+      { type: "h2", text: "Túracsoportok, ahova egyedül is mehetsz" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Gradient Hiking", href: "/klub/gradient-hiking", note: "Önkéntesek szervezik, 1-2 hetente hétvégén, a könnyebb sétától a 20 km feletti túrákig. Ingyenes, csak az utazást fizeted." },
+          { name: "Budapest Hikers", href: "/klub/budapest-hikers", note: "Havonta egy vezetett, angol nyelvű túra 30-70 résztvevővel. Fizetős, az ár tartalmazza az utazást és a túravezetést." },
+          { name: "Túrázók Baráti Köre", href: "/klub/turazok-baratikore", note: "Természetjáró egyesület havonta több vezetett hétvégi túrával." },
+          { name: "Budapest Outdoor Lovers", href: "/klub/budapest-outdoor-lovers", note: "Esti városi séták hét közben, túrák hétvégén, ingyenesen, több nyelven." },
+          { name: "Óbudai Nordic Walking Klub", href: "/klub/obudai-nordic-walking-klub", note: "Ha előbb a kondíciódat építenéd: ingyenes, edzővezetett nordic walking hetente többször." },
+        ],
+      },
+      { type: "h2", text: "Egy nagy közös túranap: a Kéktúrázás Napja" },
+      {
+        type: "p",
+        text: "A Magyar Természetjáró Szövetség évente megrendezi a Kéktúrázás Napját, amikor az ország sok pontján indulnak ingyenes, vezetett túrák az Országos Kéktúra szakaszain. 2026-ban körülbelül 3800-an regisztráltak a 143 vezetett szakaszra. Jó alkalom kipróbálni a csoportos túrázást, és sokan ilyenkor találnak rendszeres túratársat.",
+      },
+      {
+        type: "citation",
+        text: "MTSZ: egy nap alatt 50 ezer kilométert gyalogoltak a Kéktúrázás Napjának résztvevői",
+        href: "https://www.mtsz.org/hir/egy-nap-alatt-50-ezer-km-t-gyalogoltak-a-kekturazas-napjanak-resztvevoi",
+      },
+      { type: "h2", text: "Ha egy konkrét túratársat keresel" },
+      {
+        type: "p",
+        text: "Ha nem csoportban, hanem egy-két emberrel túráznál rendszeresen, a Budapesti Közösségek Társat keresek oldalán feliratkozhatsz. Megadod, milyen túrákat szeretsz és mikor érsz rá, mi pedig összekötünk valakivel, aki hasonlót keres. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. Ingyenes, és nem társkereső.",
+      },
+      { type: "h2", text: "Biztonsági tippek az első közös túrához" },
+      {
+        type: "list",
+        items: [
+          "Az első túra legyen ismert, forgalmas útvonalon, például a Budai-hegységben, ne egy eldugott, hosszú szakaszon",
+          "Mondd el valakinek, hova mentek és mikorra érsz vissza",
+          "Előre beszéljétek meg a táv hosszát és a tempót",
+          "Töltsd le az útvonalat offline is, a Magyar Természetjáró Szövetség térképes adatbázisában előre megnézheted",
+        ],
+      },
+      {
+        type: "citation",
+        text: "Természetjáró: a Magyar Természetjáró Szövetség túraútvonal-adatbázisa",
+        href: "https://www.termeszetjaro.hu/",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Hol találok túratársat Budapesten?",
+            a: "Egy rendszeres túracsoportban, például a Gradient Hiking ingyenes túráin vagy a Túrázók Baráti Köre vezetett túráin. Ha konkrét túratársat keresel, a Társat keresek oldalon összekötünk valakivel, aki hasonló túrákra járna.",
+          },
+          {
+            q: "Van ingyenes túracsoport Budapesten?",
+            a: "Igen, a Gradient Hiking túrái ingyenesek, csak a tömegközlekedést fizeted, a Budapest Outdoor Lovers sétái és túrái is ingyenesek.",
+          },
+          {
+            q: "Biztonságos idegenekkel túrázni?",
+            a: "Akkor a legbiztonságosabb, ha szervezett csoporttal vagy forgalmas útvonalon mentek, és szólsz valakinek az útvonalról. Egy ismeretlennel az első túra ne legyen hosszú és eldugott.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "egyedul-elsz-budapesten-tarsasag-minden-heten",
+    title: "Egyedül élsz Budapesten? Így legyen társaságod a hét minden napján",
+    metaTitle: "Egyedül élsz Budapesten? Heti program társasággal",
+    description:
+      "Ha egyedül élsz Budapesten, egy heti rutin a legjobb a magány ellen: minden napra egy-egy közösségi alkalom, futástól a társasjátékig, plusz a Társat keresek, ha programtársat keresel.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Egyedül élni sok szempontból jó, de könnyen eltelik egy hét úgy, hogy a munkán kívül senkivel nem beszéltél igazán. A legtöbbet egy heti rutin segít: ha a hét egy-két estéjén fixen van hova menned, nem kell minden alkalommal újra eldönteni, hogy elmozdulsz-e otthonról.",
+      },
+      { type: "h2", text: "Miért a rendszeresség a kulcs?" },
+      {
+        type: "p",
+        text: "A Kansasi Egyetem egyik kutatója szerint nagyjából 50 óra közös idő kell ahhoz, hogy valakiből laza barát legyen, és körülbelül 90 óra a barátsághoz. Ezt egy-egy egyszeri esemény nem adja meg, egy heti alkalom viszont pár hónap alatt összegyűjti.",
+      },
+      {
+        type: "citation",
+        text: "University of Kansas: kutatás arról, hány óra kell egy barátsághoz (angolul)",
+        href: "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+      },
+      { type: "h2", text: "Egy minta hét: minden napra egy közösség" },
+      {
+        type: "table",
+        headers: ["Nap", "Közösség", "Mi történik"],
+        rows: [
+          ["Hétfő", "PepitaKlub swing est", "Swing táncest 19:30-tól, kezdőbarát estekkel"],
+          ["Kedd", "Mozaik Med vagy Garmin Running Club", "Közösségi futás 18 órától"],
+          ["Szerda", "Fonó Szerda táncház", "Táncház kezdő tánctanítással 19 órától"],
+          ["Csütörtök", "Andúril Társasjáték Klub", "Társasjáték-klubest 18 órától"],
+          ["Szombat", "International Socializing in Budapest", "Ismerkedős est 20 órától"],
+          ["Vasárnap", "Heti Betevő vagy Okūma", "Önkéntes ételosztás délben, vagy csendes meditáció este"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Nem kell mindegyikre elmenni. Válassz ki egyet vagy kettőt, ami közel van hozzád és érdekel, és járj el legalább egy hónapig. A következő 7 nap pontos programjait az Ezen a héten oldalon találod.",
+      },
+      { type: "h2", text: "Ha programtársat keresel" },
+      {
+        type: "p",
+        text: "Ha inkább egy-egy emberrel mennél el moziba, kiállításra, futni vagy kirándulni, iratkozz fel a Budapesti Közösségek Társat keresek oldalán. Megadod, mi érdekel és mikor érsz rá, mi pedig összekötünk valakivel, aki ugyanezt keresi. Az elérhetőségeket csak kölcsönös igen után adjuk át, és nem társkereső.",
+      },
+      { type: "h2", text: "Apró szokások, amik sokat számítanak" },
+      {
+        type: "list",
+        items: [
+          "Írd be a közösségi alkalmakat a naptáradba, mint egy fontos találkozót",
+          "Érkezz pár perccel korábban, mert akkor még kevesen vannak, és könnyebb szóba elegyedni",
+          "Ha valakivel jól elbeszélgettél, javasolj egy kávét vagy egy következő közös programot",
+          "Hétvégére is tervezz legalább egy dolgot, mert a hosszú, üres hétvégék a legnehezebbek",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Hogyan ne legyek magányos, ha egyedül élek Budapesten?",
+            a: "A legjobban egy heti rutin segít: egy-két rendszeres közösségi alkalom, ahol ugyanazokkal találkozol, például egy futóklub, táncház vagy társasjáték-est. Ha programtársat keresel, a Társat keresek oldalon összekötünk valakivel.",
+          },
+          {
+            q: "Hol ismerkedhetek, ha egyedül költöztem Budapestre?",
+            a: "Az angol nyelvű ismerkedős esteken, például szerdán a Beer Peopleben vagy szombaton a Kovász Kultúrbárban, és bármelyik rendszeres hobbiklubban. A teljes listát kategóriák szerint a klubok oldalon találod.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "kozossegek-50-felett-es-nyugdijasoknak-budapesten",
+    title: "Közösségek és klubok 50 felett és nyugdíjasoknak Budapesten",
+    metaTitle: "Nyugdíjas klubok és közösségek 50 felett Budapesten",
+    description:
+      "Közösségek 50 felett és nyugdíjasoknak Budapesten: ingyenes nordic walking, túrák, táncház, könyvtári könyvklubok, meditáció és önkéntesség, ahol új embereket is megismerhetsz.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Nyugdíj után vagy ötven felett, amikor a gyerekek kirepültek, sokan érzik, hogy összement a társasági életük. Budapesten viszont sok olyan közösség van, ahol nincs korhatár, és vegyes korosztállyal lehet együtt mozogni, olvasni, táncolni vagy segíteni. Az alábbiakat a Budapesti Közösségek listájáról válogattuk.",
+      },
+      { type: "h2", text: "Mozgás nyugodt tempóban" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Óbudai Nordic Walking Klub", href: "/klub/obudai-nordic-walking-klub", note: "Edzővezetett nordic walking hetente többször, egész évben. Ingyenes, a botokat is adják, és kezdőknek technikai bevezetőt tartanak." },
+          { name: "Túrázók Baráti Köre", href: "/klub/turazok-baratikore", note: "Természetjáró egyesület vezetett hétvégi túrákkal, városi sétákkal és többnapos utakkal, vegyes korosztállyal." },
+          { name: "Ingyenes reggeli csikung", href: "/klub/ingyenes-reggeli-csikung", note: "Ingyenes csikung hétfőn és szerdán reggel, minden korosztálynak és edzettségi szintnek." },
+          { name: "Mozaik Med közösségi futás", href: "/klub/mozaik-med-futas", note: "Kedd esti közösségi futás több tempócsoportban, kezdőknek is." },
+        ],
+      },
+      { type: "h2", text: "Tánc és kultúra" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Hagyományok Háza beavató táncház", href: "/klub/hagyomanyok-haza-tanchaz", note: "Kezdő tánctanítás élőzenével szombat este, kifejezetten kezdőknek és újrakezdőknek. Januártól újra." },
+          { name: "Fonó Szerda táncház", href: "/klub/fono-szerda-tanchaz", note: "Heti táncház párcserével, így egyedül is lehet jönni." },
+          { name: "Kortárs és Kedvelt Könyvklub (FSZEK)", href: "/klub/fszek-kortars-es-kedvelt-konyvklub", note: "Ingyenes havi könyvklub egy könyvtáros vezetésével, előzetes e-mailes regisztrációval." },
+          { name: "Sketch Circle", href: "/klub/sketch-circle-budapest", note: "Havi közös rajzolás, teljesen kezdőknek is." },
+        ],
+      },
+      { type: "h2", text: "Csend és elmélyülés" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Brahma Kumaris: Meditáció a világunkért", href: "/klub/brahma-kumaris-kozos-meditacio", note: "Egyórás közös meditáció minden hónap harmadik vasárnapján." },
+          { name: "Kvan Um Zen Iskola", href: "/klub/kvan-um-zen-budapest", note: "Zen gyakorlás hetente többször, havi nyílt nappal az újonnan érkezőknek." },
+        ],
+      },
+      { type: "h2", text: "Segíteni másoknak" },
+      {
+        type: "clublist",
+        items: [
+          { name: "Heti Betevő", href: "/klub/heti-betevo", note: "Vasárnaponként főzés és ételosztás rászorulóknak, egy-egy alkalomra is be lehet állni." },
+          { name: "Sant'Egidio Közösség", href: "/klub/sant-egidio-kozosseg-budapest", note: "Imaest és közös vacsora rászorulókkal szerdán és pénteken, folyamatosan lehet csatlakozni." },
+        ],
+      },
+      { type: "h2", text: "Kerületi nyugdíjasklubok" },
+      {
+        type: "p",
+        text: "Sok kerületi önkormányzat, közösségi ház és könyvtár tart saját nyugdíjasklubot vagy idősebbeknek szóló programot, ezeket érdemes a kerület vagy a közösségi ház honlapján megnézni. A fenti közösségek abban mások, hogy vegyes korosztállyal találkozol, és egy közös tevékenység köré épülnek.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Hol ismerkedhetek 50 felett Budapesten?",
+            a: "Olyan közösségekben, ahol nincs korhatár és rendszeresen találkoztok: nordic walking, túra, táncház, könyvklub vagy önkéntesség. A listánkon több ilyen ingyenes alkalom is van.",
+          },
+          {
+            q: "Van ingyenes program nyugdíjasoknak Budapesten?",
+            a: "Igen, például az Óbudai Nordic Walking Klub, a reggeli csikung a Váci úton és az FSZEK könyvklubja ingyenes. Ha programtársat keresel, a Társat keresek oldalon összekötünk valakivel.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

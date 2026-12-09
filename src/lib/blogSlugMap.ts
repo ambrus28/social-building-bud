@@ -60,6 +60,10 @@ const HU_TO_EN: Record<string, string> = {
   "sporttars-futotars-kereses-budapesten": "find-a-running-or-workout-buddy-in-budapest",
   "uj-ev-uj-kozosseg-budapesten": "new-year-new-community-budapest",
   "nincs-kivel-elmenni-koncertre-szinhazba-budapesten": "no-one-to-go-to-concerts-or-events-with-budapest",
+  "kozossegek-keruletenkent-budapesten": "communities-by-district-in-budapest",
+  "hobbi-otletek-felnotteknek-kozosseggel-budapesten": "hobby-ideas-for-adults-in-budapest",
+  "turatars-kereses-budapesten": "find-a-hiking-buddy-in-budapest",
+  "egyedul-elsz-budapesten-tarsasag-minden-heten": "living-alone-in-budapest-weekly-social-routine",
 };
 
 const EN_TO_HU: Record<string, string> = Object.fromEntries(
