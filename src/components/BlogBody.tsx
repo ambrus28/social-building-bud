@@ -1,4 +1,32 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
 import type { BlogBlock } from "@/data/blog";
+
+/** A bekezdésekben a [szöveg](/cím) formát linkké alakítja: belső címre Link, külsőre új lapon nyíló a. */
+function renderInline(text: string): ReactNode[] {
+  const out: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    const [, label, href] = m;
+    out.push(
+      href.startsWith("/") ? (
+        <Link key={m.index} href={href} className="font-medium text-pin-blue underline underline-offset-2 hover:text-cta">
+          {label}
+        </Link>
+      ) : (
+        <a key={m.index} href={href} target="_blank" rel="noopener noreferrer" className="font-medium text-pin-blue underline underline-offset-2 hover:text-cta">
+          {label}
+        </a>
+      ),
+    );
+    last = re.lastIndex;
+  }
+  if (last < text.length) out.push(text.slice(last));
+  return out;
+}
 
 export default function BlogBody({
   blocks,
@@ -12,7 +40,7 @@ export default function BlogBody({
     <div className="space-y-5 text-base leading-relaxed text-ink/90">
       {blocks.map((block, i) => {
         if (block.type === "p") {
-          return <p key={i}>{block.text}</p>;
+          return <p key={i}>{renderInline(block.text)}</p>;
         }
         if (block.type === "h2") {
           return (

@@ -159,7 +159,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes, kereshető és szűrhető sportklub-listát a Budapesti Közösségek listájában találod, ahol kerület és kategória szerint is szűrhetsz.",
+        text: "A teljes, kereshető és szűrhető sportklub-listát a [Budapesti Közösségek listájában](/klubok/sport) találod, ahol kerület és kategória szerint is szűrhetsz.",
       },
     ],
   },
@@ -231,7 +231,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha még nem tudod, hol kezdd, böngéssz a Budapesti Közösségek teljes listájában kategória szerint, és válassz egy olyan aktivitást, amit egyébként is szívesen csinálnál.",
+        text: "Ha még nem tudod, hol kezdd, böngéssz a [Budapesti Közösségek teljes listájában](/klubok) kategória szerint, és válassz egy olyan aktivitást, amit egyébként is szívesen csinálnál.",
       },
     ],
   },
@@ -306,7 +306,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes nyelvcsere- és networking-közösség listát a Budapesti Közösségek listájában találod, ahol a többi kategóriát is böngészheted.",
+        text: "A teljes nyelvcsere- és networking-közösség listát a [Budapesti Közösségek listájában](/klubok/nyelvcsere-networking) találod, ahol a többi kategóriát is böngészheted.",
       },
     ],
   },
@@ -396,7 +396,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes, kereshető klublistát a Budapesti Közösségek listájában böngészheted kategória szerint.",
+        text: "A teljes, kereshető klublistát a [Budapesti Közösségek listájában](/klubok) böngészheted kategória szerint.",
       },
     ],
   },
@@ -463,7 +463,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha szeretnél elkezdeni egy rendszeres közösségi alkalmat keresni, böngéssz kategória szerint a Budapesti Közösségek listájában.",
+        text: "Ha szeretnél elkezdeni egy rendszeres közösségi alkalmat keresni, böngéssz kategória szerint a [Budapesti Közösségek listájában](/klubok).",
       },
     ],
   },
@@ -588,7 +588,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes társasjáték- és hobbi-közösség listát a Budapesti Közösségek listájában találod, ahol más kategóriákat is böngészhetsz.",
+        text: "A teljes társasjáték- és hobbi-közösség listát a [Budapesti Közösségek listájában](/klubok/tarsasjatek) találod, ahol más kategóriákat is böngészhetsz.",
       },
     ],
   },
@@ -658,7 +658,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes jóga, wellness és meditációs közösség listát a Budapesti Közösségek listájában böngészheted.",
+        text: "A teljes jóga, wellness és meditációs közösség listát a [Budapesti Közösségek listájában](/klubok/joga-wellness) böngészheted.",
       },
     ],
   },
@@ -728,7 +728,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes sport-közösség listát a Budapesti Közösségek listájában böngészheted kategória szerint.",
+        text: "A teljes sport-közösség listát a [Budapesti Közösségek listájában](/klubok/sport) böngészheted kategória szerint.",
       },
     ],
   },
@@ -812,7 +812,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha kíváncsi vagy, milyen közösségek szerepelnek jelenleg a listánkban, böngéssz kategória szerint a Budapesti Közösségek teljes listájában.",
+        text: "Ha kíváncsi vagy, milyen közösségek szerepelnek jelenleg a listánkban, böngéssz kategória szerint a [Budapesti Közösségek teljes listájában](/klubok).",
       },
     ],
   },
@@ -896,7 +896,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes sport-közösség listát a Budapesti Közösségek listájában böngészheted kategória szerint.",
+        text: "A teljes sport-közösség listát a [Budapesti Közösségek listájában](/klubok/sport) böngészheted kategória szerint.",
       },
     ],
   },
@@ -954,7 +954,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A teljes sport-közösség listát a Budapesti Közösségek listájában böngészheted kategória szerint, a futóklubokról pedig külön cikkben olvashatsz részletesebben.",
+        text: "A teljes sport-közösség listát a [Budapesti Közösségek listájában](/klubok/sport) böngészheted kategória szerint, a futóklubokról pedig külön cikkben olvashatsz részletesebben.",
       },
     ],
   },
@@ -1939,12 +1939,12 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A budapesti könyvklubok jelentős része zárt baráti kör, és nem hirdeti magát nyilvánosan, ezért a fenti lista nem teljes. Ha tudsz olyanról, ami nyitott új tagokra, szólj, és felvesszük. Ha a csendes formátum érdekel, a Mi az a Silent Book Club? posztunk részletesen bemutatja.",
+        text: "A budapesti könyvklubok jelentős része zárt baráti kör, és nem hirdeti magát nyilvánosan, ezért a fenti lista nem teljes. Ha tudsz olyanról, ami nyitott új tagokra, szólj, és felvesszük. Ha a csendes formátum érdekel, a [Mi az a Silent Book Club? posztunk](/blog/mi-az-a-silent-book-club-csendes-konyvklub) részletesen bemutatja.",
       },
       { type: "h2", text: "Mi van, ha nem találsz magadnak valót?" },
       {
         type: "p",
-        text: "Indíts egyet. A könyvklub az egyik legkönnyebben elindítható közösségi forma, mert nem kell hozzá saját helyszín, felszerelés vagy pénz. Kell egy kávézó, egy könyv és három ember. A részletes, lépésről lépésre útmutatót a Hogyan indíts könyvklubot Budapesten? posztunkban találod, röviden:",
+        text: "Indíts egyet. A könyvklub az egyik legkönnyebben elindítható közösségi forma, mert nem kell hozzá saját helyszín, felszerelés vagy pénz. Kell egy kávézó, egy könyv és három ember. A részletes, lépésről lépésre útmutatót a [Hogyan indíts könyvklubot Budapesten? posztunkban](/blog/hogyan-indits-konyvklubot-budapesten) találod, röviden:",
       },
       {
         type: "list",
@@ -2317,7 +2317,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A két független önismereti közösséget (Budapest Personal Growth Meetup és Artemis Compass) a Jóga és meditáció Budapesten kezdőknek posztunkban mutatjuk be részletesen, itt pedig egy heti, fix időpontú meditációt ajánlunk. Utána azt nézzük meg, milyen stílusokkal találkozhatsz, és mire számíthatsz, ha most mennél el életedben először egy ilyen alkalomra.",
+        text: "A két független önismereti közösséget (Budapest Personal Growth Meetup és Artemis Compass) a [Jóga és meditáció Budapesten kezdőknek posztunkban](/blog/joga-meditacio-kozossegek-kezdoknek) mutatjuk be részletesen, itt pedig egy heti, fix időpontú meditációt ajánlunk. Utána azt nézzük meg, milyen stílusokkal találkozhatsz, és mire számíthatsz, ha most mennél el életedben először egy ilyen alkalomra.",
       },
       { type: "h2", text: "Hol kezdheted el még ezen a héten?" },
       {
@@ -4262,7 +4262,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Az összes közösséget, a fizetősöket és a nem heti rendszerességűeket is, kategória szerint a Budapesti Közösségek listájában találod.",
+        text: "Az összes közösséget, a fizetősöket és a nem heti rendszerességűeket is, kategória szerint a [Budapesti Közösségek listájában](/klubok) találod.",
       },
     ],
   },
@@ -4451,7 +4451,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A többi budapesti könyvklubot, a klasszikus, közös könyves formátumúakat is, a Könyvklubok Budapesten posztunkban és a Budapesti Közösségek listájában találod.",
+        text: "A többi budapesti könyvklubot, a klasszikus, közös könyves formátumúakat is, a [Könyvklubok Budapesten posztunkban](/blog/konyvklubok-budapesten) és a [Budapesti Közösségek listájában](/klubok/konyvklub) találod.",
       },
     ],
   },
@@ -4550,7 +4550,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha inkább egy már működő klubhoz csatlakoznál, a Könyvklubok Budapesten posztunkban és a Budapesti Közösségek listájában találod a nyitott budapesti könyvklubokat.",
+        text: "Ha inkább egy már működő klubhoz csatlakoznál, a [Könyvklubok Budapesten posztunkban](/blog/konyvklubok-budapesten) és a [Budapesti Közösségek listájában](/klubok/konyvklub) találod a nyitott budapesti könyvklubokat.",
       },
     ],
   },
@@ -4667,7 +4667,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha konkrét helyeket keresel, a Nyelvcsere és networking közösségek Budapesten posztunkban és a Budapesti Közösségek nyelvcsere kategóriájában találod a nyitott budapesti alkalmakat.",
+        text: "Ha konkrét helyeket keresel, a [Nyelvcsere és networking közösségek Budapesten posztunkban](/blog/nyelvcsere-networking-kozossegek-budapesten) és a Budapesti Közösségek nyelvcsere kategóriájában találod a nyitott budapesti alkalmakat.",
       },
     ],
   },
@@ -4776,7 +4776,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha még nem tudod, melyik közösség illik hozzád, a Hol tudok ismerkedni Budapesten? posztunk segít választani, a teljes listát pedig a Budapesti Közösségek klubjai között találod.",
+        text: "Ha még nem tudod, melyik közösség illik hozzád, a [Hol tudok ismerkedni Budapesten? posztunk](/blog/szeretnek-ismerkedni-budapesten-melyik-forma-illik-hozzad) segít választani, a teljes listát pedig a Budapesti Közösségek klubjai között találod.",
       },
     ],
   },
@@ -4866,7 +4866,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha inkább egy rendszeresen találkozó közösséget keresnél, a Budapesti Közösségek listáján kategóriák szerint böngészhetsz, a Hogyan lesz az ismerősből barát? posztunkban pedig azt is megnézheted, miért éri meg kitartani.",
+        text: "Ha inkább egy rendszeresen találkozó közösséget keresnél, a [Budapesti Közösségek listáján](/klubok) kategóriák szerint böngészhetsz, a [Hogyan lesz az ismerősből barát? posztunkban](/blog/hogyan-lesz-az-ismerosbol-barat) pedig azt is megnézheted, miért éri meg kitartani.",
       },
     ],
   },
@@ -5111,7 +5111,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Az egész évben elérhető lehetőségeket az Önkéntes lehetőségek Budapesten posztunkban és a Budapesti Közösségek önkéntes kategóriájában találod.",
+        text: "Az egész évben elérhető lehetőségeket az [Önkéntes lehetőségek Budapesten posztunkban](/blog/onkentes-lehetosegek-budapesten) és a Budapesti Közösségek önkéntes kategóriájában találod.",
       },
     ],
   },
@@ -5174,7 +5174,7 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "Ha inkább segítenél" },
       {
         type: "p",
-        text: "Az önkénteskedés jó megoldás, ha nem szeretnéd egyedül tölteni az ünnepeket: közös a feladat, és könnyű szóba elegyedni a többiekkel. A Heti Betevő vasárnaponként főz és oszt ételt, és a népligeti karácsonyi szeretetlakomán is sok önkéntes dolgozik minden évben. A részleteket a Karácsonyi önkéntesség Budapesten posztunkban gyűjtöttük össze.",
+        text: "Az önkénteskedés jó megoldás, ha nem szeretnéd egyedül tölteni az ünnepeket: közös a feladat, és könnyű szóba elegyedni a többiekkel. A Heti Betevő vasárnaponként főz és oszt ételt, és a népligeti karácsonyi szeretetlakomán is sok önkéntes dolgozik minden évben. A részleteket a [Karácsonyi önkéntesség Budapesten posztunkban](/blog/karacsonyi-onkentesseg-budapesten) gyűjtöttük össze.",
       },
       { type: "h2", text: "Tippek, ha egyedül vagy az ünnepekre" },
       {
@@ -5427,7 +5427,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ha önkéntesként is segítenél, a Baptista Szeretetszolgálat önkéntes oldalán lehet regisztrálni, a Cipősdoboz-akció decemberben önkéntesek bevonásával zajlik. Más decemberi lehetőségeket a Karácsonyi önkéntesség Budapesten posztunkban gyűjtöttünk össze.",
+        text: "Ha önkéntesként is segítenél, a Baptista Szeretetszolgálat önkéntes oldalán lehet regisztrálni, a Cipősdoboz-akció decemberben önkéntesek bevonásával zajlik. Más decemberi lehetőségeket a [Karácsonyi önkéntesség Budapesten posztunkban](/blog/karacsonyi-onkentesseg-budapesten) gyűjtöttünk össze.",
       },
       {
         type: "faq",
@@ -5478,7 +5478,7 @@ export const posts: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Budapesten több tucat közösség működik angolul, de a legtöbbjüket nehéz megtalálni, mert Facebook-csoportokban, Meetupon és Instagramon szóródnak szét. Ebben a posztban összegyűjtöttük azokat, amelyek a Budapesti Közösségek listáján szerepelnek, és rendszeresen találkoznak. Jó kiindulópont, ha most költöztél ide, vagy ha magyarként gyakorolnád az angolt társaságban.",
+        text: "Budapesten több tucat közösség működik angolul, de a legtöbbjüket nehéz megtalálni, mert Facebook-csoportokban, Meetupon és Instagramon szóródnak szét. Ebben a posztban összegyűjtöttük azokat, amelyek a [Budapesti Közösségek listáján](/klubok) szerepelnek, és rendszeresen találkoznak. Jó kiindulópont, ha most költöztél ide, vagy ha magyarként gyakorolnád az angolt társaságban.",
       },
       { type: "h2", text: "Melyik napon hova mehetsz?" },
       {
@@ -5528,7 +5528,7 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "Sport angolul" },
       {
         type: "p",
-        text: "A WeMove Budapest (BAIS) önkéntesekből álló sportegyesület, amely főleg a Budapesten élő külföldieknek szervez programokat: szerdánként reggel 8-kor ingyenes futást a Margitszigeten, emellett teniszt és bowlingot. A Running Latte Club szerdánként és hétvégén fut, utána kávézik, egy-egy alkalmon 80-120 ember vesz részt. A teljes listát a Futóklubok Budapesten posztunkban találod.",
+        text: "A WeMove Budapest (BAIS) önkéntesekből álló sportegyesület, amely főleg a Budapesten élő külföldieknek szervez programokat: szerdánként reggel 8-kor ingyenes futást a Margitszigeten, emellett teniszt és bowlingot. A Running Latte Club szerdánként és hétvégén fut, utána kávézik, egy-egy alkalmon 80-120 ember vesz részt. A teljes listát a [Futóklubok Budapesten posztunkban](/blog/legjobb-futoklubok-budapesten) találod.",
       },
       { type: "h2", text: "Tippek, ha most érkeztél" },
       {
@@ -5559,7 +5559,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Minden közösséget kategóriák szerint a Budapesti Közösségek listáján találsz, a klubok adatlapján a saját linkjükkel együtt.",
+        text: "Minden közösséget kategóriák szerint a [Budapesti Közösségek listáján](/klubok) találsz, a klubok adatlapján a saját linkjükkel együtt.",
       },
     ],
   },
@@ -5627,12 +5627,12 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "4. Barátkozós appok" },
       {
         type: "p",
-        text: "A Bumble For Friends és hasonló appok profilok alapján hoznak össze, és ott sokan írják be a sportot érdeklődési körnek. Az előnye, hogy előre látod, kivel találkozol, a hátránya, hogy sok üzenetváltásból lesz kevés találkozó. Részletesen a barátkozós appokról szóló posztunkban írtunk róluk.",
+        text: "A Bumble For Friends és hasonló appok profilok alapján hoznak össze, és ott sokan írják be a sportot érdeklődési körnek. Az előnye, hogy előre látod, kivel találkozol, a hátránya, hogy sok üzenetváltásból lesz kevés találkozó. Részletesen a [barátkozós appokról szóló posztunkban](/blog/baratkozos-appok-es-vacsorak-idegenekkel-budapesten) írtunk róluk.",
       },
       { type: "h2", text: "5. Társat keresek: összekötünk valakivel, aki ugyanazt keresi" },
       {
         type: "p",
-        text: "Ha nem egy klubba mennél, hanem egy konkrét futótársat, túratársat vagy barátot keresel, a Budapesti Közösségek Társat keresek programjában feliratkozhatsz arra, amit csinálnál. A jelentkezéseket kézzel nézzük át, és ha találunk valakit, aki hasonlót keres, hasonló időpontban és környéken, mindkettőtöknek írunk egy bemutatkozó emailt. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. A program ingyenes, a jelentkezés a Társat keresek oldalon van.",
+        text: "Ha nem egy klubba mennél, hanem egy konkrét futótársat, túratársat vagy barátot keresel, a Budapesti Közösségek [Társat keresek programjában](/tarsat-keresek) feliratkozhatsz arra, amit csinálnál. A jelentkezéseket kézzel nézzük át, és ha találunk valakit, aki hasonlót keres, hasonló időpontban és környéken, mindkettőtöknek írunk egy bemutatkozó emailt. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. A program ingyenes, a jelentkezés a Társat keresek oldalon van.",
       },
       { type: "h2", text: "Tippek az első közös edzéshez" },
       {
@@ -5843,11 +5843,11 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "3. Keress valakit, aki ugyanoda menne" },
       {
         type: "p",
-        text: "Ha konkrét programtársat keresel, például valakit, akivel havonta elmentek egy koncertre vagy kiállításra, a Budapesti Közösségek Társat keresek oldalán feliratkozhatsz. Megadod, mi érdekel és mikor érsz rá, mi pedig összekötünk valakivel, aki hasonlót keres. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. A program ingyenes, és nem társkereső.",
+        text: "Ha konkrét programtársat keresel, például valakit, akivel havonta elmentek egy koncertre vagy kiállításra, a Budapesti Közösségek [Társat keresek oldalán](/tarsat-keresek) feliratkozhatsz. Megadod, mi érdekel és mikor érsz rá, mi pedig összekötünk valakivel, aki hasonlót keres. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. A program ingyenes, és nem társkereső.",
       },
       {
         type: "p",
-        text: "Ha inkább kisebb társaságban ismerkednél, a vacsorák idegenekkel is jó belépők: erről a barátkozós appokról szóló posztunkban írtunk részletesen.",
+        text: "Ha inkább kisebb társaságban ismerkednél, a vacsorák idegenekkel is jó belépők: erről a [barátkozós appokról szóló posztunkban](/blog/baratkozos-appok-es-vacsorak-idegenekkel-budapesten) írtunk részletesen.",
       },
       { type: "h2", text: "Tippek, ha egy idegennel mész programra" },
       {
@@ -5891,7 +5891,7 @@ export const posts: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Egy közösséghez könnyebb rendszeresen eljárni, ha nincs messze. Ebben a posztban kerületek szerint gyűjtöttük össze a Budapesti Közösségek listáján szereplő, állandó helyszínen találkozó csoportokat. A sok helyszínen vagy a szabadban mozgó közösségeket, például a futóklubok egy részét és a túracsoportokat, a poszt végén külön említjük.",
+        text: "Egy közösséghez könnyebb rendszeresen eljárni, ha nincs messze. Ebben a posztban kerületek szerint gyűjtöttük össze a [Budapesti Közösségek listáján](/klubok/sport) szereplő, állandó helyszínen találkozó csoportokat. A sok helyszínen vagy a szabadban mozgó közösségeket, például a futóklubok egy részét és a túracsoportokat, a poszt végén külön említjük.",
       },
       { type: "h2", text: "I. kerület (Budavár, Krisztinaváros)" },
       {
@@ -5987,7 +5987,7 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "Kerülettől függetlenül" },
       {
         type: "p",
-        text: "Sok közösség nem egy kerülethez kötődik: a futóklubok egy része a Margitszigeten vagy változó helyszíneken fut (Mozaik Med, Running Latte Club, Runners High), a túracsoportok a hegyekbe indulnak (Gradient Hiking, Budapest Hikers, Túrázók Baráti Köre), és sok társasjáték- és ismerkedős est is helyszínt vált. A II. kerületben a Creative Writing Budapest írókör, a XVII. kerületben a Magyar Élelmiszerbank raktára fogad önkénteseket. A teljes listát kategóriák szerint a klubok oldalon találod, a következő 7 nap programjait pedig az Ezen a héten oldalon.",
+        text: "Sok közösség nem egy kerülethez kötődik: a futóklubok egy része a Margitszigeten vagy változó helyszíneken fut (Mozaik Med, Running Latte Club, Runners High), a túracsoportok a hegyekbe indulnak (Gradient Hiking, Budapest Hikers, Túrázók Baráti Köre), és sok társasjáték- és ismerkedős est is helyszínt vált. A II. kerületben a Creative Writing Budapest írókör, a XVII. kerületben a Magyar Élelmiszerbank raktára fogad önkénteseket. A teljes listát kategóriák szerint a [klubok oldalon](/klubok/sport) találod, a következő 7 nap programjait pedig az [Ezen a héten oldalon](/ezen-a-heten).",
       },
       {
         type: "faq",
@@ -6124,7 +6124,7 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "Ha egy konkrét túratársat keresel" },
       {
         type: "p",
-        text: "Ha nem csoportban, hanem egy-két emberrel túráznál rendszeresen, a Budapesti Közösségek Társat keresek oldalán feliratkozhatsz. Megadod, milyen túrákat szeretsz és mikor érsz rá, mi pedig összekötünk valakivel, aki hasonlót keres. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. Ingyenes, és nem társkereső.",
+        text: "Ha nem csoportban, hanem egy-két emberrel túráznál rendszeresen, a Budapesti Közösségek [Társat keresek oldalán](/tarsat-keresek) feliratkozhatsz. Megadod, milyen túrákat szeretsz és mikor érsz rá, mi pedig összekötünk valakivel, aki hasonlót keres. Az elérhetőségeteket csak akkor adjuk át egymásnak, ha mindketten igent mondtatok. Ingyenes, és nem társkereső.",
       },
       { type: "h2", text: "Biztonsági tippek az első közös túrához" },
       {
@@ -6201,12 +6201,12 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Nem kell mindegyikre elmenni. Válassz ki egyet vagy kettőt, ami közel van hozzád és érdekel, és járj el legalább egy hónapig. A következő 7 nap pontos programjait az Ezen a héten oldalon találod.",
+        text: "Nem kell mindegyikre elmenni. Válassz ki egyet vagy kettőt, ami közel van hozzád és érdekel, és járj el legalább egy hónapig. A következő 7 nap pontos programjait az [Ezen a héten oldalon](/ezen-a-heten) találod.",
       },
       { type: "h2", text: "Ha programtársat keresel" },
       {
         type: "p",
-        text: "Ha inkább egy-egy emberrel mennél el moziba, kiállításra, futni vagy kirándulni, iratkozz fel a Budapesti Közösségek Társat keresek oldalán. Megadod, mi érdekel és mikor érsz rá, mi pedig összekötünk valakivel, aki ugyanezt keresi. Az elérhetőségeket csak kölcsönös igen után adjuk át, és nem társkereső.",
+        text: "Ha inkább egy-egy emberrel mennél el moziba, kiállításra, futni vagy kirándulni, iratkozz fel a Budapesti Közösségek [Társat keresek oldalán](/tarsat-keresek). Megadod, mi érdekel és mikor érsz rá, mi pedig összekötünk valakivel, aki ugyanezt keresi. Az elérhetőségeket csak kölcsönös igen után adjuk át, és nem társkereső.",
       },
       { type: "h2", text: "Apró szokások, amik sokat számítanak" },
       {

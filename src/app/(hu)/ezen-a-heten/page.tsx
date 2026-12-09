@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PageFaq from "@/components/PageFaq";
 import { formatDay, getNextSevenDays, overlapsHolidays } from "@/lib/thisWeek";
 
 // Az oldal a mai naptól számolja a következő 7 napot, ezért óránként újragenerálódik.
 export const revalidate = 3600;
 
-const TITLE = "Ezen a héten Budapesten: közösségi programok a következő 7 napban";
+const TITLE = "Ezen a héten Budapesten: közösségi programok 7 napra";
 const DESCRIPTION =
   "Napra bontva, mi lesz a következő héten a budapesti közösségekben: társasjáték, futás, táncház, meditáció, könyvklub és ismerkedős estek, időponttal és helyszínnel.";
 
@@ -78,6 +79,25 @@ export default function ThisWeekPage() {
           </section>
         ))}
       </div>
+
+      <PageFaq
+        className="mt-12"
+        title="Gyakori kérdések"
+        items={[
+          {
+            q: "Milyen közösségi programok vannak ezen a héten Budapesten?",
+            a: "Szinte minden napra jut rendszeres alkalom: hétfőn swing táncest, kedden társasjáték-est és közösségi futás, szerdán táncház és angol nyelvű ismerkedős est, csütörtökön társasjáték-klub és meditáció, szombaton ismerkedős est, vasárnap önkéntes ételosztás. A pontos időpontokat napokra bontva fent találod.",
+          },
+          {
+            q: "Ingyenesek ezek a programok?",
+            a: "Sok közülük ingyenes vagy csak a fogyasztásodat fizeted, néhány alkalomra jegyet kell venni. A részleteket mindig a klub saját oldalán érdemes megnézni.",
+          },
+          {
+            q: "Kell előre jelentkezni?",
+            a: "A Meetupon meghirdetett estekre érdemes jelezni, hogy mész, a klubestekre és futásokra általában elég megjelenni. Ha egyedül nem mennél, a Társat keresek oldalon összekötünk valakivel.",
+          },
+        ]}
+      />
 
       <div className="mt-12 border-t-2 border-ink/10 pt-6 text-sm text-ink/70">
         <p>

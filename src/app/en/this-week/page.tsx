@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PageFaq from "@/components/PageFaq";
 import { getDistrictEn } from "@/lib/districtEn";
 import { formatDay, getNextSevenDays, overlapsHolidays } from "@/lib/thisWeek";
 
 // The page counts the next 7 days from today, so it regenerates every hour.
 export const revalidate = 3600;
 
-const TITLE = "This week in Budapest: community events in the next 7 days";
+const TITLE = "This week in Budapest: community events for the next 7 days";
 const DESCRIPTION =
   "Day by day, what's on in Budapest communities next week: board games, running, folk dance, meditation, book clubs and social nights, with times and venues.";
 
@@ -79,6 +80,25 @@ export default function ThisWeekPageEn() {
           </section>
         ))}
       </div>
+
+      <PageFaq
+        className="mt-12"
+        title="Frequently asked questions"
+        items={[
+          {
+            q: "What community events are on in Budapest this week?",
+            a: "There's something regular almost every day: swing dancing on Monday, board games and group runs on Tuesday, a folk dance house and an English social night on Wednesday, a board game club and meditation on Thursday, a social night on Saturday and volunteering on Sunday. Exact times for each day are listed above.",
+          },
+          {
+            q: "Are these events free?",
+            a: "Many are free or you only pay for your drinks; a few are ticketed. Always check the details on the club's own page.",
+          },
+          {
+            q: "Do I need to sign up in advance?",
+            a: "For Meetup evenings it's worth RSVPing; for club nights and group runs you can usually just turn up. If you'd rather not go alone, our Find a buddy page can connect you with someone.",
+          },
+        ]}
+      />
 
       <div className="mt-12 border-t-2 border-ink/10 pt-6 text-sm text-ink/70">
         <p>

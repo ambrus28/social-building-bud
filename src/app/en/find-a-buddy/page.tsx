@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import BuddyPrivacy from "@/components/BuddyPrivacy";
+import PageFaq from "@/components/PageFaq";
 import BuddySignupForm from "@/components/BuddySignupForm";
 
 const TITLE = "Find a buddy in Budapest: an activity partner or a new friend";
@@ -51,6 +52,30 @@ export default function BuddyPageEn() {
         <div className="lg:sticky lg:top-6">
           <BuddySignupForm locale="en" />
         </div>
+      </div>
+
+      <div className="mt-12 max-w-3xl">
+        <PageFaq
+          title="Frequently asked questions"
+          items={[
+            {
+              q: "How can I find an activity partner or a friend in Budapest?",
+              a: "Sign up on our Find a buddy page: tell us what you'd like to do and when you're free, and we go through sign-ups by hand and connect you with someone looking for something similar.",
+            },
+            {
+              q: "Is Find a buddy free?",
+              a: "Yes, the pilot is free.",
+            },
+            {
+              q: "Is this a dating service?",
+              a: "No. The aim is to find an activity partner or a friend, for example for running, hiking, exhibitions or board games.",
+            },
+            {
+              q: "When does the other person get my contact details?",
+              a: "Only once you've both said yes to a suggested match. Before that we only share your first name and interests.",
+            },
+          ]}
+        />
       </div>
 
       <div className="max-w-3xl">

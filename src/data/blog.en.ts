@@ -214,7 +214,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're still not sure where to start, browse the full Budapesti Közösségek list by category, and pick an activity you'd enjoy doing anyway.",
+        text: "If you're still not sure where to start, browse the full [Budapesti Közösségek list](/en/clubs) by category, and pick an activity you'd enjoy doing anyway.",
       },
     ],
   },
@@ -808,7 +808,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're curious what communities are currently listed, browse the full Budapesti Közösségek list by category.",
+        text: "If you're curious what communities are currently listed, browse the full [Budapesti Közösségek list](/en/clubs) by category.",
       },
     ],
   },
@@ -1939,7 +1939,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Many Budapest book clubs are closed circles of friends that don't advertise publicly, so the list above isn't complete. If you know one that's open to new members, let us know and we'll add it. If the silent format appeals, our What is a Silent Book Club? post explains it in detail.",
+        text: "Many Budapest book clubs are closed circles of friends that don't advertise publicly, so the list above isn't complete. If you know one that's open to new members, let us know and we'll add it. If the silent format appeals, our [What is a Silent Book Club? post](/en/blog/what-is-a-silent-book-club) explains it in detail.",
       },
       { type: "h2", text: "What if you can't find one for you?" },
       {
@@ -2313,7 +2313,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "We cover the two independent self-development communities (Budapest Personal Growth Meetup and Artemis Compass) club by club in our Yoga and meditation in Budapest for beginners post. Here we recommend one weekly meditation with a fixed time, then look at the styles you'll come across and what to expect if you're going to your very first session.",
+        text: "We cover the two independent self-development communities (Budapest Personal Growth Meetup and Artemis Compass) club by club in our [Yoga and meditation in Budapest for beginners post](/en/blog/yoga-meditation-communities-budapest-for-beginners). Here we recommend one weekly meditation with a fixed time, then look at the styles you'll come across and what to expect if you're going to your very first session.",
       },
       { type: "h2", text: "Where can you start this week?" },
       {
@@ -4242,7 +4242,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You can browse every community, including paid ones and those that don't meet weekly, by category on the Budapesti Közösségek list.",
+        text: "You can browse every community, including paid ones and those that don't meet weekly, by category on the [Budapesti Közösségek list](/en/clubs).",
       },
     ],
   },
@@ -4431,7 +4431,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You'll find the other Budapest book clubs, including classic shared-book ones, in our Book clubs in Budapest post and on the Budapesti Közösségek list.",
+        text: "You'll find the other Budapest book clubs, including classic shared-book ones, in our [Book clubs in Budapest post](/en/blog/book-clubs-in-budapest) and on the [Budapesti Közösségek list](/en/clubs/book-club).",
       },
     ],
   },
@@ -4504,7 +4504,7 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "How to find members" },
       {
         type: "p",
-        text: "If you're starting an open club, the best channels are Meetup, district and interest-based Facebook groups, and Instagram. As an open, free club you can also submit it to the Budapesti Közösségek list with the List your club button, so people looking for exactly this can find you.",
+        text: "If you're starting an open club, the best channels are Meetup, district and interest-based Facebook groups, and Instagram. As an open, free club you can also submit it to the [Budapesti Közösségek list](/en/clubs) with the List your club button, so people looking for exactly this can find you.",
       },
       {
         type: "citation",
@@ -4530,7 +4530,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you'd rather join a club that already exists, you'll find the open Budapest book clubs in our Book clubs in Budapest post and on the Budapesti Közösségek list.",
+        text: "If you'd rather join a club that already exists, you'll find the open Budapest book clubs in our [Book clubs in Budapest post](/en/blog/book-clubs-in-budapest) and on the [Budapesti Közösségek list](/en/clubs/book-club).",
       },
     ],
   },
@@ -4647,7 +4647,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "For specific places, see our Language exchange and networking communities in Budapest post and the language exchange category on the Budapesti Közösségek list.",
+        text: "For specific places, see our [Language exchange and networking communities in Budapest post](/en/blog/language-exchange-networking-communities-budapest) and the language exchange category on the [Budapesti Közösségek list](/en/clubs/language-exchange).",
       },
     ],
   },
@@ -4756,7 +4756,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're not sure which community suits you, our post on where to meet people in Budapest helps you choose, and the full list is on the Budapesti Közösségek clubs page.",
+        text: "If you're not sure which community suits you, our post on where to meet people in Budapest helps you choose, and the full list is on the [Budapesti Közösségek clubs page](/en/clubs).",
       },
     ],
   },
@@ -4846,7 +4846,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you'd rather find a community that meets regularly, browse the Budapesti Közösségek list by category, and read our post on how long it takes to make friends to see why sticking with it pays off.",
+        text: "If you'd rather find a community that meets regularly, browse the [Budapesti Közösségek list](/en/clubs) by category, and read our [post on how long it takes to make friends](/en/blog/how-long-does-it-take-to-make-friends) to see why sticking with it pays off.",
       },
     ],
   },
@@ -4965,7 +4965,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "For options that run all year, see our Volunteer opportunities in Budapest post and the volunteering category on the Budapesti Közösségek list.",
+        text: "For options that run all year, see our [Volunteer opportunities in Budapest post](/en/blog/volunteer-opportunities-in-budapest) and the volunteering category on the [Budapesti Közösségek list](/en/clubs/volunteering).",
       },
     ],
   },
@@ -5028,7 +5028,7 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "If you'd rather help out" },
       {
         type: "p",
-        text: "Volunteering is a good option if you don't want to spend the holidays alone: there's a shared task and it's easy to start talking. Heti Betevő cooks and hands out food every Sunday, and the Christmas meal in Népliget relies on many volunteers every year. We collected the details in our Christmas volunteering in Budapest post.",
+        text: "Volunteering is a good option if you don't want to spend the holidays alone: there's a shared task and it's easy to start talking. Heti Betevő cooks and hands out food every Sunday, and the Christmas meal in Népliget relies on many volunteers every year. We collected the details in our [Christmas volunteering in Budapest post](/en/blog/christmas-volunteering-in-budapest).",
       },
       { type: "h2", text: "Tips if you're alone for the holidays" },
       {
@@ -5272,7 +5272,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "For other ways to help this month, see our Christmas volunteering in Budapest post.",
+        text: "For other ways to help this month, see our [Christmas volunteering in Budapest post](/en/blog/christmas-volunteering-in-budapest).",
       },
       {
         type: "faq",
@@ -5307,7 +5307,7 @@ export const postsEn: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "Dozens of communities in Budapest run in English, but most are hard to find because they're scattered across Facebook groups, Meetup and Instagram. This post collects the ones on the Budapesti Közösségek list that meet regularly. It's a good starting point if you've just moved here or want to practise English in company.",
+        text: "Dozens of communities in Budapest run in English, but most are hard to find because they're scattered across Facebook groups, Meetup and Instagram. This post collects the ones on the [Budapesti Közösségek list](/en/clubs) that meet regularly. It's a good starting point if you've just moved here or want to practise English in company.",
       },
       { type: "h2", text: "Which day can you go where?" },
       {
@@ -5357,7 +5357,7 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "Sports in English" },
       {
         type: "p",
-        text: "WeMove Budapest (BAIS) is a volunteer-run sports association that organises events mainly for internationals living in Budapest: a free run on Margaret Island on Wednesdays at 8:00, plus tennis and bowling. Running Latte Club runs on Wednesdays and weekends, followed by coffee, with 80-120 people at a session. See our Best running clubs in Budapest post for the full list.",
+        text: "WeMove Budapest (BAIS) is a volunteer-run sports association that organises events mainly for internationals living in Budapest: a free run on Margaret Island on Wednesdays at 8:00, plus tennis and bowling. Running Latte Club runs on Wednesdays and weekends, followed by coffee, with 80-120 people at a session. See our [Best running clubs in Budapest post](/en/blog/best-running-clubs-budapest) for the full list.",
       },
       { type: "h2", text: "Tips if you've just arrived" },
       {
@@ -5388,7 +5388,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You'll find every community by category on the Budapesti Közösségek list, with each club's own link on its page.",
+        text: "You'll find every community by category on the [Budapesti Közösségek list](/en/clubs), with each club's own link on its page.",
       },
     ],
   },
@@ -5456,12 +5456,12 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "4. Friendship apps" },
       {
         type: "p",
-        text: "Bumble For Friends and similar apps match people by profile, and many list sport as an interest. You see who you're meeting in advance, but lots of messaging often leads to few actual meetups. We cover them in our post on friendship apps in Budapest.",
+        text: "Bumble For Friends and similar apps match people by profile, and many list sport as an interest. You see who you're meeting in advance, but lots of messaging often leads to few actual meetups. We cover them in our [post on friendship apps in Budapest](/en/blog/friendship-apps-and-dinners-with-strangers-in-budapest).",
       },
       { type: "h2", text: "5. Find a buddy: we connect you with someone looking for the same" },
       {
         type: "p",
-        text: "If you'd rather not join a club but want one running partner, hiking buddy or friend, you can sign up for Budapesti Közösségek' Find a buddy programme and tell us what you'd like to do. We go through sign-ups by hand, and when we find someone looking for something similar, at similar times and in a similar area, we send you both an intro email. We only share contact details once you've both said yes. It's free, and you sign up on the Find a buddy page.",
+        text: "If you'd rather not join a club but want one running partner, hiking buddy or friend, you can sign up for Budapesti Közösségek' [Find a buddy programme](/en/find-a-buddy) and tell us what you'd like to do. We go through sign-ups by hand, and when we find someone looking for something similar, at similar times and in a similar area, we send you both an intro email. We only share contact details once you've both said yes. It's free, and you sign up on the Find a buddy page.",
       },
       { type: "h2", text: "Tips for your first session together" },
       {
@@ -5672,11 +5672,11 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "3. Find someone who'd go to the same things" },
       {
         type: "p",
-        text: "If you want a specific event partner, such as someone to go to a concert or exhibition with once a month, you can sign up on Budapesti Közösségek' Find a buddy page. Tell us what you're into and when you're free, and we'll connect you with someone looking for something similar. We only share contact details once you've both said yes. It's free, and it's not a dating service.",
+        text: "If you want a specific event partner, such as someone to go to a concert or exhibition with once a month, you can sign up on Budapesti Közösségek' [Find a buddy page](/en/find-a-buddy). Tell us what you're into and when you're free, and we'll connect you with someone looking for something similar. We only share contact details once you've both said yes. It's free, and it's not a dating service.",
       },
       {
         type: "p",
-        text: "If you'd rather meet people in a small group, dinners with strangers are a good way in too; we cover them in our post on friendship apps in Budapest.",
+        text: "If you'd rather meet people in a small group, dinners with strangers are a good way in too; we cover them in our [post on friendship apps in Budapest](/en/blog/friendship-apps-and-dinners-with-strangers-in-budapest).",
       },
       { type: "h2", text: "Tips for going to an event with someone new" },
       {
@@ -5720,7 +5720,7 @@ export const postsEn: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "It's easier to keep going to a community if it's close by. This post groups the communities on the Budapesti Közösségek list that meet at a fixed venue by district. Groups that move around or meet outdoors, such as many running clubs and hiking groups, are covered at the end.",
+        text: "It's easier to keep going to a community if it's close by. This post groups the communities on the [Budapesti Közösségek list](/en/clubs) that meet at a fixed venue by district. Groups that move around or meet outdoors, such as many running clubs and hiking groups, are covered at the end.",
       },
       { type: "h2", text: "District I (Castle District)" },
       {
@@ -5798,7 +5798,7 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "Not tied to one district" },
       {
         type: "p",
-        text: "Many communities move around: several running clubs meet on Margaret Island or in changing spots (Mozaik Med, Running Latte Club, Runners High), hiking groups head to the hills (Gradient Hiking, Budapest Hikers), and many board game and social nights change venue. See the full list by category on the clubs page, and the next 7 days on our This week page.",
+        text: "Many communities move around: several running clubs meet on Margaret Island or in changing spots (Mozaik Med, Running Latte Club, Runners High), hiking groups head to the hills (Gradient Hiking, Budapest Hikers), and many board game and social nights change venue. See the full list by category on [the clubs page](/en/clubs), and the next 7 days on our [This week page](/en/this-week).",
       },
       {
         type: "faq",
@@ -5934,7 +5934,7 @@ export const postsEn: BlogPost[] = [
       { type: "h2", text: "If you want one specific hiking partner" },
       {
         type: "p",
-        text: "If you'd rather hike regularly with one or two people than with a group, sign up on Budapesti Közösségek' Find a buddy page. Tell us what kind of hikes you like and when you're free, and we'll connect you with someone looking for something similar. We only share contact details once you've both said yes. It's free and not a dating service.",
+        text: "If you'd rather hike regularly with one or two people than with a group, sign up on Budapesti Közösségek' [Find a buddy page](/en/find-a-buddy). Tell us what kind of hikes you like and when you're free, and we'll connect you with someone looking for something similar. We only share contact details once you've both said yes. It's free and not a dating service.",
       },
       { type: "h2", text: "Safety tips for your first hike together" },
       {
@@ -6011,12 +6011,12 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You don't need to go to all of them. Pick one or two that are close and interest you, and stick with them for at least a month. The exact events for the next 7 days are on our This week page.",
+        text: "You don't need to go to all of them. Pick one or two that are close and interest you, and stick with them for at least a month. The exact events for the next 7 days are on our [This week page](/en/this-week).",
       },
       { type: "h2", text: "If you want an activity partner" },
       {
         type: "p",
-        text: "If you'd rather go to the cinema, an exhibition, a run or a hike with one person, sign up on Budapesti Közösségek' Find a buddy page. Tell us what you're into and when you're free, and we'll connect you with someone looking for the same. We only share contact details after a mutual yes, and it's not a dating service.",
+        text: "If you'd rather go to the cinema, an exhibition, a run or a hike with one person, sign up on Budapesti Közösségek' [Find a buddy page](/en/find-a-buddy). Tell us what you're into and when you're free, and we'll connect you with someone looking for the same. We only share contact details after a mutual yes, and it's not a dating service.",
       },
       { type: "h2", text: "Small habits that make a big difference" },
       {

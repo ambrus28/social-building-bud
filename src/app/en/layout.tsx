@@ -25,7 +25,7 @@ const caveat = Caveat({
 
 const SITE_URL = "https://www.sociallybudapest.hu";
 const SITE_NAME = "Budapesti Közösségek";
-const SITE_TITLE = "Social clubs and communities in Budapest | Budapesti Közösségek";
+const SITE_TITLE = "Social clubs in Budapest | Budapesti Közösségek";
 const SITE_DESCRIPTION =
   "A free list of real Budapest community clubs: running clubs, language exchange, book clubs, yoga and much more. Find the community that fits you.";
 

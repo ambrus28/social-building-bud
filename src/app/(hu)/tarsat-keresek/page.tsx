@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import BuddyPrivacy from "@/components/BuddyPrivacy";
+import PageFaq from "@/components/PageFaq";
 import BuddySignupForm from "@/components/BuddySignupForm";
 
 const TITLE = "Társat keresek: programtárs és barát Budapesten";
@@ -52,6 +53,30 @@ export default function BuddyPage() {
         <div className="lg:sticky lg:top-6">
           <BuddySignupForm locale="hu" />
         </div>
+      </div>
+
+      <div className="mt-12 max-w-3xl">
+        <PageFaq
+          title="Gyakori kérdések"
+          items={[
+            {
+              q: "Hogyan találok programtársat vagy barátot Budapesten?",
+              a: "Iratkozz fel a Társat keresek oldalon: megadod, mit csinálnál szívesen és mikor érsz rá, mi pedig kézzel átnézzük a jelentkezéseket, és összekötünk valakivel, aki hasonlót keres.",
+            },
+            {
+              q: "Ingyenes a Társat keresek?",
+              a: "Igen, a kísérleti program ingyenes.",
+            },
+            {
+              q: "Ez társkereső?",
+              a: "Nem. A cél, hogy programtársat vagy barátot találj, például futáshoz, túrához, kiállításhoz vagy társasjátékhoz.",
+            },
+            {
+              q: "Mikor kapja meg a másik az elérhetőségemet?",
+              a: "Csak akkor, ha egy javasolt párosításra mindketten igent mondtatok. Előtte csak a keresztnevedet és az érdeklődési körödet mutatjuk meg.",
+            },
+          ]}
+        />
       </div>
 
       <div className="max-w-3xl">
