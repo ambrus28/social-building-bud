@@ -71,9 +71,9 @@ export const datedEvents: DatedEvent[] = [
   { date: "2026-12-07", time: "19:30", clubId: "pepitaklub-swing-party", title: "Santa's Jazz Session élőzenével", titleEn: "Santa's Jazz Session with a live band" },
   { date: "2026-12-15", time: "18:00", clubId: "fszek-kortars-es-kedvelt-konyvklub", title: "Könyvklub: Tompa Andrea, Kiváló testek", titleEn: "Book club: Andrea Tompa, Kiváló testek (in Hungarian)" },
   {
-    date: "2026-12-19",
-    title: "Cipősdoboz-akció: eddig add le biztosan a dobozt",
-    titleEn: "Shoebox appeal: safest last day to drop off your box",
+    date: "2026-12-20",
+    title: "Cipősdoboz-akció: az utolsó nap a doboz leadására",
+    titleEn: "Shoebox appeal: last day to drop off your box",
     href: "/blog/ciposdoboz-akcio-2026-budapest",
     hrefEn: "/en/blog/christmas-shoebox-appeal-budapest",
   },
