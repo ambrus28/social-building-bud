@@ -3,6 +3,9 @@ import { REMOVED_CLUBS } from "./src/lib/removedClubs";
 
 const nextConfig: NextConfig = {
   images: {
+    // A klubképeket előre 600x450-re vágjuk és saját magunk hostoljuk, ezért nincs szükség a Vercel
+    // képátalakítására, ami az ingyenes keretet (havi 5000 átalakítás) gyorsan elfogyasztja.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
