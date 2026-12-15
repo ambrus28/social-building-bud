@@ -102,6 +102,7 @@ export default async function KlubokPage({
               className="rounded-full bg-paper px-3 py-1.5 text-sm text-ink/70 shadow-sm transition-colors hover:text-pin-blue"
             >
               {c}
+              <span className="ml-1.5 text-ink/45">{clubs.filter((x) => x.category === c).length}</span>
             </Link>
           ))}
         </div>

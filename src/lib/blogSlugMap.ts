@@ -61,6 +61,7 @@ const HU_TO_EN: Record<string, string> = {
   "uj-ev-uj-kozosseg-budapesten": "new-year-new-community-budapest",
   "nincs-kivel-elmenni-koncertre-szinhazba-budapesten": "no-one-to-go-to-concerts-or-events-with-budapest",
   "kozossegek-keruletenkent-budapesten": "communities-by-district-in-budapest",
+  "budapesti-kozossegek-2026-szamokban": "budapest-communities-2026-in-numbers",
   "hobbi-otletek-felnotteknek-kozosseggel-budapesten": "hobby-ideas-for-adults-in-budapest",
   "turatars-kereses-budapesten": "find-a-hiking-buddy-in-budapest",
   "egyedul-elsz-budapesten-tarsasag-minden-heten": "living-alone-in-budapest-weekly-social-routine",

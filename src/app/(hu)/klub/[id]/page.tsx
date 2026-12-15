@@ -1,4 +1,5 @@
-import { Clock, MapPin } from "lucide-react";
+import { BadgeCheck, Clock, MapPin } from "lucide-react";
+import { formatUpdated, tagLabel } from "@/lib/clubTags";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -177,8 +178,17 @@ export default async function ClubPage({ params }: Props) {
             </Link>
             {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{club.district}</span>}
             {club.schedule && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{club.schedule}</span>}
-            <span>{club.type}</span>
+            {club.tags?.map((tag) => (
+              <span key={tag} className="rounded-full bg-accent-soft px-3 py-1 text-xs font-medium text-pin-blue">
+                {tagLabel(tag, "hu")}
+              </span>
+            ))}
           </div>
+          {club.verified && (
+            <p className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-pin-blue">
+              <BadgeCheck size={18} aria-hidden="true" /> Ellenőrzött: a szervező megerősítette az adatokat
+            </p>
+          )}
 
           {(club.instagram_url || club.website_url) && (
             <div className="mt-5">
@@ -220,6 +230,28 @@ export default async function ClubPage({ params }: Props) {
             : összekötünk valakivel, aki szintén ide vagy hasonló helyre menne.
           </p>
 
+          <div className="mt-8 flex flex-col gap-3 border-t-2 border-ink/10 pt-5 text-sm text-ink/70 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              {club.updated && (
+                <p>
+                  Adatok utoljára frissítve: <time dateTime={club.updated}>{formatUpdated(club.updated, "hu")}</time>
+                </p>
+              )}
+              {!club.verified && (
+                <p className="mt-1">
+                  <span className="font-semibold text-ink">Ez a te klubod?</span> Ha te szervezed, írj nekünk a klub nevével, és javítjuk az adatokat. A szervező által megerősített klubok Ellenőrzött jelölést kapnak.
+                </p>
+              )}
+            </div>
+            {!club.verified && (
+              <a
+                href={`mailto:sociallybud@gmail.com?subject=${encodeURIComponent(`Ez a mi klubunk: ${club.name}`)}`}
+                className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border-2 border-pin-blue px-4 font-medium text-pin-blue hover:bg-accent-soft"
+              >
+                Írok a szerkesztőnek
+              </a>
+            )}
+          </div>
         </div>
       </article>
 

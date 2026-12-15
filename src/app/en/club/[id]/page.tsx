@@ -1,4 +1,5 @@
-import { Clock, MapPin } from "lucide-react";
+import { BadgeCheck, Clock, MapPin } from "lucide-react";
+import { formatUpdated, tagLabel } from "@/lib/clubTags";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -182,7 +183,17 @@ export default async function ClubPageEn({ params }: Props) {
             {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{getDistrictEn(club.district)}</span>}
             {scheduleEn && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{scheduleEn}</span>}
             <span>{club.type === "Közösség" ? "Community" : "Venue"}</span>
+            {club.tags?.map((tag) => (
+              <span key={tag} className="rounded-full bg-accent-soft px-3 py-1 text-xs font-medium text-pin-blue">
+                {tagLabel(tag, "en")}
+              </span>
+            ))}
           </div>
+          {club.verified && (
+            <p className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-pin-blue">
+              <BadgeCheck size={18} aria-hidden="true" /> Verified: the organiser confirmed these details
+            </p>
+          )}
 
           {(club.instagram_url || club.website_url) && (
             <div className="mt-5">
@@ -225,6 +236,28 @@ export default async function ClubPageEn({ params }: Props) {
             : we&apos;ll connect you with someone who wants to go to this or a similar club.
           </p>
 
+          <div className="mt-8 flex flex-col gap-3 border-t-2 border-ink/10 pt-5 text-sm text-ink/70 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              {club.updated && (
+                <p>
+                  Details last updated: <time dateTime={club.updated}>{formatUpdated(club.updated, "en")}</time>
+                </p>
+              )}
+              {!club.verified && (
+                <p className="mt-1">
+                  <span className="font-semibold text-ink">Is this your club?</span> If you run it, email us with the club name and we will fix any details. Clubs confirmed by their organiser get a Verified badge.
+                </p>
+              )}
+            </div>
+            {!club.verified && (
+              <a
+                href={`mailto:sociallybud@gmail.com?subject=${encodeURIComponent(`This is our club: ${club.name}`)}`}
+                className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border-2 border-pin-blue px-4 font-medium text-pin-blue hover:bg-accent-soft"
+              >
+                Email the editor
+              </a>
+            )}
+          </div>
         </div>
       </article>
 

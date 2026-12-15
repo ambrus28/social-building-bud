@@ -12,7 +12,12 @@
     "image_url": "/images/clubs/sport-bridget-runners-budapest.jpg",
     "featured": true,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "beginner",
+      "women"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "runners-high-budapest",
@@ -26,7 +31,9 @@
     "instagram_url": "https://www.instagram.com/runnershighbud/",
     "image_url": "/images/clubs/sport-runners-high-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-10-12"
   },
   {
     "id": "angyalfoldi-futoklub",
@@ -40,7 +47,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/sport-angyalfoldi-futoklub.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "international-socializing-budapest",
@@ -54,7 +65,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/nyelvcsere-networking-international-socializing-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "budapest-expat-english-language-meetup",
@@ -68,7 +83,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/nyelvcsere-networking-budapest-expat-english-language-meetup.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "kerek-perec-hungarian-club",
@@ -82,7 +101,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/nyelvcsere-networking-kerek-perec-hungarian-club.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-02"
   },
   {
     "id": "unicorn-book-club",
@@ -97,7 +120,9 @@
     "image_url": "/images/clubs/konyvklub-unicorn-book-club-budapest.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "konyvklub-budapesten",
@@ -111,7 +136,9 @@
     "instagram_url": "https://www.instagram.com/budapestolvasosarok/",
     "image_url": "/images/clubs/konyvklub-konyvklub-budapesten.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "turazok-baratikore",
@@ -126,7 +153,9 @@
     "image_url": "/images/clubs/tura-termeszetjaras-turazok-baratikore.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "latinfo",
@@ -140,7 +169,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tanc-latinfo.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "margitszigeti-joga",
@@ -155,7 +186,9 @@
     "image_url": "/images/clubs/joga-wellness-margitszigeti-joga.jpg",
     "featured": true,
     "type": "Közösség",
-    "cost": "donation"
+    "cost": "donation",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "i-bike-budapest",
@@ -170,7 +203,9 @@
     "image_url": "/images/clubs/sport-i-bike-budapest.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "the-cafe-club-budapest",
@@ -184,7 +219,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/sport-the-cafe-club-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "budapest-digital-nomads",
@@ -198,7 +235,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/networking-digitalis-nomad-budapest-digital-nomads.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "budapest-racquet-society",
@@ -212,7 +251,9 @@
     "instagram_url": "https://www.instagram.com/budapestracquetsociety/",
     "image_url": "/images/clubs/sport-budapest-racquet-society.jpg",
     "featured": true,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "running-latte-club",
@@ -227,7 +268,11 @@
     "image_url": "/images/clubs/sport-running-latte-club.jpg",
     "featured": true,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "bikas-park-streetball",
@@ -242,7 +287,9 @@
     "image_url": "/images/clubs/sport-bikas-park-streetball.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "budapest-personal-growth-meetup",
@@ -256,7 +303,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/meditacio-spiritualitas-budapest-personal-growth-meetup.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "startup-hungary",
@@ -273,7 +322,11 @@
     "featured": true,
     "type": "Közösség",
     "cost": "paid",
-    "seo_title_en": "First Monday by Startup Hungary: how to attend in Budapest"
+    "seo_title_en": "First Monday by Startup Hungary: how to attend in Budapest",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "ai-meetup-budapest",
@@ -287,7 +340,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/startup-tech-ai-meetup-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "feminista-meetup-budapest",
@@ -301,7 +356,11 @@
     "instagram_url": "https://www.instagram.com/feministameetup/",
     "image_url": "/images/clubs/noi-kozosseg-feminista-meetup-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "dykes-on-hikes-budapest",
@@ -315,7 +374,9 @@
     "instagram_url": "https://www.instagram.com/dykesonhikes_budapest/",
     "image_url": "/images/clubs/lmbtq-kozosseg-dykes-on-hikes-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "tia-game-cave",
@@ -329,7 +390,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tarsasjatek-tia-game-cave.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "budapest-bike-maffia",
@@ -344,7 +407,9 @@
     "image_url": "/images/clubs/onkentesseg-kozossegi-akcio-budapest-bike-maffia.png",
     "featured": true,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "run-crew-budapest",
@@ -358,7 +423,9 @@
     "instagram_url": "https://www.instagram.com/the_runcrew/",
     "image_url": "/images/clubs/sport-run-crew-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "mozaik-med-futas",
@@ -373,7 +440,11 @@
     "image_url": "/images/clubs/sport-mozaik-med-futas-margitsziget.png",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-02"
   },
   {
     "id": "just-connect",
@@ -388,7 +459,9 @@
     "image_url": "/images/clubs/tura-termeszetjaras-just-connect.jpg",
     "featured": true,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "moms-community-budapest",
@@ -402,7 +475,9 @@
     "instagram_url": "https://www.instagram.com/momscommunitybudapest/",
     "image_url": "/images/clubs/szulok-csaladok-moms-community-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "toastmasters-magyarorszag",
@@ -417,7 +492,9 @@
     "image_url": "/images/clubs/nyilvanos-beszed-toastmasters-magyarorszag.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "artemis-compass",
@@ -431,7 +508,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/meditacio-spiritualitas-artemis-compass.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "havervagy",
@@ -446,7 +525,9 @@
     "image_url": "/images/clubs/nyelvcsere-networking-havervagy.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "profi-med-performance-kozosseg",
@@ -460,7 +541,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/sport-profi-med-performance-kozosseg.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "katolikus-kozossegek",
@@ -475,7 +558,9 @@
     "image_url": "/images/clubs/katolikus-kozossegek-katolikus-kozossegek.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "socialgirlsbudapest",
@@ -490,7 +575,11 @@
     "image_url": "/images/clubs/noi-kozosseg-socialgirlsbudapest.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "women"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "budapest-hikers",
@@ -506,7 +595,12 @@
     "featured": false,
     "type": "Közösség",
     "cost": "paid",
-    "seo_title_en": "Budapest Hikers: monthly guided hikes in English"
+    "seo_title_en": "Budapest Hikers: monthly guided hikes in English",
+    "tags": [
+      "beginner",
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "budapest-bike-polo",
@@ -520,7 +614,11 @@
     "instagram_url": "https://www.instagram.com/budapestbikepolo/",
     "image_url": "/images/clubs/sport-budapest-bike-polo.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "pace-and-pour",
@@ -534,7 +632,9 @@
     "instagram_url": "https://www.instagram.com/pacepour",
     "image_url": "/images/clubs/sport-pace-and-pour.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-09-29"
   },
   {
     "id": "budapest-board-game-nights",
@@ -548,7 +648,11 @@
     "instagram_url": "https://www.facebook.com/bpboardgames/",
     "image_url": "/images/clubs/tarsasjatek-budapest-board-game-nights.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-09-29"
   },
   {
     "id": "board-games-in-english",
@@ -562,7 +666,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tarsasjatek-board-games-in-english.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-19"
   },
   {
     "id": "chempz",
@@ -577,7 +685,9 @@
     "image_url": "/images/clubs/sport-chempz.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "pickmeball-club",
@@ -591,7 +701,11 @@
     "instagram_url": "https://www.instagram.com/pickmeball.club/",
     "image_url": "/images/clubs/sport-pickmeball-club.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-09-29"
   },
   {
     "id": "hot-girls-walk-club-budapest",
@@ -605,7 +719,11 @@
     "instagram_url": "https://www.instagram.com/hotgirlswalkbudapest/",
     "image_url": "/images/clubs/noi-kozosseg-hot-girls-walk-club-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "women"
+    ],
+    "updated": "2026-09-29"
   },
   {
     "id": "saturday-dance-class-women-leticia",
@@ -620,7 +738,13 @@
     "image_url": "/images/clubs/tanc-brazil-tanc-leticia.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [
+      "beginner",
+      "english",
+      "women"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "new-balance-run-club-budapest",
@@ -634,7 +758,11 @@
     "instagram_url": "https://www.instagram.com/newbalance_runclub_budapest/",
     "image_url": "/images/clubs/sport-new-balance-run-club-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-10-21"
   },
   {
     "id": "szimpozion-klub",
@@ -649,7 +777,9 @@
     "image_url": "/images/clubs/lmbtq-kozosseg-szimpozion-klub.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "donation"
+    "cost": "donation",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "heti-betevo",
@@ -666,7 +796,9 @@
     "type": "Közösség",
     "cost": "free",
     "seo_title": "Heti Betevő Egyesület: vasárnapi ételosztás, önkéntesség",
-    "seo_title_en": "Heti Betevő: Sunday food handouts and how to volunteer"
+    "seo_title_en": "Heti Betevő: Sunday food handouts and how to volunteer",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "magyar-elelmiszerbank",
@@ -682,7 +814,9 @@
     "featured": false,
     "type": "Közösség",
     "cost": "free",
-    "seo_title": "Magyar Élelmiszerbank: önkéntes jelentkezés Budapesten"
+    "seo_title": "Magyar Élelmiszerbank: önkéntes jelentkezés Budapesten",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "budavari-baba-mama-klub",
@@ -697,7 +831,9 @@
     "image_url": "/images/clubs/szulok-csaladok-budavari-baba-mama-klub.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "cseppecskek-baba-mama-klub",
@@ -712,7 +848,9 @@
     "image_url": "/images/clubs/szulok-csaladok-cseppecskek-baba-mama-klub.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "input-fiatal-felnott-kozosseg",
@@ -727,7 +865,9 @@
     "image_url": "/images/clubs/katolikus-kozossegek-input-fiatal-felnott-kozosseg.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "sant-egidio-kozosseg-budapest",
@@ -742,7 +882,9 @@
     "image_url": "/images/clubs/katolikus-kozossegek-sant-egidio-kozosseg-budapest.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "garmin-running-club",
@@ -759,7 +901,11 @@
     "type": "Közösség",
     "cost": "free",
     "seo_title": "Garmin Running Club Budapest: ingyenes edzések, időpontok",
-    "seo_title_en": "Garmin Running Club Budapest: free coached runs and times"
+    "seo_title_en": "Garmin Running Club Budapest: free coached runs and times",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "runanas",
@@ -774,7 +920,9 @@
     "image_url": "/images/clubs/sport-runanas.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "obudai-futoedzes",
@@ -789,7 +937,11 @@
     "image_url": "/images/clubs/sport-obudai-futoedzes.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "obudai-nordic-walking-klub",
@@ -804,7 +956,11 @@
     "image_url": "/images/clubs/sport-obudai-nordic-walking-klub.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "budapest-silent-book-club",
@@ -819,7 +975,11 @@
     "image_url": "/images/clubs/konyvklub-budapest-silent-book-club.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "gyemant-ut-angol-meditacio",
@@ -834,7 +994,11 @@
     "image_url": "/images/clubs/meditacio-spiritualitas-gyemant-ut-angol-meditacio.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "devbp",
@@ -851,7 +1015,11 @@
     "type": "Közösség",
     "cost": "free",
     "seo_title": "DevBP meetup Budapest: ingyenes fejlesztői előadások",
-    "seo_title_en": "DevBP: free software engineering meetup in Budapest"
+    "seo_title_en": "DevBP: free software engineering meetup in Budapest",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "gradient-hiking",
@@ -866,7 +1034,9 @@
     "image_url": "/images/clubs/tura-termeszetjaras-gradient-hiking.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [],
+    "updated": "2026-10-26"
   },
   {
     "id": "h13-kultpont-joga-es-tai-chi",
@@ -881,7 +1051,11 @@
     "image_url": "/images/clubs/joga-wellness-h13-kultpont-joga-es-tai-chi.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "anduril-tarsasjatek-klub",
@@ -897,7 +1071,11 @@
     "image_url": "/images/clubs/tarsasjatek-anduril-tarsasjatek-klub.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-17"
   },
   {
     "id": "casual-board-games-and-beers",
@@ -912,7 +1090,11 @@
     "image_url": "/images/clubs/tarsasjatek-casual-board-games-and-beers.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-26"
   },
   {
     "id": "wemove-budapest-bais",
@@ -926,7 +1108,11 @@
     "instagram_url": "https://www.instagram.com/wemovebudapest/",
     "image_url": "/images/clubs/sport-wemove-budapest-bais.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-27"
   },
   {
     "id": "unplugged-club-budapest",
@@ -940,7 +1126,11 @@
     "instagram_url": "https://www.instagram.com/unpluggedclub.bp/",
     "image_url": "/images/clubs/nyelvcsere-networking-unplugged-club-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-10-29"
   },
   {
     "id": "kozkincs-english-book-club",
@@ -954,7 +1144,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/konyvklub-kozkincs-english-book-club.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "fszek-kortars-es-kedvelt-konyvklub",
@@ -968,7 +1162,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/konyvklub-fszek-kortars-es-kedvelt-konyvklub.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "fono-szerda-tanchaz",
@@ -982,7 +1178,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tanc-fono-szerda-tanchaz.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "hagyomanyok-haza-tanchaz",
@@ -996,7 +1196,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tanc-hagyomanyok-haza-tanchaz.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "pepitaklub-swing-party",
@@ -1010,7 +1214,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tanc-pepitaklub-swing-party.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "milonga-del-angel",
@@ -1024,7 +1232,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/tanc-milonga-del-angel.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "applied-ai-budapest",
@@ -1038,7 +1248,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/startup-tech-applied-ai-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "gdg-budapest",
@@ -1052,7 +1264,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/startup-tech-gdg-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "pyladies-budapest",
@@ -1066,7 +1282,12 @@
     "instagram_url": null,
     "image_url": "/images/clubs/startup-tech-pyladies-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner",
+      "women"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "okuma-csendes-meditacio",
@@ -1080,7 +1301,12 @@
     "instagram_url": null,
     "image_url": "/images/clubs/meditacio-spiritualitas-okuma-csendes-meditacio.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner",
+      "english"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "kvan-um-zen-budapest",
@@ -1094,7 +1320,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/meditacio-spiritualitas-kvan-um-zen-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "brahma-kumaris-kozos-meditacio",
@@ -1108,7 +1336,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/meditacio-spiritualitas-brahma-kumaris-kozos-meditacio.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "ingyenes-reggeli-csikung",
@@ -1122,7 +1352,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/joga-wellness-ingyenes-reggeli-csikung.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "zeno-mozgalom",
@@ -1136,7 +1368,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/onkentesseg-kozossegi-akcio-zeno-mozgalom.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-27"
   },
   {
     "id": "labrisz-pikk-dama-jatekest",
@@ -1150,7 +1384,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/lmbtq-kozosseg-labrisz-pikk-dama-jatekest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "women"
+    ],
+    "updated": "2026-11-27"
   },
   {
     "id": "hot-paprika-comedy",
@@ -1165,7 +1403,12 @@
     "image_url": "/images/clubs/stand-up-improv-hot-paprika-comedy.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "donation"
+    "cost": "donation",
+    "tags": [
+      "beginner",
+      "english"
+    ],
+    "updated": "2026-11-30"
   },
   {
     "id": "creative-writing-budapest",
@@ -1179,7 +1422,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/iroi-kor-irodalom-creative-writing-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-30"
   },
   {
     "id": "take-a-photo-walk-budapest",
@@ -1193,7 +1440,9 @@
     "instagram_url": "https://www.instagram.com/takeaphotowalkcommunity",
     "image_url": "/images/clubs/fotozas-take-a-photo-walk-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-11-30"
   },
   {
     "id": "budapest-hash-house-harriers",
@@ -1207,7 +1456,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/sport-budapest-hash-house-harriers.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-11-30"
   },
   {
     "id": "budapest-philosophy-group",
@@ -1222,7 +1475,11 @@
     "image_url": "/images/clubs/nyelvcsere-networking-budapest-philosophy-group.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "curiosity-connection-club",
@@ -1237,7 +1494,11 @@
     "image_url": "/images/clubs/nyelvcsere-networking-curiosity-connection-club.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "paid"
+    "cost": "paid",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "international-meeting-point-budapest",
@@ -1252,7 +1513,11 @@
     "image_url": "/images/clubs/nyelvcsere-networking-international-meeting-point-budapest.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "budapest-youth-club",
@@ -1267,7 +1532,11 @@
     "image_url": "/images/clubs/nyelvcsere-networking-budapest-youth-club.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "budapest-badminton-group",
@@ -1281,7 +1550,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/sport-budapest-badminton-group.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "budapest-outdoor-lovers",
@@ -1296,7 +1569,11 @@
     "image_url": "/images/clubs/tura-termeszetjaras-budapest-outdoor-lovers.jpg",
     "featured": false,
     "type": "Közösség",
-    "cost": "free"
+    "cost": "free",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "scifi-es-fantasy-konyvklub-csajoknak",
@@ -1310,7 +1587,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/konyvklub-scifi-es-fantasy-konyvklub-csajoknak.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "women"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "budapest-writers-circle",
@@ -1324,7 +1605,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/iroi-kor-irodalom-budapest-writers-circle.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "sketch-circle-budapest",
@@ -1338,7 +1623,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/alkotas-sketch-circle-budapest.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "beginner"
+    ],
+    "updated": "2026-12-03"
   },
   {
     "id": "ripples-book-club",
@@ -1352,7 +1641,11 @@
     "instagram_url": null,
     "image_url": "/images/clubs/konyvklub-ripples-book-club.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [
+      "english"
+    ],
+    "updated": "2026-12-15"
   },
   {
     "id": "budapest-olvasosarok",
@@ -1366,7 +1659,9 @@
     "instagram_url": null,
     "image_url": "/images/clubs/konyvklub-budapest-olvasosarok.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-12-15"
   },
   {
     "id": "kortars-kinai-konyvklub",
@@ -1380,6 +1675,8 @@
     "instagram_url": null,
     "image_url": "/images/clubs/konyvklub-kortars-kinai-konyvklub.jpg",
     "featured": false,
-    "type": "Közösség"
+    "type": "Közösség",
+    "tags": [],
+    "updated": "2026-12-15"
   }
 ]

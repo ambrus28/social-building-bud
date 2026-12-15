@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import type { Club } from "@/data/clubs";
 import { X } from "lucide-react";
 import { CategoryIcon } from "@/lib/categoryIcons";
+import { CLUB_TAGS, tagLabel } from "@/lib/clubTags";
+import type { ClubTag } from "@/data/clubs";
 import { getCategoryEn } from "@/lib/categoriesEn";
 import ClubCardEn from "./ClubCardEn";
 
@@ -24,8 +26,9 @@ type Props = {
 export default function HomeContentEn({ clubs, categories, initialCategory, initialSearch }: Props) {
   const [search, setSearch] = useState(initialSearch ?? "");
   const [category, setCategory] = useState<string>(initialCategory ?? "");
+  const [tag, setTag] = useState<ClubTag | "">("");
   const [page, setPage] = useState(1);
-  const [appliedFilters, setAppliedFilters] = useState({ search, category });
+  const [appliedFilters, setAppliedFilters] = useState({ search, category, tag });
 
   const sortedCategories = useMemo(
     () => [...categories].sort((a, b) => getCategoryEn(a).name.localeCompare(getCategoryEn(b).name)),
@@ -41,12 +44,19 @@ export default function HomeContentEn({ clubs, categories, initialCategory, init
         fold(club.description_en).includes(q) ||
         fold(club.category).includes(q);
       const matchesCategory = !category || club.category === category;
-      return matchesSearch && matchesCategory;
+      const matchesTag = !tag || (club.tags ?? []).includes(tag);
+      return matchesSearch && matchesCategory && matchesTag;
     });
-  }, [clubs, search, category]);
+  }, [clubs, search, category, tag]);
 
-  if (search !== appliedFilters.search || category !== appliedFilters.category) {
-    setAppliedFilters({ search, category });
+  // Darabszám címkénként a többi szűrő mellett, hogy a pirulán látsszon, mennyi marad.
+  const tagCounts = useMemo(() => {
+    const base = clubs.filter((club) => !category || club.category === category);
+    return Object.fromEntries(CLUB_TAGS.map((t) => [t, base.filter((c) => (c.tags ?? []).includes(t)).length]));
+  }, [clubs, category]);
+
+  if (search !== appliedFilters.search || category !== appliedFilters.category || tag !== appliedFilters.tag) {
+    setAppliedFilters({ search, category, tag });
     setPage(1);
   }
 
@@ -80,6 +90,23 @@ export default function HomeContentEn({ clubs, categories, initialCategory, init
             </option>
           ))}
         </select>
+      </div>
+
+      <div role="group" aria-label="Filter by feature" className="-mt-4 mb-8 flex flex-wrap gap-2">
+        {(["", ...CLUB_TAGS] as const).map((t) => (
+          <button
+            key={t || "all"}
+            type="button"
+            aria-pressed={tag === t}
+            onClick={() => setTag(t)}
+            className={`min-h-11 rounded-full px-4 text-sm font-medium transition-colors ${
+              tag === t ? "bg-ink text-paper" : "bg-paper text-ink/75 shadow-sm hover:text-pin-blue"
+            }`}
+          >
+            {t ? tagLabel(t, "en") : "All"}
+            {t && <span className="ml-1.5 opacity-60">{tagCounts[t]}</span>}
+          </button>
+        ))}
       </div>
 
       {category && (

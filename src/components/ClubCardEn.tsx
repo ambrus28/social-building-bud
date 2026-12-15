@@ -1,4 +1,5 @@
-import { Clock, MapPin } from "lucide-react";
+import { BadgeCheck, Clock, MapPin } from "lucide-react";
+import { tagLabel } from "@/lib/clubTags";
 import Image from "next/image";
 import Link from "next/link";
 import type { Club } from "@/data/clubs";
@@ -52,6 +53,9 @@ export default function ClubCardEn({ club }: { club: Club }) {
             <Link href={clubHref} className="group-hover:text-pin-blue">
               {club.name}
             </Link>
+            {club.verified && (
+              <BadgeCheck size={18} className="ml-1 inline-block align-[-3px] text-pin-blue" aria-label="Verified" />
+            )}
           </h3>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink/70">
             <Link
@@ -64,6 +68,15 @@ export default function ClubCardEn({ club }: { club: Club }) {
             {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{getDistrictEn(club.district)}</span>}
             {scheduleEn && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{scheduleEn}</span>}
           </div>
+          {club.tags && club.tags.length > 0 && (
+            <div className="flex flex-wrap gap-1">
+              {club.tags.map((t) => (
+                <span key={t} className="rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-pin-blue">
+                  {tagLabel(t, "en")}
+                </span>
+              ))}
+            </div>
+          )}
           <p className="line-clamp-2 flex-1 text-sm text-ink/70">{club.description_en}</p>
           <div className="flex flex-wrap items-center gap-1.5 pt-1">
             {club.instagram_url && (

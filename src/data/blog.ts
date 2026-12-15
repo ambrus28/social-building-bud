@@ -6397,8 +6397,122 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "budapesti-kozossegek-2026-szamokban",
+    title: "Budapesti közösségek 2026 számokban: mit mutat 95 klub adata?",
+    metaTitle: "Budapesti közösségek 2026 számokban: 95 klub adatai",
+    description:
+      "Melyik a legnépszerűbb klubtípus Budapesten, hány közösség működik angolul, melyik kerületben van a legtöbb, és melyik nap a legsűrűbb? Éves összesítő a listánk 95 klubja alapján.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    body: [
+      {
+        type: "p",
+        text: "Az év végén megszámoltuk, mi van a listánkon. 2026 decemberében 95 budapesti klubot és közösséget tartunk nyilván 20 kategóriában, mindegyiket kézzel gyűjtve és a klub saját oldala alapján. Az alábbi számok erre a 95 klubra vonatkoznak, nem Budapest összes közösségére, de jól mutatják, merre érdemes elindulni, ha új embereket ismernél meg.",
+      },
+      { type: "h2", text: "A legnépszerűbb klubtípusok" },
+      {
+        type: "p",
+        text: "Toronymagasan a sport vezet: minden negyedik klub a listán futó-, kerékpáros-, labdajáték- vagy más sportközösség. Utána a [nyelvcsere és networking](/klubok/nyelvcsere-networking) estek és a [könyvklubok](/klubok/konyvklub) jönnek, holtversenyben.",
+      },
+      {
+        type: "table",
+        headers: ["Kategória", "Klubok száma", "Arány"],
+        rows: [
+          ["Sport", "23", "24%"],
+          ["Nyelvcsere / Networking", "9", "9%"],
+          ["Könyvklub", "9", "9%"],
+          ["Tánc", "6", "6%"],
+          ["Meditáció / Spiritualitás", "6", "6%"],
+          ["Startup / Tech", "6", "6%"],
+          ["Túra / Természetjárás", "5", "5%"],
+          ["Társasjáték", "5", "5%"],
+          ["Többi 12 kategória", "26", "27%"],
+        ],
+      },
+      { type: "h2", text: "Minden harmadik-negyedik klub angolul működik" },
+      {
+        type: "p",
+        text: "28 klub (29%) leírása szerint angol nyelvű vagy nemzetközi közösség. Ez jó hír azoknak, akik nemrég költöztek Budapestre, és azoknak is, akik élőben gyakorolnák az angolt. Az angol nyelvű klubok főleg a társasjáték, a könyvklub, az írás és az ismerkedős estek között vannak. A klubok oldalán mostantól egy kattintással kiszűrheted őket az „Angol nyelvű” címkével.",
+      },
+      {
+        type: "list",
+        items: [
+          "28 klub angol nyelvű vagy nemzetközi",
+          "22 klub leírása kifejezetten kezdőbarátnak mondja magát",
+          "7 klub kifejezetten nőknek szól",
+        ],
+      },
+      { type: "h2", text: "A VIII. és a XI. kerület a legsűrűbb" },
+      {
+        type: "p",
+        text: "A klubok fele (50) nem köthető egy kerülethez: változó helyszínen, a Margitszigeten vagy a budai hegyekben találkoznak. A fix helyszínű 45 klub közül a legtöbb a VIII. és a XI. kerületben van (7-7), utána a VI. (6) és a XIII. (5) következik. Kerületenkénti bontásban a [közösségek kerületenként](/blog/kozossegek-keruletenkent-budapesten) posztban nézheted meg őket.",
+      },
+      {
+        type: "table",
+        headers: ["Kerület", "Klubok száma"],
+        rows: [
+          ["VIII. kerület", "7"],
+          ["XI. kerület", "7"],
+          ["VI. kerület", "6"],
+          ["XIII. kerület", "5"],
+          ["VII. kerület", "4"],
+          ["I. kerület", "4"],
+          ["III. kerület", "4"],
+          ["Változó helyszín", "50"],
+        ],
+      },
+      { type: "h2", text: "A kedd a legsűrűbb nap, a péntek a legüresebb" },
+      {
+        type: "p",
+        text: "18 klubnak van olyan rendszeres heti alkalma, amelynek az időpontját ellenőriztük. Ezek összesen heti 23 alkalmat jelentenek. Kedden van a legtöbb (6), csütörtökön 5, hétfőn és szerdán 4-4. Pénteken egyetlen rendszeres alkalom sincs a listánkon: a péntek este úgy tűnik, a baráti társaságoké. Hogy a következő hét napban pontosan mi lesz, az [Ezen a héten](/ezen-a-heten) oldalon látod.",
+      },
+      {
+        type: "table",
+        headers: ["Nap", "Rendszeres heti alkalmak"],
+        rows: [
+          ["Hétfő", "4"],
+          ["Kedd", "6"],
+          ["Szerda", "4"],
+          ["Csütörtök", "5"],
+          ["Péntek", "0"],
+          ["Szombat", "2"],
+          ["Vasárnap", "2"],
+        ],
+      },
+      { type: "h2", text: "Hol vannak fent a klubok?" },
+      {
+        type: "p",
+        text: "80 klubnak van saját weboldala vagy Meetup-, Facebook- illetve Linktree-oldala, 31-nek Instagramja. A legtöbb klub tehát még mindig weboldalon vagy eseményoldalon hirdeti az alkalmait, nem csak közösségi médiában, ami a csatlakozni vágyóknak jó hír: időpontot ott könnyebb találni.",
+      },
+      { type: "h2", text: "Hogyan készült az összesítő?" },
+      {
+        type: "p",
+        text: "A számok a listánk 2026. december 15-i állapotából készültek. A címkéket (angol nyelvű, kezdőbarát, nőknek) csak akkor adtuk meg, ha a klub saját leírása ezt kimondja, ezért a valós szám ennél magasabb is lehet. Ha szervezőként hiányzó vagy pontatlan adatot látsz, a klub adatlapján az „Ez a te klubod?” résznél írhatsz nekünk. Az adatokat szabadon idézheted, a forrásra hivatkozva.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Hány közösségi klub van Budapesten?",
+            a: "Pontos szám nincs, mert sok közösség csak Facebook-csoportként vagy Meetupon működik. A mi kézzel gyűjtött listánkon 2026 decemberében 95 nyitott klub szerepel 20 kategóriában.",
+          },
+          {
+            q: "Melyik a legnépszerűbb klubtípus Budapesten?",
+            a: "A listánkon a sport: 23 klub, vagyis minden negyedik. Utána a nyelvcsere és networking estek, valamint a könyvklubok jönnek 9-9 klubbal.",
+          },
+          {
+            q: "Melyik napon van a legtöbb közösségi program?",
+            a: "Kedden, heti 6 rendszeres alkalommal. Pénteken nincs rendszeres alkalom a listánkon.",
+          },
+        ],
+      },
+    ],
+  },
 ];
-
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return posts.find((p) => p.slug === slug);
 }

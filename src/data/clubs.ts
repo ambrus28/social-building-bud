@@ -2,6 +2,8 @@ import clubsData from "./clubs.json";
 
 export type ClubType = "Helyszín" | "Közösség";
 
+export type ClubTag = "beginner" | "english" | "women";
+
 export type ClubCost = "free" | "donation" | "paid";
 
 export type Club = {
@@ -28,6 +30,12 @@ export type Club = {
   image_url: string;
   featured: boolean;
   type: ClubType;
+  /** Szűrhető jellemzők, csak ha a klub saját leírása kimondja. */
+  tags?: ClubTag[];
+  /** Az adatlap utolsó módosításának napja (YYYY-MM-DD). */
+  updated?: string;
+  /** A szervező megerősítette nálunk az adatokat. */
+  verified?: boolean;
 };
 
 export const clubs: Club[] = clubsData as Club[];

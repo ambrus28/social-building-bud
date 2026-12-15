@@ -95,3 +95,45 @@ export function formatDay(date: string, locale: "hu" | "en"): string {
   const monthDay = new Intl.DateTimeFormat("hu-HU", { timeZone: "UTC", month: "long", day: "numeric" }).format(d);
   return `${weekday.charAt(0).toUpperCase()}${weekday.slice(1)}, ${monthDay}`;
 }
+
+/** "+01:00" vagy "+02:00": a budapesti UTC-eltolás az adott napon. */
+function budapestOffset(date: string): string {
+  const name = new Intl.DateTimeFormat("en-US", { timeZone: TZ, timeZoneName: "shortOffset" })
+    .formatToParts(new Date(`${date}T12:00:00Z`))
+    .find((p) => p.type === "timeZoneName")?.value;
+  const h = Number(name?.replace("GMT", "") || 1);
+  return `+0${h}:00`;
+}
+
+/** Event strukturált adat a 7 nap klubhoz kötött, időponttal rendelkező alkalmaira. */
+export function weekEventsJsonLd(days: WeekDay[], siteUrl: string) {
+  return days.flatMap((day) =>
+    day.items
+      .filter((item) => item.club && item.time)
+      .map((item) => {
+        const club = item.club!;
+        const [h, m] = item.time!.split(":");
+        return {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          name: `${item.title} (${club.name})`,
+          startDate: `${day.date}T${h.padStart(2, "0")}:${m}:00${budapestOffset(day.date)}`,
+          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+          eventStatus: "https://schema.org/EventScheduled",
+          url: item.href ? `${siteUrl}${item.href}` : undefined,
+          image: `${siteUrl}${club.image_url}`,
+          location: {
+            "@type": "Place",
+            name: club.name,
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: "Budapest",
+              ...(club.district && { addressRegion: club.district }),
+              addressCountry: "HU",
+            },
+          },
+          organizer: { "@type": "Organization", name: club.name, url: club.website_url ?? club.instagram_url ?? undefined },
+        };
+      })
+  );
+}

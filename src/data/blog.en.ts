@@ -6047,4 +6047,119 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "budapest-communities-2026-in-numbers",
+    title: "Budapest communities in 2026 by the numbers: what 95 clubs tell us",
+    metaTitle: "Budapest social clubs 2026 in numbers: data on 95 clubs",
+    description:
+      "What is the most popular type of club in Budapest, how many communities run in English, which district has the most, and which day is busiest? A yearly roundup based on the 95 clubs on our list.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    body: [
+      {
+        type: "p",
+        text: "At the end of the year we counted what is on our list. In December 2026 we track 95 Budapest clubs and communities in 20 categories, each collected by hand from the club's own pages. The figures below cover these 95 clubs, not every community in Budapest, but they show well where to start if you want to meet new people.",
+      },
+      { type: "h2", text: "The most popular types of club" },
+      {
+        type: "p",
+        text: "Sport leads by a long way: one in four clubs on the list is a running, cycling, ball game or other sports community. [Language exchange and networking](/en/clubs/language-exchange) evenings and [book clubs](/en/clubs/book-club) share second place.",
+      },
+      {
+        type: "table",
+        headers: ["Category", "Clubs", "Share"],
+        rows: [
+          ["Sport", "23", "24%"],
+          ["Language exchange / Networking", "9", "9%"],
+          ["Book club", "9", "9%"],
+          ["Dance", "6", "6%"],
+          ["Meditation / Spirituality", "6", "6%"],
+          ["Startup / Tech", "6", "6%"],
+          ["Hiking", "5", "5%"],
+          ["Board games", "5", "5%"],
+          ["Other 12 categories", "26", "27%"],
+        ],
+      },
+      { type: "h2", text: "Almost a third of clubs run in English" },
+      {
+        type: "p",
+        text: "28 clubs (29%) describe themselves as English-language or international. That is good news for newcomers and for anyone who wants to practise English in person. They are mostly board game, book, writing and social clubs. On the clubs page you can now filter them with one click using the \"In English\" tag.",
+      },
+      {
+        type: "list",
+        items: [
+          "28 clubs are English-language or international",
+          "22 clubs explicitly say they are beginner-friendly",
+          "7 clubs are specifically for women",
+        ],
+      },
+      { type: "h2", text: "Districts VIII and XI have the most clubs" },
+      {
+        type: "p",
+        text: "Half of the clubs (50) aren't tied to one district: they meet at changing venues, on Margaret Island or in the Buda hills. Of the 45 with a fixed venue, Districts VIII and XI have the most (7 each), followed by District VI (6) and District XIII (5). See them all in our [communities by district](/en/blog/communities-by-district-in-budapest) post.",
+      },
+      {
+        type: "table",
+        headers: ["District", "Clubs"],
+        rows: [
+          ["District VIII", "7"],
+          ["District XI", "7"],
+          ["District VI", "6"],
+          ["District XIII", "5"],
+          ["District VII", "4"],
+          ["District I", "4"],
+          ["District III", "4"],
+          ["Changing venues", "50"],
+        ],
+      },
+      { type: "h2", text: "Tuesday is the busiest day, Friday the quietest" },
+      {
+        type: "p",
+        text: "18 clubs have a regular weekly event whose time we have checked, 23 events a week in total. Tuesday has the most (6), Thursday 5, Monday and Wednesday 4 each. There is not a single regular event on a Friday on our list: Friday nights seem to belong to friends. For exactly what is on over the next seven days, see [This week](/en/this-week).",
+      },
+      {
+        type: "table",
+        headers: ["Day", "Regular weekly events"],
+        rows: [
+          ["Monday", "4"],
+          ["Tuesday", "6"],
+          ["Wednesday", "4"],
+          ["Thursday", "5"],
+          ["Friday", "0"],
+          ["Saturday", "2"],
+          ["Sunday", "2"],
+        ],
+      },
+      { type: "h2", text: "Where clubs are online" },
+      {
+        type: "p",
+        text: "80 clubs have their own website or a Meetup, Facebook or Linktree page, and 31 are on Instagram. Most clubs still post their events on a website or event page rather than only on social media, which helps newcomers: dates are easier to find there.",
+      },
+      { type: "h2", text: "How we made this roundup" },
+      {
+        type: "p",
+        text: "The figures reflect our list on 15 December 2026. We only added tags (in English, beginner-friendly, for women) where the club's own description says so, so the real numbers may be higher. If you run a club and see missing or wrong details, use the \"Is this your club?\" section on its page. Feel free to quote the data with a link to the source.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How many social clubs are there in Budapest?",
+            a: "There is no exact figure, because many communities exist only as Facebook groups or on Meetup. Our hand-curated list has 95 open clubs in 20 categories as of December 2026.",
+          },
+          {
+            q: "What is the most popular type of club in Budapest?",
+            a: "On our list, sport: 23 clubs, or one in four. Language exchange and networking evenings and book clubs follow with 9 each.",
+          },
+          {
+            q: "Which day has the most community events?",
+            a: "Tuesday, with 6 regular weekly events. There are no regular Friday events on our list.",
+          },
+        ],
+      },
+    ],
+  },
 ];

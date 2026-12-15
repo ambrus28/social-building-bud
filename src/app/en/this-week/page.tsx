@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageFaq from "@/components/PageFaq";
 import { getDistrictEn } from "@/lib/districtEn";
-import { formatDay, getNextSevenDays, overlapsHolidays } from "@/lib/thisWeek";
+import { formatDay, getNextSevenDays, overlapsHolidays, weekEventsJsonLd } from "@/lib/thisWeek";
 
 // The page counts the next 7 days from today, so it regenerates every hour.
 export const revalidate = 3600;
@@ -25,6 +25,10 @@ export default function ThisWeekPageEn() {
 
   return (
     <div className="mx-auto max-w-3xl px-6 py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(weekEventsJsonLd(days, "https://www.sociallybudapest.hu")) }}
+      />
       <h1
         style={{ fontFamily: "var(--font-display)" }}
         className="text-3xl leading-tight tracking-tight text-ink sm:text-4xl"
