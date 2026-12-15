@@ -3214,6 +3214,10 @@ export const postsEn: BlogPost[] = [
         type: "p",
         text: "Most guides tell you which platform to check. This one covers in what order and when to act if you just arrived in Budapest and want to reach a regular community within four weeks.",
       },
+      {
+        type: "p",
+        text: "If you've only just arrived, the first thing to sort out is a place to live, and a flat in a neighbourhood you like makes it much easier to keep going to the same community every week. If you're still looking, Flatio lists furnished apartments if you want to [rent an apartment in Budapest](https://www.flatio.com/furnished-apartments-for-rent-budapest).",
+      },
       { type: "h2", text: "Week 1: map out what interests you" },
       {
         type: "p",
