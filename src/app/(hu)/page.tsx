@@ -61,11 +61,11 @@ export default function Home() {
 
             <h1
               style={{ fontFamily: "var(--font-display)" }}
-              className="text-5xl uppercase leading-[1.12] tracking-tight text-ink sm:text-7xl"
+              className="text-5xl leading-[1.08] tracking-tight text-ink sm:text-7xl"
             >
               Budapesti Közösségek
               <br />
-              Találd meg a sajátod
+              Találd meg a <em className="text-cta">sajátod</em>
             </h1>
             <p className="mx-auto mt-6 max-w-xl text-lg text-ink/70 lg:mx-0">
               Kézzel válogatott, valódi budapesti közösségi klubok. Remélem, te is

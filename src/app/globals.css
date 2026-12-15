@@ -29,7 +29,7 @@
   --color-cta: var(--cta);
   --color-cta-hover: var(--cta-hover);
   --font-sans: var(--font-inter);
-  --font-display: var(--font-anton);
+  --font-display: var(--font-playfair);
   --font-handwritten: var(--font-caveat);
 }
 
@@ -50,10 +50,10 @@
   }
 }
 
-/* next/font exposes --font-anton etc. on <body>, so the display and
+/* next/font exposes --font-playfair etc. on <body>, so the display and
    handwritten stacks must be defined there too, not on :root. */
 body {
-  --font-display: var(--font-anton), "Arial Narrow", sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
   --font-handwritten: var(--font-caveat), cursive;
   background: var(--background);
   color: var(--foreground);

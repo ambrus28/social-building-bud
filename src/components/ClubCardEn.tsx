@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Club } from "@/data/clubs";
 import { getCategoryEn, categoryHrefEn } from "@/lib/categoriesEn";
-import { getCategoryDotClass } from "@/lib/categoryColors";
 import { getClubLogoUrl } from "@/lib/clubImage";
 import { getScheduleEn } from "@/lib/scheduleEn";
 import ClubLinkButtonEn from "./ClubLinkButtonEn";
@@ -18,37 +17,40 @@ export default function ClubCardEn({ club }: { club: Club }) {
   const scheduleEn = getScheduleEn(club.schedule);
 
   return (
-    <div
-      className="pinned relative"
-    >
-      <span className="pin-dot" aria-hidden="true" />
-      <div className="group flex overflow-hidden rounded-2xl bg-paper shadow-sm hover:shadow-lg">
-        <Link href={clubHref} className="block w-28 shrink-0 sm:w-32" tabIndex={-1}>
-          <div className="tape-corner relative h-full w-full overflow-hidden bg-accent-soft">
+    <div className="h-full">
+      <div className="group flex h-full flex-col overflow-hidden rounded-2xl bg-paper shadow-[0_1px_2px_rgba(19,23,32,0.04)] ring-1 ring-ink/5 transition-shadow hover:shadow-lg">
+        <Link href={clubHref} className="block" tabIndex={-1}>
+          <div className="relative aspect-[4/3] w-full overflow-hidden bg-accent-soft">
             <Image
               src={club.image_url}
               alt={`${club.name} - ${categoryEn.name} community in Budapest`}
               fill
-              sizes="120px"
-              className="object-cover"
+              sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
+              className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
             />
             {logoUrl && (
-              <div className="absolute bottom-1 left-1 h-6 w-6 overflow-hidden rounded-full bg-white shadow-md ring-2 ring-white">
+              <div className="absolute bottom-2 left-2 h-8 w-8 overflow-hidden rounded-full bg-white shadow-md ring-2 ring-white">
                 <Image
                   src={logoUrl}
                   alt={`${club.name} logo`}
                   fill
-                  sizes="24px"
+                  sizes="32px"
                   className="object-contain p-0.5"
                 />
               </div>
             )}
           </div>
         </Link>
-        <div className="flex flex-1 flex-col gap-1.5 p-3">
+        <div className="flex flex-1 flex-col gap-2 p-4">
+          <Link
+            href={categoryHrefEn(club.category)}
+            className="-my-2 inline-flex items-center gap-1.5 self-start py-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-cta hover:text-cta-hover"
+          >
+            {categoryEn.name}
+          </Link>
           <h3
             style={{ fontFamily: "var(--font-display)" }}
-            className="text-lg leading-tight tracking-tight text-ink"
+            className="text-xl leading-snug text-ink"
           >
             <Link href={clubHref} className="group-hover:text-pin-blue">
               {club.name}
@@ -58,13 +60,6 @@ export default function ClubCardEn({ club }: { club: Club }) {
             )}
           </h3>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink/70">
-            <Link
-              href={categoryHrefEn(club.category)}
-              className="-my-3 inline-flex items-center gap-1 py-3 hover:text-pin-blue"
-            >
-              <span className={`h-1.5 w-1.5 rounded-full ${getCategoryDotClass()}`} aria-hidden="true" />
-              {categoryEn.name}
-            </Link>
             {club.district && <span className="inline-flex items-center gap-1"><MapPin size={14} className="shrink-0" aria-hidden="true" />{getDistrictEn(club.district)}</span>}
             {scheduleEn && <span className="inline-flex items-center gap-1"><Clock size={14} className="shrink-0" aria-hidden="true" />{scheduleEn}</span>}
           </div>

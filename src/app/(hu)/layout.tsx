@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Anton, Caveat, Inter } from "next/font/google";
+import { Caveat, Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import SiteHeader from "@/components/SiteHeader";
@@ -11,10 +11,11 @@ const inter = Inter({
   subsets: ["latin", "latin-ext"],
 });
 
-const anton = Anton({
-  variable: "--font-anton",
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
   subsets: ["latin", "latin-ext"],
-  weight: "400",
+  weight: ["400", "600"],
+  style: ["normal", "italic"],
 });
 
 const caveat = Caveat({
@@ -95,7 +96,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="hu">
-      <body className={`${inter.variable} ${anton.variable} ${caveat.variable} flex min-h-screen flex-col bg-background font-sans text-foreground antialiased`}>
+      <body className={`${inter.variable} ${playfair.variable} ${caveat.variable} flex min-h-screen flex-col bg-background font-sans text-foreground antialiased`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}

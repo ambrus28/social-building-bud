@@ -61,11 +61,11 @@ export default function HomeEn() {
 
             <h1
               style={{ fontFamily: "var(--font-display)" }}
-              className="text-5xl uppercase leading-[1.12] tracking-tight text-ink sm:text-7xl"
+              className="text-5xl leading-[1.08] tracking-tight text-ink sm:text-7xl"
             >
               Budapesti Közösségek
               <br />
-              Find yours
+              Find <em className="text-cta">yours</em>
             </h1>
             <p className="mt-3 text-sm font-semibold uppercase tracking-widest text-pin-blue">
               Budapest Communities
