@@ -51,6 +51,7 @@ const SCHEDULE_EN: Record<string, string> = {
   "Hétfő és csütörtök este, kedd és péntek reggel": "Mon & Thu evenings, Tue & Fri mornings",
   "Hétfő és szerda reggel": "Monday and Wednesday mornings",
   "Néhány havonta": "Every few months",
+  "Havonta, hétvégén": "Monthly, at weekends",
   "Szombat este": "Saturday evenings",
 };
 

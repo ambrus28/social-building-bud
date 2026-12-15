@@ -1339,5 +1339,47 @@
     "image_url": "/images/clubs/alkotas-sketch-circle-budapest.jpg",
     "featured": false,
     "type": "Közösség"
+  },
+  {
+    "id": "ripples-book-club",
+    "name": "Ripples Book Club",
+    "category": "Könyvklub",
+    "district": "XI. kerület",
+    "description": "2026-ban indult angol nyelvű könyvklub, ahol havonta egy könyvet, többnyire szépirodalmat beszélnek meg, jellemzően a Bartók Béla úti Művház Kávézóban. Kis, nagyjából tízfős társaság, hogy mindenki szóhoz jusson. A részvétel ingyenes, de előre regisztrálni kell, a következő alkalmakat a Facebook-oldalukon hirdetik. Jó választás, ha az angolodat is gyakorolnád.",
+    "description_en": "An English-language book club founded in 2026 that discusses one book a month, mostly fiction, usually at Művház Kávézó on Bartók Béla út. Groups are kept small, around ten people, so everyone gets to talk. Free, but you need to register in advance; upcoming meetings are posted on their Facebook page. A good fit if you also want to practise your English.",
+    "schedule": "Havonta",
+    "website_url": "https://www.facebook.com/ripplesbookclub",
+    "instagram_url": null,
+    "image_url": "/images/clubs/konyvklub-ripples-book-club.jpg",
+    "featured": false,
+    "type": "Közösség"
+  },
+  {
+    "id": "budapest-olvasosarok",
+    "name": "Budapest Olvasósarok",
+    "category": "Könyvklub",
+    "district": null,
+    "description": "Magyar nyelvű könyvklub, amely havonta egy könyvet beszél meg, új és kedvelt címekből válogatva. Az alkalmak jellemzően hétvégén, kora délután vannak, változó helyszíneken, nyáron például a Városligetben. Az időpontokat és a könyvet a Facebook-csoportjukban hirdetik meg.",
+    "description_en": "A Hungarian-language book club that discusses one book a month, picked from new and well-loved titles. Meetings are usually on weekend afternoons at changing venues, in summer for example in Városliget. Dates and books are announced in their Facebook group.",
+    "schedule": "Havonta, hétvégén",
+    "website_url": "https://www.facebook.com/groups/budapestolvasosarok/",
+    "instagram_url": null,
+    "image_url": "/images/clubs/konyvklub-budapest-olvasosarok.jpg",
+    "featured": false,
+    "type": "Közösség"
+  },
+  {
+    "id": "kortars-kinai-konyvklub",
+    "name": "Kortárs Kínai Könyvklub",
+    "category": "Könyvklub",
+    "district": null,
+    "description": "Kortárs kínai irodalomról szóló könyvklub, magyar fordításban olvasott regényekkel, esszékkel és versekkel. Eddig több mint tizennyolc alkalmat tartottak, egy-egy szerző vagy téma köré, például kínai sci-fi, film és irodalom, vagy író-olvasó találkozó. A legutóbbi alkalom a Magvető Caféban volt, a programokat a Kortárs Kínai Írók oldalon hirdetik.",
+    "description_en": "A book club about contemporary Chinese literature, reading novels, essays and poetry in Hungarian translation. More than eighteen meetings have been held so far, each built around an author or theme, such as Chinese science fiction, film and literature, or meet-the-author events. The latest meeting was at Magvető Café; events are announced on the Kortárs Kínai Írók website. In Hungarian.",
+    "schedule": "Néhány havonta",
+    "website_url": "https://www.kinaiirodalom.hu/konyvklub/",
+    "instagram_url": null,
+    "image_url": "/images/clubs/konyvklub-kortars-kinai-konyvklub.jpg",
+    "featured": false,
+    "type": "Közösség"
   }
 ]
