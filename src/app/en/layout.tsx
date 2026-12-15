@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { Caveat, Inter, Playfair_Display } from "next/font/google";
+import { Caveat, DM_Sans, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import SiteHeaderEn from "@/components/SiteHeaderEn";
 import SiteFooterEn from "@/components/SiteFooterEn";
 import "../globals.css";
 
-const inter = Inter({
+const inter = DM_Sans({
   variable: "--font-inter",
   subsets: ["latin", "latin-ext"],
 });

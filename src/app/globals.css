@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --background: #dfe9f2;
-  --foreground: #14283a;
-  --board: #dfe9f2;
-  --ink: #14283a;
-  --paper: #f5f9fc;
-  --pin-yellow: #bcdcee;
-  --pin-blue: #2b6ca3;
-  --pin-red: #0d3c5c;
+  --background: #f4f1ea;
+  --foreground: #1f1b16;
+  --board: #f4f1ea;
+  --ink: #1f1b16;
+  --paper: #fffdf9;
+  --pin-yellow: #f2d49b;
+  --pin-blue: #2f5d50;
+  --pin-red: #1e3d34;
   --accent: var(--pin-blue);
-  --accent-soft: #cfe3ef;
-  --cta: #d6402a;
-  --cta-hover: #b8351f;
+  --accent-soft: #e8efe9;
+  --cta: #d9532f;
+  --cta-hover: #b8431f;
 }
 
 @theme inline {
@@ -35,18 +35,18 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #101c28;
-    --foreground: #e6eef5;
-    --board: #101c28;
-    --ink: #e6eef5;
-    --paper: #182839;
-    --pin-yellow: #3a5b74;
-    --pin-blue: #6fa9c4;
-    --pin-red: #9fd0e8;
+    --background: #15130f;
+    --foreground: #f1ece3;
+    --board: #15130f;
+    --ink: #f1ece3;
+    --paper: #211d18;
+    --pin-yellow: #5a4a2c;
+    --pin-blue: #8cc2ae;
+    --pin-red: #b9dccd;
     --accent: var(--pin-blue);
-    --accent-soft: #1e3446;
-    --cta: #e8543b;
-    --cta-hover: #ff7256;
+    --accent-soft: #26332d;
+    --cta: #ee6a44;
+    --cta-hover: #ff8a66;
   }
 }
 
@@ -60,11 +60,8 @@ body {
   font-family: var(--font-inter), Arial, Helvetica, sans-serif;
 }
 
-/* Corkboard texture: faint repeating dot grain, no image asset needed. */
-.corkboard {
-  background-image: radial-gradient(circle, color-mix(in srgb, var(--ink) 8%, transparent) 1px, transparent 1.5px);
-  background-size: 14px 14px;
-}
+/* Formerly a corkboard dot texture; kept as a hook, now a plain warm surface. */
+.corkboard {}
 
 /* A card that looks pinned to the board: deterministic slight tilt that
    straightens on hover, plus a small drawn push-pin at the top. */

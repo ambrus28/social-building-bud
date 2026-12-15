@@ -72,21 +72,6 @@ export default function AboutPageEn() {
           single place. I hope you find your own community here too.
         </p>
         <p>
-          A few examples of real communities listed on the site:{" "}
-          <a href="https://linktr.ee/bridgetrunners" target="_blank" rel="noopener noreferrer" className="font-medium text-pin-blue underline">
-            Bridget Runners Budapest
-          </a>
-          ,{" "}
-          <a href="https://kerekparosklub.hu/" target="_blank" rel="noopener noreferrer" className="font-medium text-pin-blue underline">
-            I Bike Budapest
-          </a>{" "}
-          and{" "}
-          <a href="https://toastmasters.hu/klubok/" target="_blank" rel="noopener noreferrer" className="font-medium text-pin-blue underline">
-            Toastmasters Magyarország
-          </a>
-          .
-        </p>
-        <p>
           Want your club listed too, or would you like to correct an existing
           entry? Email me directly:{" "}
           <a
