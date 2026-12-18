@@ -75,9 +75,9 @@ const SEO: Record<string, CategorySeo> = {
   },
   Könyvklub: {
     h1: "Könyvklubok és olvasókörök Budapesten",
-    title: "Könyvklubok Budapesten",
+    title: "Könyvklub Budapesten: 9 olvasókör magyarul és angolul",
     description:
-      "Olvasókörök és könyvklubok Budapesten, szépirodalmi és non-fiction fókusszal, havi rendszerességgel. Ingyenes lista.",
+      "Könyvklubok és olvasókörök Budapesten: könyvtári klubok, csendes olvasós estek és angol nyelvű könyvklubok, időponttal és helyszínnel. Havi alkalmak, kezdőknek is.",
     intro: [
       "A könyvklub abban különbözik a legtöbb közösségtől, hogy előre tudod, miről lesz szó. Ez sokaknak pont az a biztonsági háló, ami miatt egyáltalán el mernek menni először.",
       "Az itt listázott klubok jellemzően havonta egyszer találkoznak, és a következő könyvet előre kihirdetik. Ha lemaradtál az olvasással, attól még mehetsz: ezt a legtöbb helyen külön jelzik is. A listát a Budapesti Közösségek állítja össze és frissíti kézzel.",
