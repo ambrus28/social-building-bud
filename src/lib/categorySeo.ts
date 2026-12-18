@@ -24,7 +24,7 @@ const SEO: Record<string, CategorySeo> = {
   },
   "Nyelvcsere / Networking": {
     h1: "Nyelvcsere és networking közösségek Budapesten",
-    title: "Nyelvcsere Budapesten: heti estek és ismerkedős közösségek",
+    title: "Nyelvcsere Budapesten: language exchange estek hetente",
     description:
       "Hol gyakorolhatsz nyelvet Budapesten? Heti nyelvcsere- és ismerkedős estek, magyar nyelvklub külföldieknek, időpontokkal, helyszínekkel és linkekkel.",
     intro: [
@@ -64,7 +64,7 @@ const SEO: Record<string, CategorySeo> = {
   },
   Társasjáték: {
     h1: "Társasjáték-klubok és játékestek Budapesten",
-    title: "Társasjáték-estek Budapesten: heti klubok és játékestek",
+    title: "Társasjáték-estek Budapesten: board game klubok hetente",
     description:
       "Hol lehet társasjátékozni Budapesten? Heti társasjáték-estek keddtől péntekig, magyarul és angolul, kezdőknek is, időpontokkal és helyszínekkel.",
     intro: [
@@ -131,7 +131,7 @@ const SEO: Record<string, CategorySeo> = {
   },
   Tánc: {
     h1: "Táncos közösségek és social dance Budapesten",
-    title: "Táncos közösségek Budapesten: táncház, swing, tangó, salsa",
+    title: "Táncos közösségek Budapesten: táncház, swing, salsa, latin",
     description:
       "Hol táncolhatsz Budapesten partner nélkül is? Heti táncház a Fonóban, swing est hétfőnként, tangó milonga keddenként, salsa- és bachatabulik a Latinfón.",
     intro: [

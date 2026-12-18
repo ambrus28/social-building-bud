@@ -4073,7 +4073,7 @@ export const posts: BlogPost[] = [
     category: null,
     author: DEFAULT_AUTHOR,
     publishedAt: "2026-10-26",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-18",
     body: [
       {
         type: "p",
@@ -4086,6 +4086,10 @@ export const posts: BlogPost[] = [
       {
         type: "p",
         text: "Ezért ebben a listában csak olyan programok szerepelnek, amelyek ingyenesek vagy adományalapúak, hetente vagy kéthetente ugyanazon a napon vannak, és kezdőként, egyedül is mehetsz rájuk. Mindegyiket 2026 októberében ellenőriztük, de az időpontok változhatnak, ezért indulás előtt nézd meg a közösség saját oldalát.",
+      },
+      {
+        type: "p",
+        text: "Ha csak azt akarod tudni, mi lesz a következő hét napban, nézd meg az [Ezen a héten](/ezen-a-heten) oldalt: ott napokra bontva, időponttal látod a listánk összes heti alkalmát. Lent a rendszeres, ingyenes vagy adományalapú programok vannak a hét napjai szerint.",
       },
       { type: "h2", text: "Hétfő" },
       {
