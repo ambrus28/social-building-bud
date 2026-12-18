@@ -64,7 +64,7 @@ const SEO: Record<string, CategorySeo> = {
   },
   Társasjáték: {
     h1: "Társasjáték-klubok és játékestek Budapesten",
-    title: "Társasjáték-estek Budapesten: board game klubok hetente",
+    title: "Társasjáték klub Budapesten: heti játékestek és board game klubok",
     description:
       "Hol lehet társasjátékozni Budapesten? Heti társasjáték-estek keddtől péntekig, magyarul és angolul, kezdőknek is, időpontokkal és helyszínekkel.",
     intro: [
