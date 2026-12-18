@@ -4065,10 +4065,10 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "ingyenes-heti-kozossegi-programok-budapesten",
-    title: "Ingyenes heti közösségi programok Budapesten: hétfőtől vasárnapig",
-    metaTitle: "Ingyenes programok Budapesten: heti közösségi alkalmak",
+    title: "Ingyenes programok Budapesten: heti közösségi alkalmak és ingyenes múzeumi napok",
+    metaTitle: "Ingyenes programok Budapesten: heti alkalmak, múzeumi napok",
     description:
-      "Milyen ingyenes programok vannak Budapesten hetente? Napról napra összegyűjtöttük a közösségi alkalmakat, amelyek minden héten ugyanakkor ismétlődnek, és egyedül is mehetsz rájuk.",
+      "Milyen ingyenes programok vannak Budapesten? Napról napra a heti közösségi alkalmak, amelyekre egyedül is mehetsz, plusz az ingyenes múzeumi napok és könyvtári programok.",
     kind: "listicle",
     category: null,
     author: DEFAULT_AUTHOR,
@@ -4232,6 +4232,46 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      { type: "h2", text: "Ingyenes múzeumi napok Budapesten" },
+      {
+        type: "p",
+        text: "Ha nem közösséget, hanem egyszerűen ingyenes programot keresel, a nagy állami múzeumok is jó választás. A legtöbb helyen a nemzeti ünnepeken mindenki ingyen mehet be, a hónap egy-egy napján pedig a fiatalok és a gyerekes családok. A feltételek múzeumonként eltérnek, ezért indulás előtt mindig nézd meg a múzeum saját jegyár-oldalát.",
+      },
+      {
+        type: "table",
+        headers: ["Múzeum", "Kinek ingyenes", "Mikor"],
+        rows: [
+          ["Magyar Természettudományi Múzeum", "Mindenkinek", "Március 15., augusztus 20., október 23."],
+          ["Magyar Természettudományi Múzeum", "26 év alattiak és a 18 év alattiakat kísérő hozzátartozók (legfeljebb 2 fő)", "Minden hónap első vasárnapja"],
+          ["Magyar Nemzeti Múzeum", "Mindenkinek", "Március 15., augusztus 20., október 23."],
+          ["Magyar Nemzeti Múzeum", "26 év alatti EGT-állampolgárok és a 18 év alattiakat kísérő hozzátartozók (legfeljebb 2 fő)", "Minden hónap 3. szombatja"],
+          ["Mindkét múzeum", "6 év alattiak és 70 év felettiek", "Bármikor"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Az ingyenes napok az állandó kiállításokra vonatkoznak, az időszaki tárlatokra általában nem. A Nemzeti Múzeumban az ingyenes jegyet a pénztárban kell kikérni, a jogosultságot igazoló okmánnyal, online nem lehet.",
+      },
+      {
+        type: "citation",
+        text: "Magyar Természettudományi Múzeum: belépődíjak és ingyenes látogatás",
+        href: "https://www.nhmus.hu/araink/",
+      },
+      {
+        type: "citation",
+        text: "Magyar Nemzeti Múzeum: belépőjegyek és ingyenes napok",
+        href: "https://mnm.hu/belepojegy-0",
+      },
+      { type: "h2", text: "Ingyenes programok a könyvtárakban" },
+      {
+        type: "p",
+        text: "A Fővárosi Szabó Ervin Könyvtár tagkönyvtáraiban rendszeresen vannak ingyenes előadások, beszélgetések és klubok, a központi könyvtárban és a kerületi tagkönyvtárakban is. A listánkon szereplő [FSZEK Kortárs és kedvelt könyvklub](/klub/fszek-kortars-es-kedvelt-konyvklub) és a [Budapest Silent Book Club](/klub/budapest-silent-book-club) is könyvtárban találkozik. Az aktuális programokat a könyvtár honlapján találod.",
+      },
+      {
+        type: "citation",
+        text: "Fővárosi Szabó Ervin Könyvtár: programok",
+        href: "https://www.fszek.hu/",
+      },
       { type: "h2", text: "Hogyan hozd ki ebből a legtöbbet?" },
       {
         type: "list",
@@ -4253,6 +4293,10 @@ export const posts: BlogPost[] = [
           {
             q: "Tényleg teljesen ingyenesek ezek a programok?",
             a: "Igen, részvételi díj egyiknél sincs. A Szimpozion Klub adományt kér (1500 Ft vagy egy kis közös étel), a sörözőben tartott alkalomnál pedig a saját fogyasztásodat fizeted.",
+          },
+          {
+            q: "Mikor ingyenesek a múzeumok Budapesten?",
+            a: "A Magyar Nemzeti Múzeumba és a Természettudományi Múzeumba március 15-én, augusztus 20-án és október 23-án mindenki ingyen mehet be. A Természettudományi Múzeum a hónap első vasárnapján, a Nemzeti Múzeum a hónap 3. szombatján ingyenes a 26 év alattiaknak és a gyerekeket kísérő családtagoknak. A 70 év felettiek és a 6 év alattiak mindkét helyen bármikor ingyen látogathatják az állandó kiállítást.",
           },
           {
             q: "Melyik napon van a legtöbb ingyenes program?",
