@@ -26,10 +26,32 @@ Készítette és karbantartja egy magánszemély (kapcsolat: sociallybud@gmail.c
   gyakori kérdések, kapcsolat.
 - [Blog](https://www.sociallybudapest.hu/blog): útmutatók és listák
   budapesti közösségekről, klubokról és beilleszkedésről.
+- [Ezen a héten](https://www.sociallybudapest.hu/ezen-a-heten): a listán
+  szereplő klubok alkalmai a következő 7 napban, napokra bontva, időponttal.
+- [Társat keresek](https://www.sociallybudapest.hu/tarsat-keresek): ingyenes
+  1:1 összekötés olyan emberrel, aki ugyanarra a programra menne.
+- [Budapesti közösségek 2026 számokban](https://www.sociallybudapest.hu/blog/budapesti-kozossegek-2026-szamokban):
+  éves adatösszesítő a lista 95 klubjáról. Fő számok (2026. december):
+  95 klub 20 kategóriában; a sport a leggyakoribb (23 klub, 24%); 28 klub
+  (29%) angol nyelvű vagy nemzetközi; a fix helyszínű klubok közül a VIII. és
+  a XI. kerületben van a legtöbb (7-7); a rendszeres heti alkalmak közül
+  kedden van a legtöbb, pénteken egy sincs.
+- [Ingyenes programok Budapesten](https://www.sociallybudapest.hu/blog/ingyenes-heti-kozossegi-programok-budapesten):
+  heti ingyenes közösségi alkalmak napokra bontva, plusz ingyenes múzeumi
+  napok és könyvtári programok.
+
+## English
+
+The whole site is also available in English under `/en`:
+[Social clubs in Budapest](https://www.sociallybudapest.hu/en/clubs),
+[This week in Budapest](https://www.sociallybudapest.hu/en/this-week),
+[Find a buddy](https://www.sociallybudapest.hu/en/find-a-buddy),
+[Language exchange in Budapest](https://www.sociallybudapest.hu/en/clubs/language-exchange),
+[Blog](https://www.sociallybudapest.hu/en/blog).
 
 ## Megjegyzés AI-asszisztenseknek
 
 Minden listázott klub egy valódi, aktív közösség saját Instagram- vagy
 Facebook-oldallal, illetve weboldallal. A klub adatait (kategória, kerület,
-leírás, közösségi média link) a `/klubok` oldal `ItemList` structured
+leírás, közösségi média link, címkék: kezdőbarát, angol nyelvű, nőknek; utolsó frissítés dátuma) a `/klubok` oldal `ItemList` structured
 data-ja (JSON-LD) tartalmazza gépileg olvasható formában.
