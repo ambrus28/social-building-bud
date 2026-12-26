@@ -214,7 +214,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're still not sure where to start, browse the full [Budapesti Közösségek list](/en/clubs) by category, and pick an activity you'd enjoy doing anyway.",
+        text: "If you're still not sure where to start, browse the full [list of social clubs in Budapest](/en/clubs) by category, and pick an activity you'd enjoy doing anyway.",
       },
     ],
   },
@@ -808,7 +808,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're curious what communities are currently listed, browse the full [Budapesti Közösségek list](/en/clubs) by category.",
+        text: "If you're curious what communities are currently listed, browse the full [list of social clubs in Budapest](/en/clubs) by category.",
       },
     ],
   },
@@ -4850,7 +4850,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you'd rather find a community that meets regularly, browse the [Budapesti Közösségek list](/en/clubs) by category, and read our [post on how long it takes to make friends](/en/blog/how-long-does-it-take-to-make-friends) to see why sticking with it pays off.",
+        text: "If you'd rather find a community that meets regularly, browse our [social clubs in Budapest](/en/clubs) by category, and read our [post on how long it takes to make friends](/en/blog/how-long-does-it-take-to-make-friends) to see why sticking with it pays off.",
       },
     ],
   },
@@ -5392,7 +5392,7 @@ export const postsEn: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You'll find every community by category on the [Budapesti Közösségek list](/en/clubs), with each club's own link on its page.",
+        text: "You'll find every community by category in our [list of Budapest social clubs](/en/clubs), with each club's own link on its page.",
       },
     ],
   },

@@ -481,7 +481,7 @@ export const posts: BlogPost[] = [
     body: [
       {
         type: "p",
-        text: "A társasjáték az egyik legjobb ürügy az ismerkedésre, mert a játék önmagában ad beszélgetési alapot, és nem kell aktívan társalgási témát keresned. Budapesten több aktív, ingyenesen látogatható társasjáték-közösség működik, ebből mutatunk be ötöt, amelyekhez kortól és tapasztalattól függetlenül csatlakozhatsz.",
+        text: "A társasjáték az egyik legjobb ürügy az ismerkedésre, mert a játék önmagában ad beszélgetési alapot, és nem kell aktívan társalgási témát keresned. Budapesten több aktív, ingyenesen látogatható [társasjáték klub](/klubok/tarsasjatek) működik, ebből mutatunk be ötöt, amelyekhez kortól és tapasztalattól függetlenül csatlakozhatsz.",
       },
       {
         type: "clublist",
@@ -2969,7 +2969,7 @@ export const posts: BlogPost[] = [
       { type: "h2", text: "Miért nincs egyszerűen egy térkép?" },
       {
         type: "p",
-        text: "Mert a legtöbb budapesti közösségnek nincs fix címe. Egy futóklub más-más parkban indul a szezontól függően, egy társasjáték-est vándorol a budapesti bárok között, egy túraközösség pedig eleve a városon kívülre megy. Egyetlen tűzött pont hazudna arról, hol találod meg őket legközelebb.",
+        text: "Mert a legtöbb budapesti közösségnek nincs fix címe. Egy futóklub más-más parkban indul a szezontól függően, egy [társasjáték-est](/klubok/tarsasjatek) vándorol a budapesti bárok között, egy túraközösség pedig eleve a városon kívülre megy. Egyetlen tűzött pont hazudna arról, hol találod meg őket legközelebb.",
       },
       {
         type: "p",
@@ -5739,7 +5739,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A gyakorlatban ez azt jelenti, hogy a 'nem leszek annyit egyedül' helyett jobban működik egy konkrét cél, például: 'minden csütörtökön elmegyek társasjátékozni'. Egy rendszeresen találkozó közösség pedig pont azt a támogatást adja, ami a kutatás szerint segít.",
+        text: "A gyakorlatban ez azt jelenti, hogy a 'nem leszek annyit egyedül' helyett jobban működik egy konkrét cél, például: 'minden csütörtökön elmegyek társasjátékozni' egy [társasjáték klubba](/klubok/tarsasjatek). Egy rendszeresen találkozó közösség pedig pont azt a támogatást adja, ami a kutatás szerint segít.",
       },
       { type: "h2", text: "Közösségek, ahova januárban is beállhatsz" },
       {

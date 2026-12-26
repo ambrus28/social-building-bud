@@ -20,9 +20,9 @@ const SEO_EN: Record<string, CategorySeoEn> = {
   },
   "Nyelvcsere / Networking": {
     h1: "Language exchange in Budapest: weekly events and meetups",
-    title: "Language exchange in Budapest: weekly events and meetups",
+    title: "Language exchange Budapest: every weekly night, with times",
     description:
-      "Where to practise languages in Budapest: weekly language exchange nights, a Hungarian conversation club and social meetups for expats. Times, venues and links.",
+      "Wednesday 19:00 at Beer People, Saturday 20:00 at Kovász, plus a Hungarian conversation club: all weekly language exchange nights in Budapest, hand-checked, with venues and links.",
     intro: [
       "Language exchange events work well as a first community because everyone shows up with the same intention: talking to strangers. You don't need to break into an existing group, the format itself does that work for you.",
       "There are two reliable weekly evenings: Wednesdays from 19:00 at Beer People in District VI, and Saturdays from 20:00 at Kovász Kultúrbár in District VIII, both English-language social nights. If you're learning Hungarian, Kerek Perec Hungarian Club runs practice sessions led by language teachers. This list is hand-curated and kept up to date by Budapesti Közösségek.",
