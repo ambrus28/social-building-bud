@@ -117,7 +117,10 @@ export function weekEventsJsonLd(days: WeekDay[], siteUrl: string) {
           "@context": "https://schema.org",
           "@type": "Event",
           name: `${item.title} (${club.name})`,
+          description: `${item.title}. ${item.href?.startsWith("/en/") ? club.description_en : club.description}`,
           startDate: `${day.date}T${h.padStart(2, "0")}:${m}:00${budapestOffset(day.date)}`,
+          // A befejezés pontos idejét nem ismerjük, ezért csak a napot adjuk meg.
+          endDate: day.date,
           eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
           eventStatus: "https://schema.org/EventScheduled",
           url: item.href ? `${siteUrl}${item.href}` : undefined,
@@ -133,6 +136,18 @@ export function weekEventsJsonLd(days: WeekDay[], siteUrl: string) {
             },
           },
           organizer: { "@type": "Organization", name: club.name, url: club.website_url ?? club.instagram_url ?? undefined },
+          // Közösségi alkalmaknál nincs fellépő: maga a klub tartja.
+          performer: { "@type": "PerformingGroup", name: club.name },
+          // Árat csak ott adunk meg, ahol ellenőriztük, hogy ingyenes.
+          ...(club.cost === "free" && {
+            offers: {
+              "@type": "Offer",
+              price: 0,
+              priceCurrency: "HUF",
+              availability: "https://schema.org/InStock",
+              url: item.href ? `${siteUrl}${item.href}` : undefined,
+            },
+          }),
         };
       })
   );
