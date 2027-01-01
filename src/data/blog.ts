@@ -6799,6 +6799,95 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "valentin-nap-egyedul-budapesten-kozossegi-programok",
+    title: "Valentin-nap egyedül Budapesten: közösségi programok randi nélkül",
+    metaTitle: "Valentin-nap egyedül Budapesten: programok randi nélkül",
+    description:
+      "Nincs párod Valentin-napra, vagy egyszerűen nem randiznál? Heti közösségi programok Budapesten, ahová egyedül vagy barátokkal is mehetsz: swing, táncház, társasjáték, meditáció.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "Február közepén minden a párokról szól, és ha egyedül vagy, könnyű úgy érezni, hogy kimaradsz valamiből. Pedig Valentin-nap hete ugyanolyan hét, mint a többi: a budapesti közösségek ugyanúgy tartják a heti alkalmaikat, és ezekre egyedül is nyugodtan mehetsz. Ez a lista nem randiprogramokról szól, hanem olyan estékről, ahol társaságban leszel, akár ismersz ott valakit, akár nem.",
+      },
+      { type: "h2", text: "Táncos esték, ahová pár nélkül is mehetsz" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Pepita swing táncest",
+            note: "A Pepita Tánc Egyesület minden hétfőn 19:30 és 22:30 között tart swing táncestet, lindy hoppal, balboával és solo jazz-zel. Egyes estek lassabb, kezdőbarát bulik. A swingben a partnercsere természetes, senki nem pároktól várja, hogy együtt érkezzenek.",
+            href: "/klub/pepitaklub-swing-party",
+          },
+          {
+            name: "Fonó szerdai táncház",
+            note: "Szerdánként 19 órától élőzenés táncház a Fonóban, külön kezdő tánctanítással. A tanítás alatt folyamatos a párcsere, így egyedül is könnyű bekapcsolódni. A belépő jegyes.",
+            href: "/klub/fono-szerda-tanchaz",
+          },
+        ],
+      },
+      { type: "h2", text: "Ha inkább beszélgetnél vagy játszanál" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Casual Board Games & Beers",
+            note: "Kedden 17 órától laza, angol nyelvű társasjáték-est a Beer People sörözőben a Lázár utcában, fix kezdés nélkül: akkor érkezel, amikor tudsz. A játék jó ürügy, hogy beszélgetés nélkül is legyen közös téma.",
+            href: "/klub/casual-board-games-and-beers",
+          },
+          {
+            name: "International Socializing in Budapest",
+            note: "Szombatonként 20 órától angol nyelvű ismerkedős est a Kovász Kultúrbárban (Krúdy utca 8.), helyieknek, expatoknak és utazóknak. Nagy, pörgős társaság, ahol mindenki azért jön, hogy új embereket ismerjen meg.",
+            href: "/klub/international-socializing-budapest",
+          },
+        ],
+      },
+      { type: "h2", text: "Ha csendesebb estére vágysz" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Okūma csendes meditáció",
+            note: "Vasárnap esténként 19 órától az Okūma teaházban (Vörösmarty utca 19.): teaszertartás, 30 perc csendes ülés, utána kötetlen beszélgetés tea mellett. Tapasztalat nem kell, javasolt adomány 1500 Ft, a nyelv főleg angol.",
+            href: "/klub/okuma-csendes-meditacio",
+          },
+          {
+            name: "Heti Betevő",
+            note: "Vasárnaponként meleg ételt főznek és osztanak rászorulóknak a VII. kerületi Kisüzemben, ahová alkalmanként is beállhatsz önkéntesnek. Ha a nap arról szólna, hogy adj valamit, ez jó választás.",
+            href: "/klub/heti-betevo",
+          },
+        ],
+      },
+      { type: "h2", text: "Ha mégis ismerkednél" },
+      {
+        type: "p",
+        text: "Ha szívesen megismernél valakit, de nem appon keresztül, a [partnerkeresésről szóló posztban](/blog/egyedul-vagy-es-partnert-keresel-igy-ismerkedj-budapesten) összegyűjtöttük, melyik közösségi forma illik ehhez a legjobban. Ha pedig egyszerűen nem akarsz egyedül elmenni sehova, a [Társat keresek](/tarsat-keresek) oldalon összekötünk valakivel, aki ugyanarra a programra menne. A következő hét összes alkalmát az [Ezen a héten](/ezen-a-heten) oldalon látod.",
+      },
+      {
+        type: "citation",
+        text: "Pepita Tánc Egyesület: swing táncestek",
+        href: "https://pepitaklub.hu/",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Mit csináljak Valentin-napon egyedül Budapesten?",
+            a: "Menj el egy heti közösségi programra: hétfőn swing táncestre a Pepitához, szerdán táncházba a Fonóba, kedden társasjáték-estre vagy szombaton ismerkedős estre. Mindegyikre egyedül is lehet menni.",
+          },
+          {
+            q: "Vannak Valentin-napi programok szingliknek Budapesten?",
+            a: "Vannak jegyes szingli estek is, de ha nem randira vágysz, a rendszeres közösségi programok jobb választás: ott a társaság a lényeg, nem a párkeresés, így kevesebb a nyomás.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return posts.find((p) => p.slug === slug);

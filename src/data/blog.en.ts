@@ -453,9 +453,9 @@ export const postsEn: BlogPost[] = [
   {
     slug: "board-game-communities-budapest",
     title: "5 board game communities in Budapest you can join for free",
-    metaTitle: "Board games in Budapest: clubs, weekly nights and board game bars",
+    metaTitle: "Board game cafés and clubs in Budapest: weekly game nights",
     description:
-      "English- and Hungarian-language board game nights where you can try everything from modern classics to strategy games among new people.",
+      "Board game cafés and bars in Budapest with big game libraries, plus free English- and Hungarian-language game nights where you can play with new people.",
     kind: "listicle",
     category: "Társasjáték",
     author: DEFAULT_AUTHOR_EN,
@@ -512,7 +512,7 @@ export const postsEn: BlogPost[] = [
         type: "p",
         text: "Times are taken from each club's own listings, so check their page before you go in case something changes or is cancelled. TIA Game Cave asks you to sign up online in advance; for the others you can usually just turn up.",
       },
-      { type: "h2", text: "Board game bars in Budapest: play without a club" },
+      { type: "h2", text: "Board game cafés and bars in Budapest: play without a club" },
       {
         type: "p",
         text: "If you'd rather play with friends or on your own from a big game library instead of joining a club night, board game bars and cafés are the answer. You don't need a membership, and most places help you pick and learn a game.",
@@ -6394,6 +6394,94 @@ export const postsEn: BlogPost[] = [
           {
             q: "Where can I meet people in Budapest without small talk?",
             a: "At Curiosity Connection Club's weekend conversation afternoons and Unplugged Club's phone-free events. Both are in English and open to newcomers.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "valentines-day-alone-in-budapest-community-events",
+    title: "Valentine's Day alone in Budapest: community events, no date required",
+    metaTitle: "Valentine's Day alone in Budapest: no-date plans",
+    description:
+      "Single on Valentine's Day, or just not into dates? Weekly community events in Budapest you can go to alone or with friends: swing, táncház, board games and meditation.",
+    kind: "guide",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "In mid-February everything seems to be about couples, and if you're single it's easy to feel left out. But Valentine's week is a week like any other: Budapest communities run their usual weekly events, and you can go to all of them on your own. This isn't a list of date ideas. It's a list of evenings where you'll be in company, whether or not you know anyone there.",
+      },
+      { type: "h2", text: "Dance nights you can go to without a partner" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Pepita swing dance night",
+            note: "Pepita Dance Association runs a swing night every Monday from 19:30 to 22:30, with lindy hop, balboa and solo jazz. Some nights are slower, beginner-friendly parties. Swapping partners is normal in swing, so nobody expects you to arrive as a couple.",
+            href: "/en/club/pepitaklub-swing-party",
+          },
+          {
+            name: "Fonó Wednesday dance house",
+            note: "A folk dance house with live music at Fonó every Wednesday from 19:00, with a separate beginner class. Partners rotate during teaching, so it's easy to join alone. Entry is ticketed.",
+            href: "/en/club/fono-szerda-tanchaz",
+          },
+        ],
+      },
+      { type: "h2", text: "If you'd rather talk or play" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Casual Board Games & Beers",
+            note: "A relaxed English-language board game night every Tuesday from 17:00 at Beer People on Lázár utca, with no fixed start time. The game gives you something to share even before the conversation gets going.",
+            href: "/en/club/casual-board-games-and-beers",
+          },
+          {
+            name: "International Socializing in Budapest",
+            note: "An English-language social night every Saturday from 20:00 at Kovász Kultúrbár (Krúdy utca 8), for locals, expats and travellers. A big, lively crowd where everyone has come to meet new people.",
+            href: "/en/club/international-socializing-budapest",
+          },
+        ],
+      },
+      { type: "h2", text: "If you want a quieter evening" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Okūma silent meditation",
+            note: "Sunday evenings from 19:00 at Okūma teahouse (Vörösmarty utca 19): a tea ceremony, 30 minutes of silent sitting, then relaxed conversation over tea. No experience needed; suggested donation 1,500 HUF, mostly in English.",
+            href: "/en/club/okuma-csendes-meditacio",
+          },
+          {
+            name: "Heti Betevő",
+            note: "Every Sunday volunteers cook and hand out hot meals to people in need at Kisüzem in District VII, and you can join for a single session. A good choice if you'd like the day to be about giving something.",
+            href: "/en/club/heti-betevo",
+          },
+        ],
+      },
+      {
+        type: "p",
+        text: "If you'd rather not go anywhere alone, our [Find a buddy](/en/find-a-buddy) page can connect you with someone who wants to go to the same kind of event. Everything on over the next seven days is on [This week](/en/this-week).",
+      },
+      {
+        type: "citation",
+        text: "Pepita Dance Association: swing nights",
+        href: "https://pepitaklub.hu/",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What can I do alone on Valentine's Day in Budapest?",
+            a: "Go to a weekly community event: swing on Monday with Pepita, táncház on Wednesday at Fonó, board games on Tuesday or a social night on Saturday. You can go to all of them alone.",
+          },
+          {
+            q: "Are there Valentine's events for singles in Budapest?",
+            a: "There are ticketed singles nights, but if you're not after a date, regular community events are a better fit: the point is the company, not finding a partner, so there's less pressure.",
           },
         ],
       },
