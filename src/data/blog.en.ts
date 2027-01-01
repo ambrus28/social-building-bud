@@ -6487,4 +6487,93 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "bouldering-gyms-in-budapest-for-beginners",
+    title: "Bouldering gyms in Budapest for beginners: where to start climbing",
+    metaTitle: "Bouldering gyms in Budapest for beginners",
+    description:
+      "Which Budapest bouldering gym should you start at? Five climbing gyms with beginner courses, introductions or community nights, with addresses, based on the gyms' own sites.",
+    kind: "listicle",
+    category: "Sport",
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "Bouldering is the simplest form of climbing: short walls, no ropes, thick mats below. You don't need a partner, gear or experience, so it's a good sport to start on your own. And in a gym you quickly end up chatting with people, because you're all working on the same problem.",
+      },
+      {
+        type: "p",
+        text: "We collected these gyms from their own websites (as of January 2027). We don't list prices because they change often, so check each gym's site before you go. For outdoor rock, see our [outdoor bouldering post](/en/blog/is-there-outdoor-bouldering-in-budapest).",
+      },
+      { type: "h2", text: "Five Budapest climbing gyms where beginners can start" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Flow Boulder (Districts XI and XIII)",
+            note: "Two gyms: in Újbuda Center (Hengermalom út 19-21) and at Váci út 95. Their beginner course runs regardless of previous climbing experience, and their site says it's also a way to meet people with similar interests. Lots of new problems are set every week.",
+            href: "https://www.flowboulder.hu/hu/kurzusaink",
+          },
+          {
+            name: "Boulder Academy Budapest (District IX)",
+            note: "On the first floor of Lurdy Ház (Könyves Kálmán körút 12-14), with more than 200 problems. They run community events too: Color Night with music and coloured lights, JAM sessions and a footwork workshop for beginners and advanced climbers. Private sessions can include a beginner introduction.",
+            href: "https://www.boulderacademy.hu/programok",
+          },
+          {
+            name: "Monkey Boulder (District III)",
+            note: "In Óbuda at Szentendrei út 89-95, with 100+ problems for beginners and advanced climbers. You can rent climbing shoes, and they run adult training sessions and competitions.",
+            href: "https://monkeyboulder.hu/arak/",
+          },
+          {
+            name: "Big Wall (District IV)",
+            note: "In Újpest at Károlyi István utca 10, mainly for rope climbing but with a bouldering wall too. Their site says complete beginners are welcome: there's a beginner course and an instructor-led taster session, shoes and harnesses can be rented at reception, and auto-belays let you climb alone. Adult training runs on Wednesdays.",
+            href: "http://bw2.bigwall.hu/",
+          },
+          {
+            name: "MAG47 (District X)",
+            note: "At Kada utca 144, with a 17-metre hall for rope climbing, bouldering and speed. On arrival they check your level and give a short safety introduction if needed. There's also a full-day introductory course for people new to climbing.",
+            href: "https://mag47.hu/",
+          },
+        ],
+      },
+      { type: "h2", text: "Tips for your first session" },
+      {
+        type: "list",
+        items: [
+          "Ask at reception which colours or grades are meant for beginners.",
+          "Fall well: land with bent knees and roll back, don't put your hands out.",
+          "Don't climb for hours on day one: your forearms tire fast, an hour is plenty.",
+          "If you're going alone, a beginner course or community night is the easiest way in, because everyone there is new.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Looking for a climbing partner? Our [Find a buddy](/en/find-a-buddy) page can connect you with someone. For more solo-friendly sports, see [sports you can do alone in Budapest](/en/blog/sports-you-can-do-alone-in-budapest).",
+      },
+      {
+        type: "citation",
+        text: "Flow Boulder: courses for beginners",
+        href: "https://www.flowboulder.hu/hu/kurzusaink",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Where should I start bouldering in Budapest?",
+            a: "A beginner course or introduction is the easiest start. Flow Boulder runs a beginner course that needs no experience, and MAG47 and Big Wall offer introductions and beginner courses.",
+          },
+          {
+            q: "Do I need my own gear for bouldering?",
+            a: "No. You only need climbing shoes, which you can rent at several gyms, including Monkey Boulder and Big Wall.",
+          },
+          {
+            q: "Can I go bouldering alone?",
+            a: "Yes. Bouldering needs no partner because you climb low walls without a rope. At Big Wall, auto-belays even let you rope-climb alone.",
+          },
+        ],
+      },
+    ],
+  },
 ];

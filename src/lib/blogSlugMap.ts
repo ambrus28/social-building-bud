@@ -66,6 +66,7 @@ const HU_TO_EN: Record<string, string> = {
   "hol-gyakorolhatnak-magyarul-a-kulfoldiek-budapesten": "where-to-practise-hungarian-in-budapest",
   "beszelgetos-klubok-budapesten-small-talk-nelkul": "deep-conversation-clubs-in-budapest",
   "valentin-nap-egyedul-budapesten-kozossegi-programok": "valentines-day-alone-in-budapest-community-events",
+  "boulder-termek-budapesten-kezdoknek": "bouldering-gyms-in-budapest-for-beginners",
   "hobbi-otletek-felnotteknek-kozosseggel-budapesten": "hobby-ideas-for-adults-in-budapest",
   "turatars-kereses-budapesten": "find-a-hiking-buddy-in-budapest",
   "egyedul-elsz-budapesten-tarsasag-minden-heten": "living-alone-in-budapest-weekly-social-routine",

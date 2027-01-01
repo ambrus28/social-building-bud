@@ -6888,6 +6888,95 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "boulder-termek-budapesten-kezdoknek",
+    title: "Bouldertermek Budapesten kezdőknek: hol kezdj el mászni?",
+    metaTitle: "Bouldertermek Budapesten kezdőknek",
+    description:
+      "Melyik budapesti boulderteremben kezdj? Öt mászóterem kezdő kurzussal, bevezetéssel vagy közösségi estekkel, címmel és kerülettel, a termek saját oldalai alapján.",
+    kind: "listicle",
+    category: "Sport",
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "A boulder a mászás legegyszerűbb formája: alacsony falakon, kötél nélkül mászol, alattad vastag szivacs van. Nem kell hozzá társ, felszerelés vagy előzetes tapasztalat, ezért jó sport annak is, aki egyedül kezdene valamit. A termekben ráadásul hamar szóba elegyedsz másokkal, mert ugyanazon az úton próbálkoztok.",
+      },
+      {
+        type: "p",
+        text: "Az alábbi termeket a saját honlapjuk alapján gyűjtöttük össze (állapot: 2027. január). Árakat szándékosan nem írunk, mert gyakran változnak: indulás előtt nézd meg a terem oldalán. Ha a szabadtéri sziklák érdekelnek, arról a [kültéri boulderről szóló posztban](/blog/van-outdoor-boulder-lehetoseg-budapesten) írtunk.",
+      },
+      { type: "h2", text: "Öt budapesti mászóterem, ahol kezdőként is elindulhatsz" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Flow Boulder (XI. és XIII. kerület)",
+            note: "Két terem: az Újbuda Centerben (Hengermalom út 19-21.) és a Váci út 95.-ben. Kezdő kurzusuk korábbi mászótapasztalattól függetlenül indul, és a honlapjuk szerint arra is jó, hogy hasonló érdeklődésű emberekkel ismerkedj meg. Hetente sok új boulderút kerül fel.",
+            href: "https://www.flowboulder.hu/hu/kurzusaink",
+          },
+          {
+            name: "Boulder Academy Budapest (IX. kerület)",
+            note: "A Lurdy Ház első emeletén (Könyves Kálmán körút 12-14.), több mint 200 úttal. Közösségi programjaik is vannak: Color Night mászással, zenével és színes fényekkel, JAM események és lépéstechnika workshop kezdőknek és haladóknak. Kezdőként magánedzésen is kérhetsz bevezetést.",
+            href: "https://www.boulderacademy.hu/programok",
+          },
+          {
+            name: "Monkey Boulder (III. kerület)",
+            note: "Óbudán, a Szentendrei út 89-95. alatt, több mint 100 úttal kezdőknek és haladóknak. Mászócipőt bérelhetsz, és felnőtt edzéseket is tartanak. Versenyeket is szerveznek.",
+            href: "https://monkeyboulder.hu/arak/",
+          },
+          {
+            name: "Big Wall (IV. kerület)",
+            note: "Újpesten, a Károlyi István utca 10. alatt, főleg kötelesmászásra, de boulderfal is van. A honlapjuk szerint teljesen kezdőként is jöhetsz: van kezdő tanfolyam és oktatós próbaalkalom, a cipő és a beülő a recepción bérelhető, automata biztosítóval pedig egyedül is mászhatsz. Szerdánként felnőtt edzés van.",
+            href: "http://bw2.bigwall.hu/",
+          },
+          {
+            name: "MAG47 (X. kerület)",
+            note: "A Kada utca 144. alatt, 17 méteres csarnokkal, kötelesmászásra, boulderre és speedre. Érkezéskor felmérik a szintedet, és ha kell, rövid biztonsági bevezetést tartanak. Egész napos alapozó tanfolyamuk is van azoknak, akik most ismerkednek a mászással.",
+            href: "https://mag47.hu/",
+          },
+        ],
+      },
+      { type: "h2", text: "Mire figyelj az első alkalommal?" },
+      {
+        type: "list",
+        items: [
+          "Kérdezd meg a recepción, melyik színű vagy jelölésű utak a kezdőknek valók.",
+          "Ugorj le helyesen: hajlított térddel érkezz, és gurulj hátra, ne kézzel támaszkodj.",
+          "Ne mássz órákig az első nap: az alkar hamar elfárad, egy óra bőven elég kezdésnek.",
+          "Ha egyedül mennél, a kezdő kurzus vagy egy közösségi est a legjobb belépő, mert ott eleve mindenki új.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ha mászótársat keresel, a [Társat keresek](/tarsat-keresek) oldalon összekötünk valakivel, aki szintén sportolna. További kezdőbarát sportokat az [egyedül is látogatható sportokról szóló posztban](/blog/egyedul-is-latogathato-sportok-budapesten) találsz.",
+      },
+      {
+        type: "citation",
+        text: "Flow Boulder: kurzusok kezdőknek",
+        href: "https://www.flowboulder.hu/hu/kurzusaink",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Hol kezdjek el boulderezni Budapesten?",
+            a: "A legegyszerűbb egy kezdő kurzussal vagy bevezetéssel indulni. A Flow Boulderben tapasztalat nélkül indul kezdő kurzus, a MAG47-ben és a Big Wallban bevezetés és kezdő tanfolyam is van.",
+          },
+          {
+            q: "Kell saját felszerelés a boulderhez?",
+            a: "Nem. A boulderhez csak mászócipő kell, ezt több teremben, például a Monkey Boulderben és a Big Wallban is bérelhetsz.",
+          },
+          {
+            q: "Mehetek egyedül boulderezni?",
+            a: "Igen, a boulderhez nem kell társ, mert kötél nélkül, alacsony falon mászol. A Big Wallban automata biztosítóval kötéllel is mászhatsz egyedül.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return posts.find((p) => p.slug === slug);
