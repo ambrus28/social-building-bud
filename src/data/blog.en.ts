@@ -6162,4 +6162,241 @@ export const postsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "folk-dance-house-tanchaz-for-beginners-budapest",
+    title: "Táncház for beginners in Budapest: where to go first and what to expect",
+    metaTitle: "Táncház (folk dance house) for beginners in Budapest",
+    description:
+      "Never been to a Hungarian táncház? How an evening works, what to wear, whether you need a partner, and which Budapest dance houses teach complete beginners.",
+    kind: "guide",
+    category: "Tánc",
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "A táncház (dance house) is one of the friendliest community nights in Budapest, yet many people skip it because they think they need to know how to dance. You don't. Good dance houses start every evening with a class, beginners are taught separately, and partners rotate during teaching, so it's fine to come alone.",
+      },
+      {
+        type: "p",
+        text: "In 2011 UNESCO added the Hungarian táncház method to its Register of Good Safeguarding Practices. The idea is simple: you don't watch folk dance on a stage, you learn it to live music, together with everyone else.",
+      },
+      { type: "h2", text: "How a táncház evening works" },
+      {
+        type: "list",
+        items: [
+          "Dance class: a teaching couple takes you step by step through dances from one region. The same dances are usually taught for a few weeks, so you notice progress if you come back.",
+          "Singing class: many places also teach folk songs, the easiest part of the night.",
+          "Open dancing: then the band plays and anyone can ask anyone to dance. If you're tired, just sit and watch.",
+        ],
+      },
+      { type: "h2", text: "Two Budapest dance houses that teach beginners separately" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Fonó Wednesday dance house",
+            note: "At Fonó Budai Zeneház (Sztregova utca 3) every Wednesday from 19:00, with live music, separate beginner and advanced classes and a singing class. Partners rotate during teaching, so coming alone works well. Dances from one region are taught over several weeks, and entry is ticketed.",
+            href: "/en/club/fono-szerda-tanchaz",
+          },
+          {
+            name: "Hungarian Heritage House introductory dance house",
+            note: "On Saturday evenings at the Hungarian Heritage House (Corvin tér 8), aimed at complete beginners and returners. A dance class from 19:00, then singing, then live music late into the night. It paused in December and restarts on 23 January 2027.",
+            href: "/en/club/hagyomanyok-haza-tanchaz",
+          },
+        ],
+      },
+      { type: "h2", text: "What to wear and bring" },
+      {
+        type: "list",
+        items: [
+          "Comfortable layers: you will sweat, and the room warms up fast.",
+          "Stable closed shoes you can turn in. Smooth soles are better than rubber ones, which grip the floor.",
+          "Water, and a spare T-shirt if you plan to stay late.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you'd rather not go alone the first time, our [Find a buddy](/en/find-a-buddy) page can connect you with someone. For swing, tango and other social dance, see our [dance communities post](/en/blog/dance-communities-in-budapest).",
+      },
+      {
+        type: "citation",
+        text: "UNESCO: the Táncház method on the Register of Good Safeguarding Practices",
+        href: "https://ich.unesco.org/en/BSP/tanchaz-method-a-hungarian-model-for-the-transmission-of-intangible-cultural-heritage-00515",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Do I need to know how to dance to go to a táncház?",
+            a: "No. Both the Fonó Wednesday dance house and the Hungarian Heritage House introductory dance house teach beginners separately at the start of the evening.",
+          },
+          {
+            q: "Can I go without a partner?",
+            a: "Yes. Partners rotate during the class, so everyone dances with everyone. Most people come alone or with friends.",
+          },
+          {
+            q: "Is táncház suitable if I don't speak Hungarian?",
+            a: "Mostly yes: dance teaching is largely shown rather than explained, and many dancers speak English. The singing class is in Hungarian.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "where-to-practise-hungarian-in-budapest",
+    title: "Where to practise Hungarian in Budapest: clubs and exchange nights",
+    metaTitle: "Where to practise Hungarian in Budapest",
+    description:
+      "Learning Hungarian but everyone switches to English? These Budapest communities help you speak it out loud: a Hungarian club for foreigners and exchange nights full of locals.",
+    kind: "guide",
+    category: "Nyelvcsere / Networking",
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "Most people learning Hungarian don't struggle most with grammar. They struggle with having no one to speak to, because Budapest locals often switch to English the moment they hear an accent. That's why communities built around speaking Hungarian are so valuable.",
+      },
+      { type: "h2", text: "A Hungarian club for foreigners" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Kerek Perec Hungarian Club",
+            note: "Founded by language teachers for foreigners who want to practise Hungarian in a relaxed, social way. Everyone from beginner to advanced is welcome, and besides conversation evenings there are outings such as hikes or a picnic on Margaret Island. Events are posted on Meetup and there is a small contribution.",
+            href: "/en/club/kerek-perec-hungarian-club",
+          },
+        ],
+      },
+      { type: "h2", text: "Exchange nights where you'll meet Hungarians" },
+      {
+        type: "p",
+        text: "Plenty of Hungarians go to international social nights to practise English or other languages. That makes them ideal for a swap: half an hour in English, half an hour in Hungarian. Say early on that you'd like to speak Hungarian too.",
+      },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "International Meeting Point Budapest",
+            note: "A social evening for foreigners and locals who want to meet people or practise English, French and other languages, usually on Saturday evenings on Hunyadi János út. Attendance is free.",
+            href: "/en/club/international-meeting-point-budapest",
+          },
+          {
+            name: "Budapest Ex-Pat & English Language Meetup",
+            note: "Every Wednesday from 19:00 at Beer People (Lázár utca 7, District VI). Expats and locals practising English come along, usually 10 to 20 people, so finding a Hungarian to chat with is easy.",
+            href: "/en/club/budapest-expat-english-language-meetup",
+          },
+          {
+            name: "International Socializing in Budapest",
+            note: "Every Saturday from 20:00 at Kovász Kultúrbár (Krúdy utca 8), for locals, expats and travellers. A big, lively night with a mostly twenty- and thirty-something crowd.",
+            href: "/en/club/international-socializing-budapest",
+          },
+        ],
+      },
+      { type: "h2", text: "Tips to actually speak Hungarian" },
+      {
+        type: "list",
+        items: [
+          "Ask your conversation partner not to switch to English, even when you get stuck.",
+          "Pick activities with something to do together (hiking, board games, táncház), where short, simple sentences are enough.",
+          "Go back to the same place regularly: you'll speak far more confidently with familiar faces.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For more on language exchange, see our [language exchange in Budapest page](/en/clubs/language-exchange) and [how language exchange works](/en/blog/how-language-exchange-works-in-budapest).",
+      },
+      {
+        type: "citation",
+        text: "Kerek Perec Hungarian Club on Meetup",
+        href: "https://www.meetup.com/kerek-perec-magyar-klub/",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Is there a Hungarian conversation club in Budapest?",
+            a: "Yes. Kerek Perec Hungarian Club was founded by language teachers for foreigners, is open to all levels and posts its events on Meetup.",
+          },
+          {
+            q: "Where can I find a Hungarian language exchange partner?",
+            a: "At international social nights such as International Meeting Point or the Wednesday Ex-Pat & English Language Meetup, where many Hungarians practise English and are happy to swap.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "deep-conversation-clubs-in-budapest",
+    title: "Conversation clubs in Budapest: where people skip the small talk",
+    metaTitle: "Deep conversation clubs in Budapest, no small talk",
+    description:
+      "Tired of \"so what do you do?\" A philosophy group, no-small-talk afternoons and a phone-free community in Budapest, with times and venues.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR_EN,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "A lot of people avoid social nights because the same three questions go round: where are you from, what do you do, how long have you been in Budapest. Some communities make the conversation itself the programme, with a topic, a question, or simply a rule that phones stay in pockets. Here they are.",
+      },
+      {
+        type: "p",
+        text: "Friendship takes time: research from the University of Kansas found it takes roughly 50 hours together to become casual friends and around 200 hours to become close friends. A regular conversation circle gives you that time, and makes it interesting.",
+      },
+      { type: "h2", text: "Conversation communities in Budapest" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Budapest Philosophy Group",
+            note: "An English-language philosophy discussion group on Thursday evenings from 18:00, for sessions of up to two hours, usually at Művház Kávézó (Bartók Béla út). Each session has a topic and no background in philosophy is needed. It costs 1,000 HUF per session.",
+            href: "/en/club/budapest-philosophy-group",
+          },
+          {
+            name: "Curiosity Connection Club",
+            note: "An English-language community running playful, informal weekend events, such as afternoons of conversation with no small talk. Locals, expats and newcomers all come along; tickets are booked in advance.",
+            href: "/en/club/curiosity-connection-club",
+          },
+          {
+            name: "Unplugged Club Budapest",
+            note: "An offline community for locals and expats where phones stay in pockets. There are several events a week: film nights with discussion, reading evenings, hikes and co-working breakfasts. Some are free and some have a small fee; sign-up is on Meetup.",
+            href: "/en/club/unplugged-club-budapest",
+          },
+          {
+            name: "Szimpozion Klub",
+            note: "An LGBTQ+ social club running since 2002 as an alternative to bars, every other Saturday from 19:30, with music, conversation, film screenings and board games. Everyone is welcome, with no entry fee; donations are appreciated.",
+            href: "/en/club/szimpozion-klub",
+          },
+        ],
+      },
+      {
+        type: "p",
+        text: "Book clubs are another great place for real conversation, because there's always a shared topic. See our [book clubs in Budapest](/en/clubs/book-club) page.",
+      },
+      {
+        type: "citation",
+        text: "University of Kansas: how many hours it takes to make a friend",
+        href: "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Is there a philosophy discussion group in Budapest?",
+            a: "Yes. Budapest Philosophy Group meets on Thursday evenings from 18:00, usually at Művház Kávézó, for topic-based discussions in English. No prior knowledge is needed.",
+          },
+          {
+            q: "Where can I meet people in Budapest without small talk?",
+            a: "At Curiosity Connection Club's weekend conversation afternoons and Unplugged Club's phone-free events. Both are in English and open to newcomers.",
+          },
+        ],
+      },
+    ],
+  },
 ];

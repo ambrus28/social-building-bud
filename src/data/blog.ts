@@ -6560,6 +6560,245 @@ export const posts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "tanchaz-kezdoknek-budapesten",
+    title: "Táncház kezdőknek Budapesten: hova menj először, és mire számíts?",
+    metaTitle: "Táncház kezdőknek Budapesten: hova menj először?",
+    description:
+      "Sosem voltál táncházban? Elmondjuk, hogyan zajlik egy este, mit vegyél fel, kell-e párral menni, és melyik budapesti táncházban van külön kezdő tánctanítás.",
+    kind: "guide",
+    category: "Tánc",
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "A táncház az egyik legbarátságosabb közösségi program Budapesten, mégis sokan azért nem mennek el, mert azt hiszik, tudni kell hozzá táncolni. Nem kell. A jó táncházakban minden este tánctanítással kezdődik, a kezdőket külön csoportban tanítják, és a tanítás alatt folyamatosan cserélődnek a párok, így egyedül is nyugodtan mehetsz.",
+      },
+      {
+        type: "p",
+        text: "A magyar táncházmódszert 2011-ben az UNESCO a szellemi kulturális örökség megőrzésének jó gyakorlatai közé vette fel. A lényege, hogy a népzenét és a néptáncot nem színpadról nézed, hanem élőzenére, közösségben tanulod meg.",
+      },
+      { type: "h2", text: "Hogyan zajlik egy táncházas este?" },
+      {
+        type: "list",
+        items: [
+          "Tánctanítás: az este elején egy táncoktató pár lépésről lépésre tanít egy tájegység táncaiból. Ugyanazt a táncot általában néhány hétig tanulják, így ha többször mész, érezhetően fejlődsz.",
+          "Énektanítás: sok helyen a tánc után népdalokat is tanítanak, ez a legkönnyebb része az estének.",
+          "Mulatság: utána élőzenére szabad tánc van, ilyenkor már bárkit felkérhetsz, és téged is felkérhetnek. Ha elfáradtál, nyugodtan ülj le és nézd.",
+        ],
+      },
+      { type: "h2", text: "Két budapesti táncház, ahol külön tanítják a kezdőket" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Fonó szerdai táncház",
+            note: "A Fonó Budai Zeneházban (Sztregova utca 3.) szerdánként 19 órától van táncház élőzenével, külön kezdő és haladó tánctanítással és énektanítással. A tanítás alatt folyamatos a párcsere, ezért egyedül is érdemes eljönni. Egy-egy tájegység táncait több héten át tanulják, a belépő jegyes.",
+            href: "/klub/fono-szerda-tanchaz",
+          },
+          {
+            name: "Hagyományok Háza beavató táncház",
+            note: "A Hagyományok Házában (Corvin tér 8.) szombat esténként tartják, kifejezetten teljesen kezdőknek és újrakezdőknek. 19 órától tánctanítás, utána énektanítás, majd élőzenés mulatság. Decemberben szünetelt, 2027. január 23-án indul újra.",
+            href: "/klub/hagyomanyok-haza-tanchaz",
+          },
+        ],
+      },
+      { type: "h2", text: "Mit vegyél fel, és mit vigyél?" },
+      {
+        type: "list",
+        items: [
+          "Kényelmes, réteges ruhát: a tánc tényleg megizzaszt, a terem pedig gyorsan felmelegszik.",
+          "Stabil, zárt cipőt, amiben tudsz forogni. A csúszós talpú cipő jobb, mint a gumitalpú, mert az megfogja a parkettát.",
+          "Vizet, és egy póló cserét, ha sokáig maradnál.",
+        ],
+      },
+      { type: "h2", text: "Ha egyedül nem mennél" },
+      {
+        type: "p",
+        text: "Az első alkalom a legnehezebb. Ha szívesebben mennél valakivel, a [Társat keresek](/tarsat-keresek) oldalon összekötünk valakivel, aki szintén táncházba menne. A többi táncos közösséget, a swingtől a tangóig, a [táncos közösségekről szóló posztban](/blog/tancos-kozossegek-budapesten) találod.",
+      },
+      {
+        type: "citation",
+        text: "UNESCO: a táncházmódszer a szellemi kulturális örökség jó gyakorlatai között",
+        href: "https://ich.unesco.org/en/BSP/tanchaz-method-a-hungarian-model-for-the-transmission-of-intangible-cultural-heritage-00515",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Kell tudnom táncolni, ha táncházba megyek?",
+            a: "Nem. A Fonó szerdai táncházában és a Hagyományok Háza beavató táncházában is külön tanítják a kezdőket, az este elején, lépésről lépésre.",
+          },
+          {
+            q: "Mehetek táncházba pár nélkül?",
+            a: "Igen. A tánctanítás alatt folyamatosan cserélődnek a párok, így mindenki táncol mindenkivel. A legtöbben egyedül vagy barátokkal jönnek, nem párral.",
+          },
+          {
+            q: "Melyik budapesti táncház a legjobb kezdőknek?",
+            a: "A Hagyományok Háza szombati beavató táncháza kifejezetten kezdőknek szól. A Fonó szerdai táncházában kezdő és haladó csoport is van, ezért ott később is tovább tudsz lépni.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hol-gyakorolhatnak-magyarul-a-kulfoldiek-budapesten",
+    title: "Hol gyakorolhatnak magyarul a külföldiek Budapesten?",
+    metaTitle: "Magyar nyelvgyakorlás külföldieknek Budapesten",
+    description:
+      "Külföldi barátod, párod vagy kollégád tanul magyarul? Ezek a budapesti közösségek segítenek élőben gyakorolni: magyar nyelvklub, nyelvcsere-estek és nemzetközi programok.",
+    kind: "guide",
+    category: "Nyelvcsere / Networking",
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "Aki magyarul tanul, általában nem a nyelvtannal küzd a legtöbbet, hanem azzal, hogy nincs kivel beszélnie. Budapesten sokan azonnal angolra váltanak, ha meghallják az akcentust. Ezért aranyat érnek azok a közösségek, ahol kifejezetten az a cél, hogy magyarul szólalj meg. Ha van külföldi barátod, párod vagy kollégád, küldd el neki ezt a listát, vagy menjetek el együtt.",
+      },
+      { type: "h2", text: "Magyar nyelvklub" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Kerek Perec Magyar Klub",
+            note: "Nyelvtanárok alapították külföldieknek, akik játékosan, társaságban gyakorolnák a magyart. Kezdőtől haladóig mindenki jöhet, a beszélgetős esteken túl közös programok is vannak, például túra vagy piknik a Margitszigeten. Az alkalmakat a Meetupon hirdetik, a részvételért kis hozzájárulást kérnek. Magyarként is jó hely, ha szívesen segítenél valakinek.",
+            href: "/klub/kerek-perec-hungarian-club",
+          },
+        ],
+      },
+      { type: "h2", text: "Nyelvcsere-estek, ahol magyarok is vannak" },
+      {
+        type: "p",
+        text: "A nemzetközi ismerkedős estekre sok magyar is jár, aki angolt vagy más nyelvet gyakorolna. Ez jó alkalom cserére: fél órát angolul, fél órát magyarul. Érdemes az elején kimondani, hogy magyarul is szívesen beszélgetnél.",
+      },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "International Meeting Point Budapest",
+            note: "Ismerkedős est külföldieknek és helyieknek, akik új embereket ismernének meg, vagy angolt, franciát és más nyelveket gyakorolnának. Jellemzően szombat este van a Hunyadi János úton, a részvétel ingyenes.",
+            href: "/klub/international-meeting-point-budapest",
+          },
+          {
+            name: "Budapest Ex-Pat & English Language Meetup",
+            note: "Szerdánként 19 órától a VI. kerületi Beer People sörözőben (Lázár utca 7.). Expatok és angolt gyakorló helyiek járnak ide, alkalmanként 10-20 fő, így könnyű magyar beszélgetőtársat is találni.",
+            href: "/klub/budapest-expat-english-language-meetup",
+          },
+          {
+            name: "International Socializing in Budapest",
+            note: "Szombatonként 20 órától a Kovász Kultúrbárban (Krúdy utca 8.), helyieknek, expatoknak és utazóknak. Nagy, pörgős est, a közönség jellemzően húszas-harmincas.",
+            href: "/klub/international-socializing-budapest",
+          },
+        ],
+      },
+      { type: "h2", text: "Tippek, hogy tényleg magyarul beszélgess" },
+      {
+        type: "list",
+        items: [
+          "Kérd meg a beszélgetőtársad, hogy ne váltson angolra, akkor sem, ha elakadsz.",
+          "Válassz olyan programot, ahol van közös tevékenység (túra, társasjáték, táncház), mert ott rövid, egyszerű mondatokkal is részt tudsz venni.",
+          "Járj ugyanoda rendszeresen: ugyanazokkal az emberekkel sokkal bátrabban beszélsz.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Nyelvcseréről általában a [nyelvcsere Budapesten oldalon](/klubok/nyelvcsere-networking) és a [hogyan működik a nyelvcsere](/blog/hogyan-mukodik-a-nyelvcsere-budapesten) posztban olvashatsz többet.",
+      },
+      {
+        type: "citation",
+        text: "Kerek Perec Magyar Klub a Meetupon",
+        href: "https://www.meetup.com/kerek-perec-magyar-klub/",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Van magyar nyelvklub külföldieknek Budapesten?",
+            a: "Igen, a Kerek Perec Magyar Klub kifejezetten külföldieknek szól, nyelvtanárok alapították, és kezdőtől haladóig mindenki jöhet. Az alkalmakat a Meetupon hirdetik.",
+          },
+          {
+            q: "Hol találok magyar nyelvcsere-partnert?",
+            a: "A nemzetközi ismerkedős estéken, például az International Meeting Pointon vagy a szerdai Ex-Pat & English Language Meetupon sok magyar van, aki angolt gyakorolna, és szívesen beszélget cserébe magyarul.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "beszelgetos-klubok-budapesten-small-talk-nelkul",
+    title: "Beszélgetős klubok Budapesten: ahol small talk helyett tényleg beszélgetnek",
+    metaTitle: "Beszélgetős klubok Budapesten: small talk nélkül",
+    description:
+      "Unod a „mivel foglalkozol?” kérdéseket? Filozófiai kör, small talk nélküli beszélgetős délutánok és telefonmentes közösség Budapesten, időponttal és helyszínnel.",
+    kind: "listicle",
+    category: null,
+    author: DEFAULT_AUTHOR,
+    publishedAt: "2027-01-01",
+    updatedAt: "2027-01-01",
+    body: [
+      {
+        type: "p",
+        text: "Sokan azért nem szeretnek ismerkedős estekre járni, mert ott ugyanaz a három kérdés megy körbe: honnan jöttél, mit dolgozol, mióta vagy Budapesten. Vannak viszont közösségek, ahol a beszélgetés maga a program: egy témával, egy kérdéssel vagy egyszerűen azzal a szabállyal, hogy a telefon a zsebben marad. Ezeket gyűjtöttük össze.",
+      },
+      {
+        type: "p",
+        text: "Egy barátsághoz idő kell: a Kansasi Egyetem kutatása szerint nagyjából 50 óra közös idő után lesz valakiből laza barát, és körülbelül 200 óra után közeli barát. Egy rendszeres beszélgetős kör pont ezt az időt adja meg, úgy, hogy közben érdekes is.",
+      },
+      { type: "h2", text: "Beszélgetős közösségek Budapesten" },
+      {
+        type: "clublist",
+        items: [
+          {
+            name: "Budapest Philosophy Group",
+            note: "Angol nyelvű filozófiai beszélgetőkör csütörtök esténként 18 órától, legfeljebb kétórás alkalmakkal, jellemzően a Művház Kávézóban (Bartók Béla út). Minden alkalomnak van egy témája, előzetes filozófiai tudás nem kell. A részvétel alkalmanként 1000 forint.",
+            href: "/klub/budapest-philosophy-group",
+          },
+          {
+            name: "Curiosity Connection Club",
+            note: "Angol nyelvű közösség, amely hétvégente játékos, kötetlen programokat szervez, például small talk nélküli beszélgetős délutánokat. Helyiek, expatok és újonnan érkezők egyaránt járnak, a részvételhez jegyet kell foglalni.",
+            href: "/klub/curiosity-connection-club",
+          },
+          {
+            name: "Unplugged Club Budapest",
+            note: "Offline közösség helyieknek és expatoknak, ahol a telefon a zsebben marad. Hetente több program van: filmklub beszélgetéssel, olvasós estek, túrák és közös co-work reggelik. Egyes alkalmak ingyenesek, másoknál kis részvételi díj van, a jelentkezés a Meetupon megy.",
+            href: "/klub/unplugged-club-budapest",
+          },
+          {
+            name: "Szimpozion Klub",
+            note: "2002 óta működő LMBTQ+ társasági klub a bárok alternatívájaként, minden második szombaton 19:30-tól, zenével, beszélgetéssel, filmvetítéssel és társasjátékkal. Bárkit szívesen látnak, belépő nincs, adományt kérnek.",
+            href: "/klub/szimpozion-klub",
+          },
+        ],
+      },
+      { type: "h2", text: "Ha magyarul beszélgetnél" },
+      {
+        type: "p",
+        text: "A fenti körök többsége angol nyelvű. Magyarul a könyvklubok a legjobb beszélgetős közösségek, mert ott mindig van egy közös téma. A [könyvklubok Budapesten](/klubok/konyvklub) oldalon könyvtári, csendes olvasós és kortárs irodalmi klubokat is találsz.",
+      },
+      {
+        type: "citation",
+        text: "University of Kansas: hány óra közös idő kell ahhoz, hogy valakiből barát legyen",
+        href: "https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Van filozófiai beszélgetőkör Budapesten?",
+            a: "Igen, a Budapest Philosophy Group csütörtök esténként 18 órától tart angol nyelvű, témás beszélgetéseket, jellemzően a Művház Kávézóban. Előzetes tudás nem kell.",
+          },
+          {
+            q: "Hol lehet small talk nélkül ismerkedni Budapesten?",
+            a: "A Curiosity Connection Club hétvégi beszélgetős délutánjain és az Unplugged Club telefonmentes programjain. Mindkettő angol nyelvű, és új embereknek is nyitott.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return posts.find((p) => p.slug === slug);
